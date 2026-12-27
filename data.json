@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T03:24:12.544452+00:00",
+  "checked": "2026-12-27T03:25:42.338004+00:00",
   "ranking": {
     "rows": [
       {
@@ -7,81 +7,158 @@
         "score": 97.2,
         "testers": 251,
         "fps": 36.3,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.99,
+        "vramGb": 11,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "victory-bogdy",
         "score": 94.7,
         "testers": 156,
         "fps": 31.2,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.93,
+        "vramGb": 12,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "larp-more-better",
         "score": 94.3,
         "testers": 230,
         "fps": 28.1,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 9.7,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "Suspect",
         "score": 93.7,
         "testers": 47,
         "fps": 26.9,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.95,
+        "vramGb": 9.9,
+        "ramGb": 18,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "tequila",
         "score": 93.6,
         "testers": 43,
         "fps": 27,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.96,
+        "vramGb": 11,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "coroq",
         "score": 92.6,
         "testers": 78,
         "fps": 27.9,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 11.5,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "Darner",
         "score": 91.5,
         "testers": 54,
         "fps": 26.6,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.93,
+        "vramGb": 12,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "vodka-rdna",
         "score": 90.6,
         "testers": 112,
         "fps": 32.5,
-        "rt": "on"
+        "rt": "on",
+        "render": 0.81,
+        "vramGb": 13.2,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
       },
       {
         "name": "LarpCity",
         "score": 27,
         "testers": 72,
         "fps": null,
-        "rt": "on"
+        "rt": "on",
+        "render": null,
+        "vramGb": null,
+        "ramGb": null,
+        "playable": false,
+        "milestones": {
+          "playable": false
+        }
       },
       {
         "name": "Kelvaroq",
         "score": 3,
         "testers": 64,
         "fps": null,
-        "rt": "on"
+        "rt": "on",
+        "render": null,
+        "vramGb": null,
+        "ramGb": null,
+        "playable": false,
+        "milestones": {
+          "playable": false
+        }
       },
       {
         "name": "ReVive",
         "score": 0,
         "testers": 25,
         "fps": null,
-        "rt": "on"
+        "rt": "on",
+        "render": null,
+        "vramGb": null,
+        "ramGb": null,
+        "playable": false,
+        "milestones": {
+          "playable": false
+        }
       }
     ],
     "updated": "2026-12-27T03:22:24.283Z",
-    "checked": "2026-12-27T03:24:12.544452+00:00",
+    "checked": "2026-12-27T03:25:42.338004+00:00",
     "status": "ok"
   },
   "ports": {
