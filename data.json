@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T03:06:21.537418+00:00",
+  "checked": "2026-12-27T03:17:10.152545+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,37 +18,37 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94,
-        "testers": 228,
-        "fps": 27.9,
+        "score": 94.3,
+        "testers": 230,
+        "fps": 28.1,
         "rt": "on"
       },
       {
         "name": "tequila",
-        "score": 93.5,
-        "testers": 44,
-        "fps": 26.9,
+        "score": 93.6,
+        "testers": 46,
+        "fps": 27,
         "rt": "on"
       },
       {
         "name": "Suspect",
-        "score": 93.4,
-        "testers": 47,
-        "fps": 26.6,
+        "score": 93.5,
+        "testers": 48,
+        "fps": 26.7,
         "rt": "on"
       },
       {
         "name": "coroq",
-        "score": 92.4,
-        "testers": 78,
-        "fps": 27.7,
+        "score": 92.5,
+        "testers": 79,
+        "fps": 27.8,
         "rt": "on"
       },
       {
         "name": "Darner",
-        "score": 91.3,
+        "score": 91.4,
         "testers": 54,
-        "fps": 26.4,
+        "fps": 26.5,
         "rt": "on"
       },
       {
@@ -80,8 +80,8 @@
         "rt": "on"
       }
     ],
-    "updated": "2026-12-27T02:52:32.943Z",
-    "checked": "2026-12-27T03:06:21.537418+00:00",
+    "updated": "2026-12-27T03:07:17.859Z",
+    "checked": "2026-12-27T03:17:10.152545+00:00",
     "status": "ok"
   },
   "ports": {
