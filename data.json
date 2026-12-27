@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-27T13:15:50.691086+00:00",
+  "checked": "2026-12-27T13:59:56.956716+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.4,
         "testers": 257,
-        "fps": 36.2,
+        "fps": 36.4,
         "rt": "on",
         "render": 0.99,
         "vramGb": 12,
@@ -19,8 +19,8 @@
       {
         "name": "vodka-continued",
         "score": 95.8,
-        "testers": 39,
-        "fps": 33,
+        "testers": 46,
+        "fps": 33.2,
         "rt": "on",
         "render": 0.94,
         "vramGb": 11,
@@ -32,9 +32,9 @@
       },
       {
         "name": "Suspect",
-        "score": 95,
+        "score": 94.9,
         "testers": 53,
-        "fps": 27.5,
+        "fps": 27.4,
         "rt": "on",
         "render": 0.96,
         "vramGb": 9.9,
@@ -47,11 +47,11 @@
       {
         "name": "victory-bogdy",
         "score": 94.3,
-        "testers": 160,
-        "fps": 30.9,
+        "testers": 159,
+        "fps": 31.2,
         "rt": "on",
-        "render": 0.92,
-        "vramGb": 12.2,
+        "render": 0.93,
+        "vramGb": 12.6,
         "ramGb": 14,
         "playable": true,
         "milestones": {
@@ -60,9 +60,9 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94.1,
-        "testers": 239,
-        "fps": 28.1,
+        "score": 93.9,
+        "testers": 240,
+        "fps": 27.9,
         "rt": "on",
         "render": 0.91,
         "vramGb": 9.9,
@@ -74,12 +74,12 @@
       },
       {
         "name": "tequila",
-        "score": 92.9,
+        "score": 93,
         "testers": 51,
         "fps": 26.6,
         "rt": "on",
         "render": 0.96,
-        "vramGb": 11.3,
+        "vramGb": 11.2,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -116,20 +116,20 @@
       },
       {
         "name": "vodka-rdna",
-        "score": 89.9,
-        "testers": 109,
-        "fps": 31.7,
+        "score": 90.3,
+        "testers": 108,
+        "fps": 32.6,
         "rt": "on",
         "render": 0.8,
         "vramGb": 13.2,
-        "ramGb": 18,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "LarpCity",
+        "name": "Kelvaroq",
         "score": 3,
         "testers": 64,
         "fps": null,
@@ -143,9 +143,9 @@
         }
       },
       {
-        "name": "Kelvaroq",
+        "name": "LarpCity",
         "score": 3,
-        "testers": 64,
+        "testers": 63,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T13:07:31.635Z",
-    "checked": "2026-12-27T13:15:50.691086+00:00",
+    "updated": "2026-12-27T13:52:29.282Z",
+    "checked": "2026-12-27T13:59:56.956716+00:00",
     "status": "ok"
   },
   "ports": {
