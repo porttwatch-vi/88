@@ -76,7 +76,7 @@ try:
    if not isinstance(score,(int,float)) or testers<25:continue
    g=v.get('gta',{})
    if lab.get('playable',score>=30) and any(not(any(isinstance(g.get(k),(int,float)) for k in fields) or v.get('need',{}).get(part)==0) for part,fields in [('perf',['fps']),('render',['render']),('memory',['vramGb','ramGb'])]):continue
-   views.append(dict(name=b.get('name',id),score=score,testers=testers,fps=g.get('fps',v.get('fps')),rt=mode))
+   views.append(dict(name=b.get('name',id),score=score,testers=testers,fps=g.get('fps',v.get('fps')),rt=mode,render=g.get('render'),vramGb=g.get('vramGb'),ramGb=g.get('ramGb'),playable=lab.get('playable'),milestones={k:lab.get(k) for k in ('exeRuns','firstFrame','mainMenu','inWorld','playable') if isinstance(lab.get(k),bool)}))
   if views:rows.append(max(views,key=lambda x:(x['score'],x['testers'])))
  ranking=dict(rows=sorted(rows,key=lambda x:(-x['score'],-x['testers'])),updated=c.get('updated'),checked=now,status='ok')
 except Exception as e:
