@@ -1,5 +1,89 @@
 {
-  "checked": "2026-12-27T02:32:07.919339+00:00",
+  "checked": "2026-12-27T02:34:38.493869+00:00",
+  "ranking": {
+    "rows": [
+      {
+        "name": "PengVIn",
+        "score": 97.2,
+        "testers": 250,
+        "fps": 36.3,
+        "rt": "on"
+      },
+      {
+        "name": "victory-bogdy",
+        "score": 94.7,
+        "testers": 156,
+        "fps": 31.2,
+        "rt": "on"
+      },
+      {
+        "name": "larp-more-better",
+        "score": 94,
+        "testers": 227,
+        "fps": 27.9,
+        "rt": "on"
+      },
+      {
+        "name": "Suspect",
+        "score": 93.2,
+        "testers": 47,
+        "fps": 26.7,
+        "rt": "on"
+      },
+      {
+        "name": "tequila",
+        "score": 93.1,
+        "testers": 42,
+        "fps": 26.9,
+        "rt": "on"
+      },
+      {
+        "name": "coroq",
+        "score": 92.5,
+        "testers": 76,
+        "fps": 27.8,
+        "rt": "on"
+      },
+      {
+        "name": "Darner",
+        "score": 91.3,
+        "testers": 54,
+        "fps": 26.4,
+        "rt": "on"
+      },
+      {
+        "name": "vodka-rdna",
+        "score": 90.6,
+        "testers": 112,
+        "fps": 32.5,
+        "rt": "on"
+      },
+      {
+        "name": "LarpCity",
+        "score": 27,
+        "testers": 72,
+        "fps": null,
+        "rt": "on"
+      },
+      {
+        "name": "Kelvaroq",
+        "score": 3,
+        "testers": 64,
+        "fps": null,
+        "rt": "on"
+      },
+      {
+        "name": "ReVive",
+        "score": 0,
+        "testers": 25,
+        "fps": null,
+        "rt": "on"
+      }
+    ],
+    "updated": "2026-12-27T02:22:14.385Z",
+    "checked": "2026-12-27T02:34:38.493869+00:00",
+    "status": "ok"
+  },
   "ports": {
     "Tequila": {
       "url": "https://github.com/recompdev/tequila/releases",
@@ -1707,6 +1791,42 @@
       "archive": [],
       "releases": [
         {
+          "tag": "native-renderer-test-3",
+          "notes": "> **This is an experiment, not an update.** Native can still crash or show a wrong picture. If you just want to play, use [1.1.1](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.1).\r\n\r\n## What's new since Test 2\r\n\r\n- **Native is a setting in the launcher now:** **Settings \u2192 Graphics \u2192 Renderer \u2192 Native**. No more command files. You can switch back to **Normal** at any time.\r\n- **Your own saves and settings.** Native uses the same saves as the normal renderer and makes a backup before it starts. Graphics settings such as Series S or X, resolution and DLSS count for it too.\r\n- **Resizable BAR is no longer required.** It is a setting that follows your BIOS. Native works without it, a bit slower.\r\n- **Fewer stutters.** Pictures come at even intervals, and more shaders are ready before you drive. Several of you reported 1% lows of 3 FPS, and this is meant to fix that.\r\n- **About 1.7 GB less video memory** than Test 2 on our test road.\r\n- **Better crash logs.** If the graphics card stops, the log now names the memory address. That is what we need to fix the crashes.\r\n\r\n## Is it faster?\r\n\r\n**It depends on the place.** On an open road native was faster. In the busy city both are about the same, because the graphics card is the limit there.\r\n\r\n| RTX 4070 SUPER with its memory limited like an 8 GB card, 1440p, Series X | Average FPS | 1% low | Peak VRAM |\r\n|---|---|---|---|\r\n| Open road, Normal | 60.0 | 33 | 5.6 GB |\r\n| **Open road, Native** | **64.7** | **44** | 5.8 GB |\r\n| Busy city, Normal | 49.8 | 31 | **6.6 GB** |\r\n| Busy city, Native | 47.7 | 34 | 6.9 GB |\r\n\r\nRyzen 9 7900X3D, 32 GB RAM, Windows 11, no frame generation, city with DLSS Quality. Mostly one flight each, and the road was measured with an earlier build of this test. **No real 8 GB card has been tested.** Native still needs a little more memory than Normal, so an 8 GB card can stutter in the city.\r\n\r\n## Known problems\r\n\r\n- **Crashes with \"GPU device removed\"** on some cards, reported on an RTX 4070 and an RX 7800 XT. We don't know the cause yet. **Your logs from this test help most here.**\r\n- **RX 6000 and older AMD cards** crash right after the start. Native needs RX 7000 or newer.\r\n- **Small black boxes on sunny ground** for 5 to 6 seconds while your save loads. They go away by themselves.\r\n- **Not working with Native yet:** HDR, Ray Reconstruction, Neural Rendering, FSR, XeSS and mods. Some other settings have no effect either.\r\n\r\n## You need\r\n\r\n- **Windows 11 24H2** or newer\r\n- **NVIDIA RTX 30 or newer, or AMD RX 7000 or newer**, with a current driver\r\n- The same game version that Vodka uses (1.0.2.1) and plenty of free disk space\r\n\r\n## How to test\r\n\r\n1. **Copy your saves** to a safe place. Native uses your real ones.\r\n2. Extract `vodka-continued-native-test-3.zip` into a **new, empty folder**, not over your Vodka folder.\r\n3. Start `vodka-continued-launcher.exe` and choose **Settings \u2192 Graphics \u2192 Renderer \u2192 Native**.\r\n4. Press **Play**. The first start prepares the shaders. That took 10 minutes on our Ryzen 9 and takes longer on smaller processors. Please don't skip it, or the game stutters while you play.\r\n\r\nTest 1 and 2 are not needed any more. You can delete their folders and `%LOCALAPPDATA%\\VodkaContinued\\Native`. **That folder also holds the saves you made with them.**\r\n\r\n## Please tell us\r\n\r\nUse **Settings \u2192 Launcher \u2192 Send a report** after you played, or post in the beta channels on Fluxer or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues) with \"Native Test 3\" in the title:\r\n\r\n- Did it crash? Where, and after how many minutes?\r\n- FPS and 1% low compared with **Normal** in the same place with the same settings\r\n- What looks wrong, best with a picture\r\n\r\n<details>\r\n<summary>What we checked</summary>\r\n\r\n- **Built from source** on our PC. The branch is [test/native-renderer](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/test/native-renderer).\r\n- **592 automated tests** of the native renderer pass, with and without Resizable BAR. One more is skipped, because Microsoft Defender stops it: it changes a copy of a Windows program. Native changes a copy of **your game program** in the same way.\r\n- **This package** was started through the launcher, loaded a save and flew through the city for a minute without a crash.\r\n- An earlier build of this test ran 19 minutes through sun, rain and night without a crash.\r\n- **Not checked:** AMD and Intel cards, real 8 GB cards, missions and long sessions.\r\n\r\n</details>\r\n\r\nThe native renderer comes from **Hustler** by **CoinTosser** and contributors. **Ibn_razzi** brought it to Vodka Continued ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)), with parts from **Darner**. Thanks to **Ary**, **Brodskive**, **Delta**, **Ditto**, **espeon**, **Nelby**, **Oli999**, **Serpent** and everyone else who tested Test 2!\r\n\r\nThe programs are not signed, so Windows or a virus scanner may warn. **Please do not turn your scanner off.** Stop there and tell us its name and message. Download only from this page and compare the file with `SHA256SUMS.txt`. License: GPL-3.0, with all notices in the package.",
+          "assets": [
+            "SHA256SUMS.txt",
+            "SHA256SUMS.txt",
+            "vodka-continued-native-test-3.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 100,
+              "url": "https://git.gtahub.st/attachments/0e69e3f4-09f7-446d-ae0f-4ced343a2e05",
+              "id": 23582,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 100,
+              "url": "https://git.gtahub.st/attachments/6a207168-3a7a-48dc-8187-56b737002242",
+              "id": 23583,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-native-test-3.zip",
+              "size": 34728622,
+              "url": "https://git.gtahub.st/attachments/f4d5cad1-000c-4ea3-9157-7cab7789b829",
+              "id": 23584,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-27T02:32:15Z"
+        },
+        {
           "tag": "native-renderer-test-2",
           "notes": "> **This is an experiment, not an update.** It started and reached the city on our PC, but it can still crash, freeze or show a wrong picture. If you just want to play, use [1.1.1](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.1).\r\n\r\n## Please replace Test 1\r\n\r\n**Test 1 closed itself a few seconds after the start, very likely on every PC. Sorry!** Its starter passed on the game folder in a form that the game cannot read, so one file was not found. Test 2 fixes that. **You do not have to start 1 Prepare.cmd again** if it finished with Test 1: extract Test 2, copy `game-folder.txt` and `dlss.txt` from the Test 1 folder into it and start **2 Play.cmd**.\r\n\r\n**Let the second preparing window finish** (about 7 minutes on a fast processor). It appears when you play for the first time. With **Play now** the game has to build shaders while you play. On our PC it then stood still for over a minute.\r\n\r\n## What it is\r\n\r\nVodka normally translates what the console version asks for, step by step. The **native renderer** draws directly from the game's own data instead, and prepares its shaders before you play.\r\n\r\n### First measurements\r\n\r\n| Same 30-second city flight, no DLSS | 1.1.2 Beta 3 | Native renderer |\r\n|---|---|---|\r\n| **1440p, 12 cores:** average FPS | 59.0 | **65.0 (+10%)** |\r\n| 1% low | 29 / 40 | **45 / 43** |\r\n| Peak VRAM | **5.7 GB** | 7.6 GB |\r\n| **1080p, limited to 6 cores:** average FPS | 61.5 | **66.1 (+7%)** |\r\n| 1% low | 33 / 40 | 44 / 37 |\r\n| Peak VRAM | **5.4 GB** | 7.1 GB |\r\n\r\nRTX 4070 SUPER (12 GB), Ryzen 9 7900X3D, 32 GB RAM, Windows 11, Series X, the game's own upscaling, 120 FPS limit, two flights each. One PC and one route, so your numbers will differ. Pictures at four matching spots showed nothing missing. **It needs clearly more video memory, and we have not tested 8 GB cards with it.** Expect it to run worse there.\r\n\r\nIt comes from **Hustler** by **CoinTosser** and contributors. **Ibn_razzi** brought it to Vodka Continued ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)), with parts from **Darner**. Thank you! We built this package from [this source](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/test/native-renderer/native) ourselves and did not take over any finished program.\r\n\r\n## You need\r\n\r\n- **Windows 11 24H2** or newer\r\n- **NVIDIA RTX 30 or newer, or AMD RX 7000 or newer**, with a current driver\r\n- **Resizable BAR** turned on in the BIOS\r\n- The same game version that Vodka uses (1.0.2.1) and plenty of free disk space\r\n\r\n**Missing for now:** HDR, Ray Reconstruction, and upscaling and frame generation for AMD and Intel.\r\n\r\n## How to test\r\n\r\n1. Save your work in other programs, in case the graphics driver crashes.\r\n2. Extract `vodka-continued-native-test-2.zip` into a **new folder**, not into your Vodka folder.\r\n3. Start **1 Prepare.cmd** and drag your game folder into the window. It asks before it downloads anything: the Direct3D 12 runtime from Microsoft (34 MB) and, if you want DLSS, files from NVIDIA (263 MB). Then it builds the shaders, which took 6 and a half minutes on our Ryzen 9 7900X3D.\r\n4. Start **2 Play.cmd**. On the first start, the game opens once to find out which shaders it needs. Go through its menu and start the story. It then closes by itself, prepares the rest and opens again.\r\n\r\n**It has its own saves, settings and shaders**, so you start a new game. Your normal Vodka and its saves are not touched.\r\n\r\n## Please tell us\r\n\r\nPost in the beta channels on Fluxer or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues) with \"Native Test 2\" in the title:\r\n\r\n- Graphics card, processor, memory and driver version\r\n- **How far did you get?** Prepare, first start, menu, city\r\n- How long did preparing take?\r\n- FPS compared with normal Vodka, **in the same place with the same settings**\r\n- What looks wrong, best with a picture\r\n- The newest `play-....log` from `%LOCALAPPDATA%\\VodkaContinued\\Native`. It can contain folder names of your PC, so have a look before you post it.\r\n\r\n## Remove it\r\n\r\nDelete the extracted folder and `%LOCALAPPDATA%\\VodkaContinued\\Native`. The second one also holds the saves of this test.\r\n\r\n<details>\r\n<summary>What we checked</summary>\r\n\r\n- **Built from source** on our PC, without downloads. The build scripts only compile.\r\n- **Read for safety:** the only downloads are Microsoft's and NVIDIA's files, and each is compared with a fixed checksum. The game itself gets no internet access. Microsoft Defender finds nothing. This is not a full security audit of more than 500,000 lines.\r\n- **Automated tests** on an RTX 4070 SUPER with Windows 11. They found one mistake that made rays hit nothing in a rare case, and we fixed it. One test cannot finish at the moment: it changes a copy of a Windows program, and Microsoft Defender stops that as suspicious (`Wacatac.H!ml`, an automatic guess). Preparing changes a copy of **your game program** in the same way. Defender found nothing in that one on our PC.\r\n- **Started and flown** on that PC, with all shaders prepared: no crash since the fix, and the picture looked right in the city by day.\r\n- **Not checked:** longer play, night and rain, missions, sound, controls, DLSS, 8 GB cards and AMD cards.\r\n\r\n</details>\r\n\r\nThe programs are not signed, so Windows or a virus scanner may warn, also about the game copy that preparing makes. **Please do not turn your scanner off.** Stop there and tell us its name and message. Download only from this page and compare the file with `SHA256SUMS.txt`. License: GPL-3.0, with all notices in the package.",
           "assets": [
@@ -3124,5 +3244,11 @@
       "baseline": true
     }
   },
-  "events": []
+  "events": [
+    {
+      "port": "Vodka Continued",
+      "text": "New release native-renderer-test-3",
+      "time": "2026-12-27T02:34:38.493869+00:00"
+    }
+  ]
 }
