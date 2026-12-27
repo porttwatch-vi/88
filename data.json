@@ -1,30 +1,16 @@
 {
-  "checked": "2026-12-27T03:50:46.541691+00:00",
+  "checked": "2026-12-27T03:52:31.772855+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 97.2,
         "testers": 251,
-        "fps": 36.3,
+        "fps": 36.4,
         "rt": "on",
         "render": 0.99,
         "vramGb": 11,
         "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "victory-bogdy",
-        "score": 94.7,
-        "testers": 156,
-        "fps": 31.2,
-        "rt": "on",
-        "render": 0.93,
-        "vramGb": 12,
-        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
@@ -38,6 +24,20 @@
         "rt": "on",
         "render": 0.92,
         "vramGb": 9.7,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "victory-bogdy",
+        "score": 94.4,
+        "testers": 157,
+        "fps": 31.3,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 12,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -103,7 +103,7 @@
       {
         "name": "vodka-rdna",
         "score": 90.6,
-        "testers": 112,
+        "testers": 111,
         "fps": 32.5,
         "rt": "on",
         "render": 0.81,
@@ -157,8 +157,9 @@
         }
       }
     ],
-    "updated": "2026-12-27T03:37:21.914Z",
-    "checked": "2026-12-27T03:50:46.541691+00:00",
+    "previousRanks": {},
+    "updated": "2026-12-27T03:52:10.804Z",
+    "checked": "2026-12-27T03:52:31.772855+00:00",
     "status": "ok"
   },
   "ports": {
