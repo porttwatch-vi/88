@@ -1,10 +1,11 @@
 {
-  "checked": "2026-12-27T02:12:30.478407+00:00",
+  "checked": "2026-12-27T02:28:44.734909+00:00",
   "ports": {
     "Tequila": {
       "url": "https://github.com/recompdev/tequila/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v0.7.2",
@@ -12,6 +13,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.2/SHA256SUMS.txt",
+              "id": 949380665,
+              "digest": "sha256:1fa8ca8cf1120f0c95080f12954bd7eafa7c76fc1dee458f937a50d966a2279a",
+              "updated": "2026-12-27T00:19:20Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 59975218,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.2/tequila-win64.zip",
+              "id": 949379622,
+              "digest": "sha256:2867cdb7221e29c2b18e4f347491e24e6382a07c97c3fb3ab1ac0fe0f6846d0a",
+              "updated": "2026-12-27T00:19:19Z"
+            }
           ],
           "date": "2026-12-27T00:19:29Z"
         },
@@ -22,6 +41,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.1/SHA256SUMS.txt",
+              "id": 944658122,
+              "digest": "sha256:5ab4fbfb5120b150d4dfa531fa7a58de645d302bfc427f602af9d8963f5586d0",
+              "updated": "2026-12-26T05:30:25Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 54476025,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.1/tequila-win64.zip",
+              "id": 944657007,
+              "digest": "sha256:aff51d8bab8cb6787d451f948cfe1688badac92b69701e8508a6015f3e381844",
+              "updated": "2026-12-26T05:30:24Z"
+            }
+          ],
           "date": "2026-12-26T05:30:32Z"
         },
         {
@@ -30,6 +67,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.0/SHA256SUMS.txt",
+              "id": 943918428,
+              "digest": "sha256:9cfeacb3a4187afe4d4dcfb05cd875c2df69edfe56942828ced1171f16b8dfca",
+              "updated": "2026-12-26T02:05:04Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 52416695,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.7.0/tequila-win64.zip",
+              "id": 943918159,
+              "digest": "sha256:7711f6b4543ad737b0343c66f29b1017c4c82f770c067bba3b29595e19485bef",
+              "updated": "2026-12-26T02:05:03Z"
+            }
           ],
           "date": "2026-12-26T02:05:12Z"
         },
@@ -40,6 +95,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.6.0/SHA256SUMS.txt",
+              "id": 932592693,
+              "digest": "sha256:28162be9a738f1872150a703e67a7c6fc91e44f9ffc3d1eacd8a27f126389fdc",
+              "updated": "2026-12-24T05:39:19Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 27392461,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.6.0/tequila-win64.zip",
+              "id": 932591710,
+              "digest": "sha256:08cf558593c71af8e68f7eaab64605a9005c1ac2500d3b6293f83d277940fea6",
+              "updated": "2026-12-24T05:39:19Z"
+            }
+          ],
           "date": "2026-12-24T05:39:23Z"
         },
         {
@@ -48,6 +121,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 84,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.2/SHA256SUMS.txt",
+              "id": 917346283,
+              "digest": "sha256:b282e85bcde64a694e83db6bec1dd00347d927ca7108799ec51938eadbcd87e3",
+              "updated": "2026-12-21T18:43:48Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 24642992,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.2/tequila-win64.zip",
+              "id": 917346060,
+              "digest": "sha256:6cca29f2337cfa8cf69cb1a0aa920eaf9bab134de718cc78cd383c5c1b7a302b",
+              "updated": "2026-12-21T18:43:47Z"
+            }
           ],
           "date": "2026-12-21T18:43:42Z"
         },
@@ -58,6 +149,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.1/SHA256SUMS.txt",
+              "id": 911999873,
+              "digest": "sha256:0369fd7de62ff562b1faa29997438413b4fe11a92bbebd2233ecf5194c2ffd6c",
+              "updated": "2026-12-20T18:31:35Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 24637212,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.1/tequila-win64.zip",
+              "id": 911999614,
+              "digest": "sha256:f9f517e242de698db747e8b12a9b65244e5b8c47b6629e29a1ad8937ac29728b",
+              "updated": "2026-12-20T18:31:34Z"
+            }
+          ],
           "date": "2026-12-20T18:31:30Z"
         },
         {
@@ -66,6 +175,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.0/SHA256SUMS.txt",
+              "id": 909268228,
+              "digest": "sha256:ae6db212c427b90afcf5310e66637554f693b1789e064146f416d680fdb3beff",
+              "updated": "2026-12-20T05:53:38Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 24582673,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.5.0/tequila-win64.zip",
+              "id": 909267952,
+              "digest": "sha256:c6b92c2a8b18c9b0da07286a5c6605cb1dd3bb36931ff9bc82623bdb06865a6f",
+              "updated": "2026-12-20T05:53:37Z"
+            }
           ],
           "date": "2026-12-20T05:53:32Z"
         },
@@ -76,6 +203,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.3/SHA256SUMS.txt",
+              "id": 904228696,
+              "digest": "sha256:7d0ce24f1ad88c2c3892e29fb196fe7fc2c57afae1e3ad329059191a539a8d1a",
+              "updated": "2026-12-19T03:27:38Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 22149371,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.3/tequila-win64.zip",
+              "id": 904228508,
+              "digest": "sha256:0467d3d9a5199ab809bd5d2de50aa64ab9cd03fceb58cb5f535c2983b528cca2",
+              "updated": "2026-12-19T03:27:38Z"
+            }
+          ],
           "date": "2026-12-19T03:27:29Z"
         },
         {
@@ -84,6 +229,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.2/SHA256SUMS.txt",
+              "id": 903780865,
+              "digest": "sha256:dacb7c07447639920df93a66a92a4ddfe71fde473a47507b22b59c5ea64d3fa5",
+              "updated": "2026-12-19T00:52:40Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 22111419,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.2/tequila-win64.zip",
+              "id": 903780663,
+              "digest": "sha256:d6cbd7ce2b1fccdf90e60facade5c7b6b470a56e3c29caa3385b373d0ae1f388",
+              "updated": "2026-12-19T00:52:39Z"
+            }
           ],
           "date": "2026-12-19T00:52:35Z"
         },
@@ -94,6 +257,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.1/SHA256SUMS.txt",
+              "id": 903533120,
+              "digest": "sha256:ec1b35c98e8d17fe2b41489437e30201993b7ead91fdd88265ffbfbfd00817d5",
+              "updated": "2026-12-18T23:32:36Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 22109281,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.1/tequila-win64.zip",
+              "id": 903532947,
+              "digest": "sha256:afd9e53aa6bec73fdc50c16ba6a8bd2ddc6328d9e01c6de477b7db0cf0ed7d7d",
+              "updated": "2026-12-18T23:32:36Z"
+            }
+          ],
           "date": "2026-12-18T23:32:26Z"
         },
         {
@@ -102,6 +283,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.0/SHA256SUMS.txt",
+              "id": 902487942,
+              "digest": "sha256:91ca8f9b660d66ed05452a8dd394f3c27582d370e507f5906f57ccc5aa133f95",
+              "updated": "2026-12-18T18:38:40Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 22061687,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.4.0/tequila-win64.zip",
+              "id": 902487726,
+              "digest": "sha256:3bb913f8536294a43cdc7299d93a8fe6c4c5c8b74d58bfced248e87a420d957d",
+              "updated": "2026-12-18T18:38:39Z"
+            }
           ],
           "date": "2026-12-18T18:38:34Z"
         },
@@ -112,6 +311,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 84,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.3.0/SHA256SUMS.txt",
+              "id": 892870612,
+              "digest": "sha256:0586120e045c529e9f658572a1b9f97d8b973c71b130ffaca83624d805553303",
+              "updated": "2026-12-16T22:57:28Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 19448044,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.3.0/tequila-win64.zip",
+              "id": 892870365,
+              "digest": "sha256:494ddccdd5665491e39e94e85629bf83e1e6904dab33a7e0827359a9289d6553",
+              "updated": "2026-12-16T22:57:27Z"
+            }
+          ],
           "date": "2026-12-16T23:26:04Z"
         },
         {
@@ -120,6 +337,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 249,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.3.0-pre/SHA256SUMS.txt",
+              "id": 887189740,
+              "digest": "sha256:3877f5e2cc68b2fbbd223a69997a4ee742e27f6b0c03db90c4f433185a9380e6",
+              "updated": "2026-12-15T21:18:25Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 19087306,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.3.0-pre/tequila-win64.zip",
+              "id": 887189503,
+              "digest": "sha256:0c20969da02c63be1d406414de72b1026782e7f8414f5bd1b5e1d95d5f18a85b",
+              "updated": "2026-12-15T21:18:24Z"
+            }
           ],
           "date": "2026-12-15T21:18:16Z"
         },
@@ -130,6 +365,24 @@
             "SHA256SUMS.txt",
             "tequila-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 249,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.2.0/SHA256SUMS.txt",
+              "id": 870426931,
+              "digest": "sha256:11f7fcf4953bfc1a8bd546c82c69a3edcff94eee6b1b7ec8836577bf0e47046d",
+              "updated": "2026-12-12T14:28:24Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 17976107,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.2.0/tequila-win64.zip",
+              "id": 870426671,
+              "digest": "sha256:ea85d99d77fac8f90e704af1949cc5141e32ce493bb00b799d5fbcf5a1b50146",
+              "updated": "2026-12-12T14:28:24Z"
+            }
+          ],
           "date": "2026-12-12T14:28:21Z"
         },
         {
@@ -138,6 +391,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 249,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.1.0/SHA256SUMS.txt",
+              "id": 867198821,
+              "digest": "sha256:2777ed4878e621e630afafbe5a222c56b90ad7b9fe64adcc57203f11635abae2",
+              "updated": "2026-12-11T20:49:31Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 17666004,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.1.0/tequila-win64.zip",
+              "id": 867198636,
+              "digest": "sha256:7937edad31dc58ff4ed9b6664c3790ce5e8be84a8f4428815533e401d3fa42da",
+              "updated": "2026-12-11T20:49:30Z"
+            }
           ],
           "date": "2026-12-11T20:14:40Z"
         }
@@ -148,6 +419,7 @@
       "url": "https://git.getmandy.ch/Mandy/Mandy/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v2.2.2",
@@ -157,6 +429,40 @@
             "SHA256SUMS.txt",
             "mandy-linux64.tar.gz",
             "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 25678848,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.2/Mandy.exe",
+              "id": 19,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 169,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.2/SHA256SUMS.txt",
+              "id": 22,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-linux64.tar.gz",
+              "size": 62214989,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.2/mandy-linux64.tar.gz",
+              "id": 21,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 83060754,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.2/mandy-win64.zip",
+              "id": 20,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-27T01:16:57Z"
         },
@@ -168,6 +474,32 @@
             "SHA256SUMS.txt",
             "mandy-win64.zip"
           ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 24617472,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.1/Mandy.exe",
+              "id": 16,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 82,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.1/SHA256SUMS.txt",
+              "id": 18,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 51747325,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.1/mandy-win64.zip",
+              "id": 17,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-25T21:53:33Z"
         },
         {
@@ -177,6 +509,32 @@
             "Mandy.exe",
             "SHA256SUMS.txt",
             "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 24293376,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.0/Mandy.exe",
+              "id": 13,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 82,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.0/SHA256SUMS.txt",
+              "id": 14,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 47440556,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.0/mandy-win64.zip",
+              "id": 15,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T22:46:52Z"
         },
@@ -188,6 +546,32 @@
             "SHA256SUMS.txt",
             "mandy-win64.zip"
           ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 20776960,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.4/Mandy.exe",
+              "id": 10,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 82,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.4/SHA256SUMS.txt",
+              "id": 11,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 29998496,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.4/mandy-win64.zip",
+              "id": 12,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-21T22:26:00Z"
         },
         {
@@ -197,6 +581,32 @@
             "Mandy.exe",
             "SHA256SUMS.txt",
             "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 20758528,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.2/Mandy.exe",
+              "id": 7,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 82,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.2/SHA256SUMS.txt",
+              "id": 8,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 29994349,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.2/mandy-win64.zip",
+              "id": 9,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-20T01:01:00Z"
         },
@@ -208,6 +618,32 @@
             "SHA256SUMS.txt",
             "mandy-win64.zip"
           ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 19612160,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.1/Mandy.exe",
+              "id": 4,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 82,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.1/SHA256SUMS.txt",
+              "id": 5,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 27988726,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.1/mandy-win64.zip",
+              "id": 6,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-18T05:29:00Z"
         },
         {
@@ -218,6 +654,32 @@
             "SHA256SUMS.txt",
             "mandy-win64.zip"
           ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 19622400,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.0/Mandy.exe",
+              "id": 1,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 158,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.0/SHA256SUMS.txt",
+              "id": 2,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 27949550,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.1.0/mandy-win64.zip",
+              "id": 3,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-17T19:34:00Z"
         }
       ],
@@ -227,12 +689,23 @@
       "url": "https://git.gtahub.st/TrustNo1/Darner/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v2026.12.26.01",
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**The first start takes a bit longer once.** Only the shaders that changed are prepared again.\n\n**There is one Darner.** If you come from a version with \"Classic\" or \"Native\" in F1: Classic was the old way to run the game and is gone since v2026.12.25.01. Resizable BAR isn't needed, but the game is faster with it.\n\n**The big ones**\n- **XeSS frame generation** works. Pick it in F1 > Picture > Frame gen type, and turn frame generation on.\n  - It makes 2x on NVIDIA and AMD cards. Intel Arc can make more.\n  - You need Intel's files once. If they're missing, **Save and restart now** appears under Frame gen type: Darner fetches them and restarts the game. They aren't inside darner.exe.\n  - It needs DLSS or FSR as the upscaler. XeSS as an upscaler isn't there yet.\n  - We tried it on one NVIDIA card. AMD, Intel and HDR are untested, so please tell us how it goes.\n- **Long sessions:** the frame rate should drop much less after an hour or more, and on fast drives.\n- **Ultrawide:** the HUD, menus, map, fades and icons in the world fit wide screens. 16:10 and 4:3 too, with **Ultrawide compatibility** on Enabled. The size is in **Ultrawide UI scale**. The mouse and the map cursor are where they belong.\n- **First person** goes through the game's own prompt, so a controller reaches it. Each view has its own field of view, on foot and in vehicles.\n- **Frame generation:** 3x and above can stutter on some RTX 40 cards, and 2x runs evenly. With FSR, your car's rear is no longer copied onto the road, but its shadow can still show up twice.\n- **Half-second freezes with Streamline:** if they keep coming, Darner switches to its own frame generation by itself. Not if you picked Streamline yourself.\n\n**New**\n- **5120x2160** in Resolution\n- **Car detail distance** in F1 > Picture: how far cars keep their full detail\n- **Volumetric ray marching quality**: how finely fog and light shafts are drawn\n- **Fog and smoke filter** and **Water reflections filter**, both off by default. They may help against patterns in fog and grain in water.\n- **Lean on motorcycles and bicycles** with Num8 and Num5 (TrueKeys)\n- **Steam Controller (2026)** on its wireless dongle: gyro aiming and vibration in the grips. It needs `SDL3.dll` beside darner.exe, and Steam closed. Cable and Bluetooth don't work yet.\n- **Button prompts for the Nintendo Switch Pro Controller** and paired Joy-Con\n- One half of a 12 or 16 core Ryzen for the game, in F1 > Display. Off by default: it helps some PCs and costs a little on others.\n- The benchmark and settings advisor has its own row in F1, and the search finds it.\n- `DARNER_PC_CONTROLS=external` keeps Darner's keyboard and mouse off completely, for players who use another program for that.\n\n**Mods**\n- Mods that read the controller for their menus can do so again.\n- A mod with its own keyboard and mouse controls should get them now, and Darner's step aside. Please tell us if one doesn't.\n- Loaders beside darner.exe (`winmm.dll`, `xinput1_4.dll`) are picked up again. Shaders that mods bring are converted at the next start.\n- Other programs' .dll files beside darner.exe no longer stop the start. If one inside `native` does, Darner names the file.\n- Ordinary mods go into a `mods` folder beside darner.exe. VISE goes into the `native` folder, the whole archive with all its folders.\n\n**Fixed: picture**\n- Dark triangles on glass below full resolution\n- Ray-traced sun shadows of trees and bushes: leaves instead of solid cards\n- Rooms that stayed dark on AMD cards with ray tracing off\n- Rough leaf edges when Temporal anti-aliasing was set to 0\n- Ray Reconstruction: steadier dark areas, and steadier light in corners with raw reflections on\n- Leaves at night keep their light longer, so they should flicker less\n- Raw reflections after a restart from F1\n- Sunlight on the right side of very wide pictures\n- NVIDIA Frame Warp turns evenly with a controller\n\n**Fixed: crashes and starts**\n- A crash when a picture setting is changed while playing\n- A crash that could follow a teleport with the trainer. Teleports now wait until the map or pause menu is closed.\n- Two rare crashes of the game itself\n- The game starts on PCs where Windows' address randomizing is off\n- A file that was only damaged in the PC's memory is read again before the game calls it damaged. Missing game files are named at the start.\n- After the graphics card stopped at a shadow, all shadow settings that may be behind it go back to default by themselves\n- Linux: after a lost graphics card, the next starts are no longer very slow\n\n**Fixed: controls and sound**\n- Xbox controllers vibrated much too hard while driving, and the trigger kept vibrating with the map open\n- Calls on the DualSense speaker sounded robotic. A call should also stay there when police radio plays.\n- TrueKeys: left click throws what you aim and no longer punches as well\n- Radio menu keys in aircraft\n- I J K L turn your character in clothes stores with TrueKeys\n- L1, R1, L2 and R2 prompts look like the real buttons, and punctuation keys show the sign on your keyboard\n- With a Steam Controller and a DualSense connected, only the one you play on vibrates\n\n**Fixed: F1, saves and settings**\n- Clicks in F1's lists hit the right row\n- F1 and F3 show how many pictures frame generation really makes, and why there are fewer or none. That covers RTX 40 cards that stay at 2x with Streamline.\n- HDR paper white, Alt + Enter and \"Tearing\" off count as they should\n- Frame pacing on Auto no longer holds a fast PC back after the start\n- Rows that do nothing by themselves say so and name the ones that count\n- Importing a save waits while the folder is in use, and says how it went. A full drive or a refused file is no longer called a damaged save.\n- Photos and settings work with Darner's folder on a drive G:, T: or R:\n- **Zip logs** takes the settings and key files too\n\nIf you made your shaders with `DARNER_RR=1`: delete `native\\render.pack` once.\n\n**Known problems**\n- Some players still lose the graphics card (\"device removed\"). Your card isn't broken. Please send the log.\n- Ray-traced local or sun shadows above the default can cause that. Put both on Default if it happens to you.\n- On Linux with NVIDIA cards the game can break as the world appears.\n- Blue lights along edges while it rains, for a few players\n- Hot tub water flickers for some. NVIDIA Reflex on helps.\n- Objects mirrored in glass can change color for a moment.\n- Lines around clouds, and a sun without lens flare, for some players\n- DLSS frame generation works on the main display only.\n- ReShade beside darner.exe isn't loaded. It goes into the `native` folder.\n\n**Credits:** pull requests by tikD1337 (long sessions, F1's lists, outside controls, clearer logs), OZeT (first person, fields of view), ntsthay (Ray Reconstruction and raw reflections), Voryn (car detail distance), CarpetHead (leaf shadows), XBytez32 (Nintendo prompts) and vimm (punctuation keys). Patches by LooN (ultrawide interface), LazyRedCat (map cursor, after VI-Ultrawide by outcome and PicaroDL), SMT (Steam Controller) and Badjo (leaning). XeSS frame generation follows Vodka and MrEikka's jaxe. The fog and water filters come from PengVIn, the light in very wide pictures from kelvaroq by way of Vodka. The full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 6123c1d22903d987f9325cb4fb4a3a56f3a0195564e56394e9de61c49b67245c\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 39424512,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.26.01/darner.exe",
+              "id": 22997,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T17:33:25Z"
         },
@@ -242,6 +715,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 38256128,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.25.01/darner.exe",
+              "id": 22188,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-25T22:42:41Z"
         },
         {
@@ -249,6 +732,16 @@
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**New (Native)**\n- **DLSS 5 in several passes:** \"NR Passes\" in F1 runs DLSS 5 again on its own result, up to 10 times. Every pass costs speed and graphics memory, so start with 2. Passes your card has no room for are left out.\n- **DLSS 5 color tone:** \"NR Color Tone\" in F1. At 100% you get DLSS 5's own colors, as before. At 0% the game keeps its colors, and only light and detail change.\n\n**Fixed (Native)**\n- Stains and other marks on surfaces no longer lose whole squares.\n- The benchmark in F1, and skipping the start screen, work with TrueKeys on.\n- A shortcut or launcher that starts darner.exe with the game's path gets Native now, as a double click does. It used to start Classic without saying so. If other launch options keep you on Classic, Darner tells you.\n- A second controller with a stuck button no longer holds that button down in the game (Native).\n- Aspect ratio in F1 is greyed out where it does nothing, and says why (Native).\n- If your card has no DLSS frame generation, automatic goes on with FSR, and F1 says why.\n- The game's window keeps its shape when you pull its edge.\n- Some PCs with an older Windows were told they have no Resizable BAR although it was on. Darner now asks Windows for it the right way, which helps on part of them.\n- On some PCs preparing the shaders failed, and they were made during play instead. They are prepared before play now.\n- A crash at the start that came down to bad timing, and a texture that could get lost the same way.\n- F1 names the sharpening that is on by default (0.2). It said \"off\".\n\n**Native or Classic: which one do you get?**\n- **Native** is the default. Darner makes a real Windows program from your copy of the game. It's the faster one, and new features go here.\n- **Classic** is the old way. Darner runs the console version and translates it while you play, so it's usually slower. From now on it only gets fixes for problems that break the game.\n- **Native needs Resizable BAR.** If it's off, or your PC doesn't support it, you are stuck on Classic until it's on. It's a setting in your PC's BIOS, and NVIDIA's and AMD's own apps show whether it's on.\n- Native also needs a card with hardware ray tracing (DXR 1.1) and mesh shaders. Cards without them, such as the GTX series, always use Classic.\n- To choose yourself: press F1, search for **Start the game as**, and pick one. The game restarts.\n\n**Known problems**\n- The game can close while the world loads if **Skip cutscenes** in F1's trainer or **Frame gen paused in cutscenes** is on. If that happens to you, switch both off and restart.\n- Clothes can flicker between colors for some players in Native.\n- Some players still lose the graphics card in the native version (\"device removed\"). If it happens to you, please send the log.\n- Streamline closes the game for some players. If it does for you, set **Frame generation pacing** in F1 to \"darner\".\n- AMD and Intel cards have not been shown to work with the native version yet. If something is wrong there, use Classic and send us the log.\n\n**Credits:** the lost texture was found by StayPRO#4404. The native version is built on Hustler by CoinTosser (GPL-3.0-or-later), which is built on larp by CNF and LarpCity. TrueKeys is by FiveNine. The full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 64cec5aa7c476107e2d587d13bf756a59e80d450c0685ce7af4323a53981e1de\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 74113024,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.24.04/darner.exe",
+              "id": 21458,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-25T03:38:18Z"
         },
@@ -258,6 +751,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 74094080,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.24.03/darner.exe",
+              "id": 21339,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-25T01:32:53Z"
         },
         {
@@ -265,6 +768,16 @@
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**New**\n- **Keyboard and mouse: TrueKeys** by FiveNine is now the default in the native version, with its own key prompts and mouse camera. Darner's own controls are still there: press F1, search for **Keyboard and mouse controls**, pick Darner and restart the game.\n- **Built with PGO:** the compiler used a recording of real play to speed up the code that runs most. It helps the processor side, so expect the most where the processor is the limit. The idea came from StayPRO#4404.\n- PlayStation controllers: the touchpad moves and zooms the map in the native version.\n- New frame caps in F1: 116, 138, 158, 165 and 224.\n- F1 can turn off the words that name the camera view when it changes.\n\n**Graphics (Native)**\n- Ray Reconstruction now gets reflections, glass, water and moving things much as it does in Classic.\n- Turning Ray Reconstruction off, or picking another upscaler, brings the game's own reflection filters back without a restart. Reflections could stay grainy before.\n- Darner's own frame generation shows its pictures more evenly.\n- The picture fits your monitor at the start, as in Classic.\n- Changing a graphics setting quickly no longer rebuilds the picture at every step.\n\n**Crashes and starting (Native)**\n- A crash at the start with the cutscene option on is fixed.\n- If a graphics driver crashes while it prepares a shader, that shader is left out and the rest is still made. This is meant for the crash on AMD cards, but we haven't been able to test it on one.\n- If the game closes just as Streamline starts, \"automatic\" uses Darner's own frame generation the next time.\n- Skipping the shader preparation once no longer keeps it from running later.\n- A crash from too many visible objects is prevented, in Native and Classic.\n- The log says more when a graphics card stops responding.\n\n**Fixes**\n- Mods that change what the game reads from its files should work in the native version now. Please send a log if yours doesn't.\n- NVIDIA's files next to darner.exe are found in the native version.\n- The pause menu's own entries react to every press.\n- DualSense: haptics play whenever the motors rest. Not tried on every controller yet.\n- F1's benchmark stops by itself if it hangs and says why, and a moved mouse no longer disturbs it.\n- Auto-detect picks Series X for cards with 10 to 12 GB and DLSS.\n\n**Native or Classic: which one do you get?**\n- **Native** is the default. Darner makes a real Windows program from your copy of the game. It's the faster one.\n- **Classic** is the old way. Darner runs the console version and translates it while you play, so it's usually slower.\n- **Native needs Resizable BAR.** If it's off, or your PC doesn't support it, you are stuck on Classic until it's on. It's a setting in your PC's BIOS, and NVIDIA's and AMD's own apps show whether it's on.\n- Native also needs a card with hardware ray tracing (DXR 1.1) and mesh shaders. Cards without them, such as the GTX series, always use Classic.\n- To choose yourself: press F1, search for **Start the game as**, and pick one. The game restarts.\n\n**Known problems**\n- Some players still lose the graphics card in the native version (\"device removed\"). We're looking for the cause. If it happens to you, please send the log.\n- Streamline closes the game for some players. If it does for you, set **Frame generation pacing** in F1 to \"darner\".\n- Tested on an NVIDIA RTX card with Resizable BAR. AMD and Intel cards have not been shown to work with the native version yet. If something is wrong there, use Classic and send us the log.\n\n**Credits:** TrueKeys by FiveNine (GPL-3.0-only), with key pictures by Kenney. Three fixes by groster17800 (#1182, #1183, #1184); the one for visible objects goes back to work by grosterr and sanleesam in Vodka. PGO idea by StayPRO#4404. The native version is built on Hustler by CoinTosser (GPL-3.0-or-later), which is built on larp by CNF and LarpCity, with parts from Vodka by skuza. The full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 8ae54ec9af21917e8c019cdea385626490fc4972a4ae9228161399d6544a396b\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 72794624,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.24.02/darner.exe",
+              "id": 20920,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T20:40:45Z"
         },
@@ -274,6 +787,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 71936000,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.24.01/darner.exe",
+              "id": 20796,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T16:48:38Z"
         },
         {
@@ -281,6 +804,16 @@
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**Darner now runs the game as a native Windows program.** It makes that program and its shaders on your PC, from your own copy of the game.\n\n**Faster**\n- Higher frame rates than the classic way in our test at 1440p. How much depends on the card and the place. The fps increase is credited to **mitto#8477**.\n- Everything is prepared for your graphics card before the game opens, so there is far less stutter while you play.\n\n**The first start takes a while, once**\n- Darner makes its shaders and prepares them, with a progress window. That took 11 minutes on a 16-thread processor and takes longer on slower ones. Leave it running.\n- **Play now** skips the rest, but then the game stutters until everything is prepared.\n- If it is interrupted, start Darner again and it goes on with what is missing.\n- Have about 10 GB free. You don't need to delete old caches or folders. Your saves and settings stay as they are.\n- A new graphics driver means preparing again.\n\n**Native or Classic: which one do you get?**\n- **Native** is the default. Darner makes a real Windows program from your copy of the game. It's the faster one.\n- **Classic** is the old way. Darner runs the console version and translates it while you play, so it's usually slower.\n- **Native needs Resizable BAR.** If it's off, or your PC doesn't support it, you stay on Classic until it's on. It's a setting in your PC's BIOS, and NVIDIA's and AMD's own apps show whether it's on.\n- Native also needs a card with hardware ray tracing (DXR 1.1) and mesh shaders. Cards without them, such as the GTX series, always use Classic.\n- To choose yourself: press F1, search for **Start the game as**, and pick one. The game restarts.\n\n**Good to know**\n- Darner also uses Classic on its own where the native version can't run, and the log says why.\n- Tested on an NVIDIA RTX card with Resizable BAR. AMD and Intel cards and 8 GB cards have not been tested with the native version yet. If something is wrong there, use Classic and send us the log.\n\n**Credits:** fps increase: mitto#8477. The native version is built on Hustler by CoinTosser (GPL-3.0-or-later), which is built on larp by CNF and LarpCity, with parts from Vodka by skuza and an effect switch from ZiZc3's VI-Patch. The full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 66fdf3b35521db3fd47bc77461aa9831aca0e6cdeebc5a8bc2ddecd2d5511cb6\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 71813120,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.23.01/darner.exe",
+              "id": 20347,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T05:38:33Z"
         },
@@ -290,6 +823,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 47700480,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.22.01/darner.exe",
+              "id": 18954,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-22T15:13:13Z"
         },
         {
@@ -297,6 +840,16 @@
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder. A `dlss5-compat\\` folder from an earlier release still works.\n\n**New**\n- F1 > Picture > Anisotropic filtering.\n- DualSense: L2 and R2 each get their own trigger strength (F1 > Controls).\n- F1 > Pause menu entries: off leaves the pause menu as the game has it.\n- Preload window: follows the Windows light/dark theme, new look, and a \"start the game when done\" box.\n- HDR: reads the display that holds the window and reads it again when the window moves; brightness overrides.\n- Frame Warp works together with DLSS frame generation. Added by davetheshrew.\n\n**Fixes (mouse and keyboard)**\n- AZERTY and other layouts: letters written in controls.ini now press only the key printed with that letter (Q and A no longer trigger each other).\n- Space handbrakes again in a car; more keys press their controller buttons on foot (Crouch / Back, Interact, D-pad Right, Look behind).\n- The game's menus take the mouse in every layout (Classic and Custom too).\n- World map: the cursor stays under the mouse, also on ultrawide screens.\n- Controller: the first button of an F1 shortcut no longer opens the map or the pause menu.\n\n**Fixes (picture and start)**\n- Windows 10: the D3D12 runtime is back inside darner.exe, so the game starts on a fresh install again.\n- The game starts without MicrosoftGame.config.\n- Reflections under Ray Reconstruction keep their history on brushed metal (elevators). Added by luoshengjin.\n- Lighting estimate: about a dozen accuracy fixes, steadier light on thin bars, and faster passes. Added by Thalez.cs.\n- DLSS: jitter rounding fix; a log note when the render size differs from NVIDIA's suggestion, and a warning for removed presets.\n\n**Faster**\n- Shader translation: loop optimisations and a faster path for one costly shader pattern.\n- Faster texture decoding.\n- Shader preload spreads a short pipeline list over every process.\n- Frame polling no longer gives up the thread on zero-wait checks. Added by andrewpozdnakov7.\n\n**Changed**\n- Larger record pool, guarded when full. Added by Doubao.\n- Optional automatic texture drop (`DARNER_AUTO_TEXTURE_DROP=1`, off by default).\n\n**Note:** test exes named v2026.12.20.21 or higher from the help channel are test builds; use this release unless HQ asked you to keep testing one.\n\nsha256 of darner.exe: f7804b92179c04086d5ebce0eba8bc0e13caf2da28be65834a1d290fbb89f03e\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 50489856,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.20.01/darner.exe",
+              "id": 18137,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-20T20:26:13Z"
         },
@@ -306,6 +859,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 50323968,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.18.02/darner.exe",
+              "id": 17243,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-19T02:07:01Z"
         },
         {
@@ -313,6 +876,16 @@
           "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder. A `dlss5-compat\\` folder from an earlier release still works.\n\n**Fixes (mouse and keyboard, Classic PC and Custom layouts)**\n- On foot, the Jump, Crouch, Enter vehicle, Cover, Interact, D-pad Right, D-pad Up and Look behind keys (and the Jump / Crouch / Take cover (on foot) rows) press the controller button itself, so the prompts that read it answer: greeting a character, a puzzle's \"Take it out\", studying an animal, a thrown item's arc, a focus menu's choices, Exit in close-up reading. Holding D-pad Up opens a phone app again.\n- The phone's camera app is treated as the phone: Back exits, Up / Down and the mouse wheel zoom, Left / Right change the filter.\n- Keyboard driving: Ctrl and the handbrake key reach the phone and menus in a car; under a shop's menu (respray) the keys work as on any menu, so Back leaves it without stepping to the next option; the car still drives with the phone out.\n- Keys on play-only action rows (Jump (on foot) and the like) no longer block Confirm or Back under menus, the map and the phone.\n- Darner layout: the right mouse button no longer opens the weapon wheel while driving.\n\n**Changed**\n- F1: Bars beside the pause menu and map is a live row (`DARNER_PAUSE_BARS`), and the saved choice applies at the next start.\n- The log notes the game's on-screen parts when they change (first 300 per run), to help add screens Darner doesn't know yet (`DARNER_LOG_HUD=0` turns it off).\n\n**Note:** test exes named v2026.12.18.21 or higher from the help channel are test builds; use this release unless HQ asked you to keep testing one.\n\nsha256 of darner.exe: 7533e22a0202f3034c62814028bdcfd1be2336a3bf642d1a2be9d4636d85bfd7\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 46744064,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.18.01/darner.exe",
+              "id": 17081,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-18T20:38:01Z"
         },
@@ -322,6 +895,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 48779776,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.17.01/darner.exe",
+              "id": 16647,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-18T00:32:24Z"
         },
         {
@@ -329,6 +912,16 @@
           "notes": "**New**\r\n- **Startup screen:** Xbox and PlayStation themes, switched by the controller you're using, each with its own sounds.\r\n- **F1 > Settings > Export / Import controls:** save and load only your key bindings and your controller's button bindings and macros, in `darner-controls-export.ini`. Both are also at the top of the Controls page.\r\n- **Export / Import settings** now include your controller's button bindings, combos and macros too.\r\n\r\n**Fixes**\r\n- Darner layout: Shift no longer makes you jump, and Q, E, F (interact) and R (put the phone away) work again in play.\r\n- Dark blocks with Darkening changed: the shading under them now keeps the game's own gradient. `DARNER_POSTFX_GUIDE=0` goes back to the old way.\r\n\nsha256 of darner.exe: f67f8126a127c9384f79d2caa042d4b720ab6f855879abf397562e6a0bb02435\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 330503168,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.16.03/darner.exe",
+              "id": 15978,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-16T23:47:57Z"
         },
@@ -338,6 +931,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 330366976,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.16.02/darner.exe",
+              "id": 15907,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-16T21:10:10Z"
         },
         {
@@ -345,6 +948,16 @@
           "notes": "**Faster**\r\n- **ReBAR is on by default.** The game writes straight into the graphics card's memory where the card allows it. F1 > ReBAR memory (Memory section) turns it off if your card or board has trouble with it; it needs ReBAR on in the BIOS to do anything.\r\n- **Less CPU work every frame.** Texture uploads go out in one call, heap and buffer objects are written in place in card memory, and the watched memory ranges are looked up faster.\r\n- **Work moved off the game's own threads.** Buffer views and streamed textures are made ahead on worker threads. Card memory heaps are made ahead too, and given back near the memory budget.\r\n- **Thread scheduling:** the render and recording threads stay at high priority and background shader compiles run at idle.\r\n\r\n**New**\r\n- **DLSS 5 neural rendering works on HDR10 screens.** It looked washed out before. Ported from Vodka by skuza (by GCSC666), thanks!\r\n- **F1 right panel:** a row's choices always stay visible. A long description gets smaller text first, then is cut with \"\u2026\". The Now and Waiting for a restart boxes take half the room.\r\n- **Extra small text size** in F1, below Small. Small stays the default.\r\n\r\n**Fixed**\r\n- **Square blocks in the sky** with \"Dark screen edges\" and \"Screen overlay\" turned off: the local exposure and the final picture now leave out the same effects, so the sky is clean and shaded walls against a low sun stay clean too. By GCSC666, thanks!\r\n- **Tiles near shores on the water:** the water's light no longer breaks on bad values at the shoreline. By GCSC666 (Water Test W1), with safeguards by GIMZZY, thanks!\r\n- **The camera turning on its own with a flight stick, throttle or pedals plugged in:** these are no longer read as a controller.\r\n- **F1 > Ray tracing on cards with 8 GB or less:** \"Hardware\" is kept for the next start. It was lost before, and the row now shows Off when that is what runs.\r\n- **A crash after long play in busy scenes** (the game ran out of a kind of graphics record and wrote to address 0): the record now waits until one is free. Following LinkoArts and Jaxe, ported by GCSC666, thanks!\r\n- **3D textures:** thick 3D textures are laid out in whole slabs, with address tests. Ported from Vodka by skuza (by GCSC666), thanks!\r\n\r\n**Known issues**\r\n- The first start after this update may prepare some shaders again.\r\n- Supersampling runs only with a factor that gives 3840x2160 (1.5x at 2560x1440, 2x at 1920x1080); other factors are left out.\r\n- If something looks wrong after the last update's shader changes, these put the old behaviour back: `DARNER_FAST_FP=0`, `DARNER_OPT_MORE=0`, `DARNER_SMEM_VEC=0` (shader translator; the shaders are prepared again), `DARNER_UNREAD_PARTS=1` (black tiles), `DARNER_RT_COUNTS=host`.\r\n- Reflections can sit a little off what they reflect when the scene is drawn at a size other than 2560x1440 (for example DLSS Quality at 1440p). Upscaler mode native DLAA at 1440p avoids it.\r\n- Phone camera photos have a black band across the top in the phone's gallery.\r\n- Native 4K with Upscaler off is heavy: on cards below the top tier, use DLSS with native DLAA or a quality mode for playable frame rates.\r\n- With the F3 numbers panel open, the slowest frames are about 13% slower. Close it for the best frame rate.\r\n- Changing a game setting that rebuilds the picture (such as Soft shadows) in the middle of a game can end it. Change those in the main menu, or start again after changing them.\r\n- Settings on F1's Untested page above their default can break shadows. Leave them at default.\r\n- Frame generation at a base rate under about 40 frames a second ghosts on fast motion; 2x is the cleanest.\r\n- DLSS 5 is very heavy on RTX 20 and 30 cards, whatever its strength.\r\n- Ray Reconstruction can make water reflections look washed out and smeared. Turn it off (it's off by default) if that bothers you.\r\n- Ray Reconstruction on/off takes effect at the next start.\r\n- Integrated graphics (laptop and desktop APUs) are below the minimum and can lose the device in busy scenes.\r\n\r\n**Download:** `darner.exe` is about 320 MB. It is attached below and in the #releases channel on Fluxer.\r\n\r\nPut `darner.exe` where the old one was and start it. Settings carry over.\r\n\r\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\r\n\r\nsha256 of darner.exe: ad7f14494b21ee34906f31eba8cd25e893cfaa04d7720f6e0613d87d4b64b298\r\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 323585024,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.16.01/darner.exe",
+              "id": 15676,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-16T15:11:43Z"
         },
@@ -354,6 +967,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 323620864,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.15.01/darner.exe",
+              "id": 15349,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-16T05:20:21Z"
         },
         {
@@ -361,6 +984,16 @@
           "notes": "**New**\r\n- **Supersampling (F1 > Picture > Output):** Off, 1.25x, 1.5x or 2x. The title draws above the window size and Darner scales the picture down with its own filter, for a sharper, calmer image; the window stays at its size. Up to 3840x2160 (2560x1440 on Series S). Applies at the next start. Not with NVIDIA's (Streamline) frame generation.\r\n- **Vibration (F1 > Controls > Vibration):** a strength for the grip motors and one for the triggers (0\u2013100%), a switch for the title's own rumble, and switches for each driving effect: braking/ABS, wheel spin and drifts, gear shifts, engine damage, crashes and landings. Applies at once.\r\n- **Key press strength (F1 > Controls):** keys and mouse buttons bound to the left or right trigger press it at a set percentage, 1\u2013100%. Two bindable keys change it by 5% while playing.\r\n- **GPU temperature in F3:** turn it on under F1 > Stats panel. NVIDIA cards only.\r\n- **Delete a profile:** on the Who's playing? screen, press Square, X or Delete, then again to confirm. The saves go to the Recycle Bin. The first profile stays.\r\n- **NVIDIA Reflex Frame Warp (F1 > Picture), experimental and off by default:** shifts each picture to your newest mouse aim just before it is shown. **The NVIDIA runtime it needs (`nvngx_latewarp.dll`) is not provided:** it isn't in any public NVIDIA package yet, so Darner doesn't include it, and the option stays unavailable without it. **Don't use it for now anyway:** in its current state it looks bad, with smearing on fast turns, and it doesn't suit third person. How it is called was learned from reflex2-framewarp-reshade by chasmlol (MIT), thanks!\r\n\r\n**Fixed**\r\n- **Ray tracing off:** red, green and yellow speckles in reflections are gone.\r\n- **Linux/Proton:** DLSS and FSR files download without Windows PowerShell, and frame generation is no longer switched off when GPU scheduling can't be read.\r\n- **Shader cache:** release and source builds no longer wipe each other's compiled shaders; the existing cache is kept on the first start.\r\n- **F1:** an option a launcher sets through its variable now shows that value instead of the menu's.\r\n\r\n**Changed**\r\n- **Trainer:** \"No weapon wear\" is now \"Weapons stay clean\".\r\n- **Docs:** the setup, FAQ, troubleshooting, controls and environment variable pages are rewritten for today's darner.exe; the launcher .bat files work again.\r\n\r\n**Known issues**\r\n- Reflections can sit a little off what they reflect when the scene is drawn at a size other than 2560x1440 (for example DLSS Quality at 1440p). Upscaler mode native DLAA at 1440p avoids it.\r\n- Phone camera photos have a black band across the top in the phone's gallery.\r\n- Native 4K with Upscaler off is heavy: on cards below the top tier, use DLSS with native DLAA or a quality mode for playable frame rates.\r\n- With the F3 numbers panel open, the slowest frames are about 13% slower. Close it for the best frame rate.\r\n- With \"Dark screen edges\" and \"Screen overlay\" turned off, square blocks can show around treetops and birds against the sky. Turn both back on in F1 for a clean picture.\r\n- Changing a game setting that rebuilds the picture (such as Soft shadows) in the middle of a game can end it. Change those in the main menu, or start again after changing them.\r\n- Settings on F1's Untested page above their default can break shadows. Leave them at default.\r\n- Frame generation at a base rate under about 40 frames a second ghosts on fast motion; 2x is the cleanest.\r\n- DLSS 5 is very heavy on RTX 20 and 30 cards, whatever its strength.\r\n- Ray Reconstruction can make water reflections look washed out and smeared. Turn it off (it's off by default) if that bothers you.\r\n- Ray Reconstruction on/off takes effect at the next start.\r\n\r\n**Download:** `darner.exe` is about 320 MB. It is attached below and in the #releases channel on Fluxer.\r\n\r\nPut `darner.exe` where the old one was and start it. Settings carry over.\r\n\r\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\r\n\r\nsha256 of darner.exe: 88b4a3e1daf3525fb46e1ed36649741c7ae6ce4f0220d89e874a954f4366be20\r\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 321229824,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.14.08/darner.exe",
+              "id": 14430,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-15T00:38:05Z"
         },
@@ -370,6 +1003,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 318730240,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.14.02/darner.exe",
+              "id": 14314,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-14T20:36:13Z"
         },
         {
@@ -377,6 +1020,16 @@
           "notes": "**New**\r\n- **Upscaler off is really off:** with Upscaler `off` the title now draws its scene at the full output size (Series X, 16:9 outputs up to 3840x2160, every 1440-line output), with its own anti-aliasing and no upscaling. Before, it drew two thirds of the size and scaled it up, which looked soft at 4K. Native 4K costs far more frame rate than before; `DARNER_NATIVE_1440P=0` brings the old two thirds back.\r\n- **DLAA is easier to find:** the Upscaler mode `native` now reads **native DLAA**. Pick Upscaler DLSS and mode native DLAA for DLSS at full size.\r\n- **Xbox trigger rumble:** Xbox controllers now get the title's own trigger rumble on the trigger motors, plus driving feedback: braking and ABS on the left trigger, wheel spin, drifting, gear shifts and engine damage on the right, crashes and landings on both. `DARNER_IMPULSE_TRIGGERS=0` turns it off, `DARNER_IMPULSE_GAIN` sets the strength (0 to 2). Thanks to okone.\r\n\r\n**Fixed**\r\n- **Native 4K:** a dark overlay over most of the screen at native 4K, seen in rain, is gone.\r\n- **Photos with HDR on:** in-game photos taken with HDR on are no longer washed out.\r\n- **F3 panel:** the upscaler row says Off only when nothing upscales, and \"Title's own\" when the title still scales a smaller picture up.\r\n- **Restart from F1** (after a preload, clearing shaders or changing profiles) no longer crashes the old window and leaves two games open.\r\n- **Dark nights on some installs:** an older Darner package's shader folder two levels above `darner.exe` is no longer picked up.\r\n- **Controllers seen as a generic joystick:** both triggers no longer read as half pressed all the time, and mouse clicks are captured again in auto mode.\r\n- **DLSS 5:** with NVIDIA's own library it now waits for the frames to be presented, or stays off and says why, instead of running unstable.\r\n- **Sun shadows:** the sun shadow tile count is replaced, against square shadow blocks seen on some setups.\r\n- **Ray tracing off:** glass no longer leaves marks from its temporal pass.\r\n- **Shader preload menu:** its settings are kept when an override is blank, preload lists stay with their shader store, and limited preload workers end cleanly after the last batch.\r\n- **Linux / Proton on NVIDIA:** the F1 menu is no longer a solid block, ray tracing structures stay whole, upscaler and other frame-reset changes wait for the next start instead of crashing, and Proton 11.0-3's vkd3d-proton gets a clear stop with the reason instead of a silent crash.\r\n- **Startup errors:** a GPU start refusal is kept in the play log.\r\n\r\n**Changed**\r\n- **Ray Reconstruction preset:** the default choice reads Auto (F), and the help warns that preset E leaves trails.\r\n- **Logs:** while the card is over its memory budget, the log writes the memory account; `DARNER_MEMORY_LINE=1` writes it always.\r\n\r\n**Known issues**\r\n- Native 4K with Upscaler off is heavy: on cards below the top tier, use DLSS with native DLAA or a quality mode for playable frame rates.\r\n- With the F3 numbers panel open, the slowest frames are about 13% slower. Close it for the best frame rate.\r\n- With \"Dark screen edges\" and \"Screen overlay\" turned off, square blocks can show around treetops and birds against the sky. Turn both back on in F1 for a clean picture.\r\n- Changing a game setting that rebuilds the picture (such as Soft shadows) in the middle of a game can end it. Change those in the main menu, or start again after changing them.\r\n- Settings on F1's Untested page above their default can break shadows. Leave them at default.\r\n- Frame generation at a base rate under about 40 frames a second ghosts on fast motion; 2x is the cleanest.\r\n- Ray Reconstruction on/off takes effect at the next start.\r\n\r\n**Download:** `darner.exe` is about 320 MB. It is attached below and in the #releases channel on Fluxer.\r\n\r\nPut `darner.exe` where the old one was and start it. Settings carry over.\r\n\r\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\r\n\r\nsha256 of darner.exe: 091a832f7250b0f5a9822f45d3601bd9fa46008d90ae0e95cb5114c6f24db456\r\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 318107648,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.14.01/darner.exe",
+              "id": 14243,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-14T17:23:33Z"
         },
@@ -386,12 +1039,23 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 318203392,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.13.02/darner.exe",
+              "id": 13977,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-13T22:23:59Z"
         },
         {
           "tag": "v2026.12.13.01",
           "notes": "**New**\n- **DLSS 5** (F1 > DLSS 5, off by default; with DLSS as the upscaler): NVIDIA's neural rendering pass on the finished picture, with style, intensity and structure options. It needs a recent RTX card: it does not run on RTX 20 and 30 cards, or with the MFG Unlocker, and says \"DLSS 5 unavailable\" there (nothing else is affected). It costs frame rate. Not yet checked with display HDR on. `darner.exe` now carries NVIDIA's DLSS files for it, so the download is about 320 MB bigger.\n- **Fast camera turns:** the motion the game reports for a fast turn is now the real one. Upscalers and frame generation no longer draw the player or the car twice, or break them up, when the camera turns quickly. `DARNER_TURN_LIMIT=1` brings the old behaviour back.\n- **Ray Reconstruction guides:** smudges on ray-traced glass and skin are handed to Ray Reconstruction separately, for sharper glass reflections in motion and more skin detail.\n- **NVIDIA shader heap:** when the driver's shader heap is below 1024 MiB, the start sets it to 2048 MiB by itself and starts the game again (Windows asks for administrator permission once). With the default heap the game ends with \"device removed\".\n\n**Faster**\n- **Ray Reconstruction reflections:** each Reflection quality level now traces where the picture needs it most. Measured at 4K with DLSS Performance at medium on an RTX 5070 Ti: about 11% more frames a second, 22% more in the slowest tenth, about 360 MB less video memory, and a picture a blind test picked as the better one.\n- Ray Reconstruction's helper passes do less work each frame.\n- Ray-tracing structures are built for faster tracing (`DARNER_RT_FAST_TRACE=0` builds them as before).\n- The F3 panel asks the driver for the card's memory once a second, not several times every refresh.\n\n**Fixed**\n- Ray Reconstruction uses the Reflection quality that F1 shows from the start. Before, it used medium until the row was changed.\n- With ray tracing off, the mirror in the first house's bathroom shows the room. It was black.\n- An empty `shader-replace` folder beside `darner.exe` no longer switches off the built-in replacement shaders (white or wavy reflections, missing ray-traced shadows).\n- F3: the frame generation row shows Streamline's frame generation. It said OFF while it ran.\n- F1's live card shows the same FPS and FG figures as the corner line with frame generation on.\n- The start notice's frame generation line follows what frame generation does; it no longer says \"asked for, not running\" while it runs.\n- F1 with the mouse: one click a menu frame, and no clicks fire after the import dialog or a key rebind.\n- Linux/Proton on NVIDIA: no shader heap question or warning at start (the heap cannot be read there).\n\n**Known issues**\n- With \"Dark screen edges\" and \"Screen overlay\" turned off, square blocks can show around treetops and birds against the sky. Turn both back on in F1 for a clean picture. `DARNER_POSTFX_GRID=1` is a test that clears the sky but can darken shaded walls against a low sun.\n- Changing a game setting that rebuilds the picture (such as Soft shadows) in the middle of a game can end it. Change those in the main menu, or start again after changing them.\n- Settings on F1's Untested page above their default can break shadows. Leave them at default.\n- Frame generation at a base rate under about 40 frames a second ghosts on fast motion; 2x is the cleanest.\n- Ray Reconstruction on/off takes effect at the next start.\n\n**Download:** `darner.exe` is about 380 MB with NVIDIA's DLSS files and too large for this page. It is in the #releases channel on Fluxer.\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: dfcaf56722c351d42cbe76ad90c1862cb9eb9a57879c47502f297896d1cd776a\n",
           "assets": [],
+          "files": [],
           "date": "2026-12-13T17:11:10Z"
         },
         {
@@ -399,6 +1063,16 @@
           "notes": "# Darner v2026.12.12.03\n\n**New**\n- F1 > Picture > Ray tracing: **Reflection quality** for Ray Reconstruction. It sets how many pixels trace a reflection ray each frame: low a quarter, medium half, high three quarters, ultra all. Higher looks cleaner, lower is faster. Changes live.\n- **Photo studio saves work.** Each saved photo is also written as a PNG to the Darner folder's `screenshots` (`%LOCALAPPDATA%\\darner\\screenshots`).\n\n**Faster**\n- Less CPU work per frame: fewer locks and memory allocations when lists are submitted, cheaper fence waits, batched barriers, skipped texture writes that the next one replaces, shared ray-tracing geometry decodes, a faster shadow copy scan and faster shader-cache hits.\n\n**Fixed**\n- F1 shows game settings that a section names even when the game marks them untested (Reflection quality was missing from Ray tracing).\n\n**Known issues**\n- With \"Dark screen edges\" and \"Screen overlay\" turned off, square blocks can show around treetops against the sky. Turn them back on in F1 for a clean picture.\n- At a full 4K render size (DLSS/FSR \"native\" at 4K, or `DARNER_NATIVE_1440P=1`), some players see a shadow overlay. DLSS/FSR \"quality\" at 4K looks clean.\n- Ray Reconstruction on/off takes effect at the next start.\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: 689958981de7d5d15a6807651ea147c9c063bee49de99a92bed54b1c8d3b1ded\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 41252864,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.12.03/darner.exe",
+              "id": 13256,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-12T18:18:22Z"
         },
@@ -408,6 +1082,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 41270784,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.12.02/darner.exe",
+              "id": 13203,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-12T15:42:23Z"
         },
         {
@@ -415,6 +1099,16 @@
           "notes": "# Darner v2026.12.12.01\n\n**New F1 menu**\n- A **QUICK** tab comes first: the settings that matter most as cards, a list of what you changed this session, a live fps and memory card, and a card for changes that wait for a restart.\n- **Search** every setting with `/`. Rows carry tags (untested, needs a restart). Shadows have their own tab.\n- **Controllers:** F1 shows your pad's own buttons (L1/R1, Cross, Circle\u2026 on PlayStation; LB/RB, A, B\u2026 on Xbox). On QUICK the arrows move between cards; Cross / A takes a card, left and right change it, Cross / A or Circle / B lets it go. The arrows also move around the buttons at the bottom.\n- The save buttons are on every tab; the other buttons are on QUICK and Tools.\n- Mouse: rows no longer flicker, tab and button clicks land, quick clicks are no longer lost.\n\n**New settings**\n- Crowd density and traffic density (0\u2013150%, live) and draw distance (F1 > Picture).\n- Heat haze on or off (F1 > Screen effects).\n- RCAS as a third sharpener choice.\n- **Player profiles** (F1 > Tools > Profiles): each player has their own saves and game settings; with more than one profile, each start asks who is playing.\n- F1 > Advanced > \"Console add-ons owned\", for players who own the add-ons on their console and bring their save over.\n- DLSS Ray Reconstruction, opt-in with `DARNER_RR=1`.\n\n**Fixed**\n- Blocky ray-traced shadows from local lights.\n- Object detail distance and draw distance no longer drop back after the game's start-up.\n- DLSS lets go of its old setup before making a new one, and settles menu changes.\n- Linux / Proton: pipelines are no longer compiled again at every start.\n- Old shortcuts that start darner with `--preload` start the game again.\n- Zip logs now includes the play logs.\n\n**Changed**\n- AMD RX 6000 cards: ray tracing is off by default (turn it on in F1).\n- With no resolution chosen, the picture follows a monitor smaller than 4K.\n- NVIDIA: at start, darner offers to raise the driver's shader heap to 2048 MiB in one click (asks for administrator).\n- More frame memory for native 4K at Ultra.\n- DualSense haptics also work over Bluetooth.\n\n**Known issue**\n- With \"Dark screen edges\" and \"Screen overlay\" turned off, square blocks can show around treetops against the sky. Turn them back on in F1 for a clean picture.\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: 9e87a4055995178c665882245b51cc4e1c691ecaaccebc61202e18151990abf0\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 41194496,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.12.01/darner.exe",
+              "id": 13176,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-12T14:13:10Z"
         },
@@ -424,6 +1118,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 40551424,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.11.02/darner.exe",
+              "id": 12880,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-11T20:17:48Z"
         },
         {
@@ -431,6 +1135,16 @@
           "notes": "# Darner v2026.12.11.01\n\n**Fixed**\n- Square blocks and stair-stepped edges in the sky with \"Dark screen edges\" turned off.\n- The startup offers (DLSS files, F1's settings for this PC) show again; they had stopped appearing since .03.\n- Pressing Enter in the preload window no longer starts the game before the preload is done.\n- F3's panel no longer disappears for a frame.\n\n**Improved**\n- Preload makes about three times as many pipelines a second and uses every processor thread by default.\n- Smoother frame pacing.\n- Frame cap timing: each frame is released right on its tick (it could run 1-2 ms late).\n- Less CPU overhead while waiting on the GPU: no more waking every 1 ms just to check.\n- Preload helper processes finish as soon as their work is written and start up a third as often.\n- Precompile Workers on Auto use every processor thread, at idle priority so other programs are not slowed.\n- In-game shader progress shows at the top of the screen.\n- With frame generation through Streamline, the overlay shows the multiplier instead of OFF.\n- An older `D3D12Core.dll` beside `darner.exe` is moved aside and this build's own is written.\n- `darner nv-profile --mb` also sets the shader heap in the driver profile for darner.exe's full path (against `0x887A0005` device-lost crashes).\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: 869015e0a41dc0620cf367fecc87f4af09084678c64d1b5268878af2e34a658a\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 40659968,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.11.01/darner.exe",
+              "id": 12777,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-11T18:18:17Z"
         },
@@ -440,6 +1154,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 40531968,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.05/darner.exe",
+              "id": 3875,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-10T17:55:37Z"
         },
         {
@@ -447,6 +1171,16 @@
           "notes": "# Darner v2026.12.10.04\n\n**Starts on more PCs:** darner.exe now carries Microsoft's D3D12 runtime and puts it in a `D3D12` folder beside itself when it is missing. Players on older Windows (for example Windows 11 21H2) could not start .02 or .03 without that folder (\"no D3D12 device\").\n\n**Shorter black screen at load:**\n- The shader preload now keeps its work across updates: a new build only remakes the pipelines whose shaders really changed, so after one full preload, the preload at the next update takes seconds instead of minutes.\n- The first start of the new base now carries over your list of the game's pipelines from old Darner's cache, so the preload window appears and runs instead of being skipped.\n- Let the preload finish once on this version; pressing PLAY NOW early leaves the rest to be built behind the loading screen.\n\n**New:**\n- F1 > Picture > Frame-rate cap: 120, 144, 240 and Unlimited (above 60, Darner paces frames at the cap).\n- F1 > Lighting: rows that do nothing with ray tracing on (Light estimate, Neutral probe light, Reflection estimate, Fog cap, Foliage speck fix, Mirror light) are greyed out while Ray tracing is HARDWARE or SOFTWARE, and open as soon as you set it OFF. Changes still apply at the next start.\n- Mouse and keyboard: Darner's controls ported by Aes (#977): bindings.ini import, vehicles, radial wheel, menu and map mouse, F1 Controls page saving to controls.ini. Mouse and keyboard stays off until you turn it on (F10 > Controls).\n\n**Fixed:**\n- With `DARNER_HOME` (or F1 > Tools) set to another drive, the built-in shaders are now written there instead of C:.\n- The play log from .03 is kept: `%LOCALAPPDATA%\\darner\\logs\\darner-play-*.log`, included in F1 > Tools > ZIP LOGS.\n\nPut `darner.exe` where the old one was and start it. Settings carry over from .02/.03.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: f5902db3d96ac9ce14cef42b3479cdee137569864d8cd218bc8a276d4c00442a\n",
           "assets": [
             "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 40583680,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.04/darner.exe",
+              "id": 3871,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-10T17:37:47Z"
         },
@@ -456,6 +1190,16 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 35544576,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.03/darner.exe",
+              "id": 3786,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-10T16:25:42Z"
         },
         {
@@ -464,22 +1208,26 @@
           "assets": [
             "darner.exe"
           ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 35515392,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.02/darner.exe",
+              "id": 3776,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-10T15:58:49Z"
         }
       ],
       "baseline": true
     },
-    "Radicle port": {
-      "url": "https://radicle.network/nodes/oak.radicle.garden/rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U/releases",
-      "status": "error: HTTP Error 404: Not Found",
-      "misses": 0,
-      "releases": [],
-      "baseline": false
-    },
     "Larp More Better": {
       "url": "https://github.com/larp-more-better/larp-more-better/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v0.9.1",
@@ -488,6 +1236,32 @@
             "LarpMoreBetter-0.9.1.zip",
             "RELEASE_NOTES_v0.9.1.md",
             "SHA256SUMS.txt"
+          ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.9.1.zip",
+              "size": 243012536,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.1/LarpMoreBetter-0.9.1.zip",
+              "id": 947392578,
+              "digest": "sha256:a44db6623a56bd8c9e6d87cfacc866fbc35ff859baed8e57d44129235f164867",
+              "updated": "2026-12-26T16:21:28Z"
+            },
+            {
+              "name": "RELEASE_NOTES_v0.9.1.md",
+              "size": 2405,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.1/RELEASE_NOTES_v0.9.1.md",
+              "id": 947397197,
+              "digest": "sha256:1253caaa61dafbd6549b07ea2dc7250ded49b58a31f196e84255fdad8a9d11e1",
+              "updated": "2026-12-26T16:21:30Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 181,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.1/SHA256SUMS.txt",
+              "id": 947397162,
+              "digest": "sha256:366347cb1d13463625d9d96c326ab596dadefde8f6ff66089583e216cf82facd",
+              "updated": "2026-12-26T16:21:29Z"
+            }
           ],
           "date": "2026-12-26T16:25:13Z"
         },
@@ -499,6 +1273,32 @@
             "RELEASE_NOTES_v0.9.0.md",
             "SHA256SUMS.txt"
           ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.9.0-Moonshot.zip",
+              "size": 243009532,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.0/LarpMoreBetter-0.9.0-Moonshot.zip",
+              "id": 946087176,
+              "digest": "sha256:34c116ac915a5f92837eb8f46fc3e67650c3c96d0df014c5ce8ea36ea7a47516",
+              "updated": "2026-12-26T11:31:28Z"
+            },
+            {
+              "name": "RELEASE_NOTES_v0.9.0.md",
+              "size": 41629,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.0/RELEASE_NOTES_v0.9.0.md",
+              "id": 946093102,
+              "digest": "sha256:2b69d9529dfd5478b2663dc59a4f2e1b6bf9f00009bf5d14dfcec3108c19731a",
+              "updated": "2026-12-26T11:31:30Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 190,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.9.0/SHA256SUMS.txt",
+              "id": 946093033,
+              "digest": "sha256:a6d083b75e0b02f29b2cbd2e0c7bebec710ec012d72d542ac55b38f07034af38",
+              "updated": "2026-12-26T11:31:29Z"
+            }
+          ],
           "date": "2026-12-26T11:31:31Z"
         },
         {
@@ -508,6 +1308,32 @@
             "LarpMoreBetter-0.8.1-dropin-from-0.8.0.zip",
             "LarpMoreBetter-0.8.1.SHA256SUMS.txt",
             "LarpMoreBetter-0.8.1.zip"
+          ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.8.1-dropin-from-0.8.0.zip",
+              "size": 31098445,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1-dropin-from-0.8.0.zip",
+              "id": 914803457,
+              "digest": "sha256:2794cb6a4b213881f809ad342e7f0164c225895bfc0027fe3ad292ee0f38d040",
+              "updated": "2026-12-21T08:28:53Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.8.1.SHA256SUMS.txt",
+              "size": 200,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.SHA256SUMS.txt",
+              "id": 914803464,
+              "digest": "sha256:e31e8aa5d8dece54ae7f63084bf35b5bd2b10a6321dc0b7943ec3aff6d6123ed",
+              "updated": "2026-12-21T08:28:33Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.8.1.zip",
+              "size": 227701264,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip",
+              "id": 914803472,
+              "digest": "sha256:4366518eda1362ad040477a591da75699098dbb70355e000490974cc29d7c724",
+              "updated": "2026-12-21T08:29:50Z"
+            }
           ],
           "date": "2026-12-21T08:29:51Z"
         },
@@ -519,6 +1345,32 @@
             "LarpMoreBetter-0.8.0.SHA256SUMS.txt",
             "LarpMoreBetter-0.8.0.zip"
           ],
+          "files": [
+            {
+              "name": "enable-large-pages.ps1",
+              "size": 8731,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.0/enable-large-pages.ps1",
+              "id": 912769844,
+              "digest": "sha256:1b07064649881a1909ab31af730430f37b58d7c226e12871a173c11395bf84a8",
+              "updated": "2026-12-20T22:08:34Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.8.0.SHA256SUMS.txt",
+              "size": 91,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.0/LarpMoreBetter-0.8.0.SHA256SUMS.txt",
+              "id": 912769804,
+              "digest": "sha256:4698f25123813225e79bb8c4c3e226c3ec7c9e67081537d3ba4c2192476e8593",
+              "updated": "2026-12-20T22:08:34Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.8.0.zip",
+              "size": 227458816,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.8.0/LarpMoreBetter-0.8.0.zip",
+              "id": 912760063,
+              "digest": "sha256:b258ed956be4346b0cfeba69b39c643eb77f33552e16ce46c1cae800beed3e52",
+              "updated": "2026-12-20T22:08:33Z"
+            }
+          ],
           "date": "2026-12-20T22:08:35Z"
         },
         {
@@ -529,6 +1381,32 @@
             "LarpMoreBetter-0.7.0-hotfix2.SHA256SUMS.txt",
             "LarpMoreBetter-0.7.0-hotfix2.zip"
           ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix2-dropin.zip",
+              "size": 25473531,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix2/LarpMoreBetter-0.7.0-hotfix2-dropin.zip",
+              "id": 900611361,
+              "digest": "sha256:3604017b44978a56f1299f37c58b776684c425c59215ad1617d91cce53e830ca",
+              "updated": "2026-12-18T10:42:34Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix2.SHA256SUMS.txt",
+              "size": 205,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix2/LarpMoreBetter-0.7.0-hotfix2.SHA256SUMS.txt",
+              "id": 900611357,
+              "digest": "sha256:1f5887c44ab47ec0d9ab01737a8cac70adf3c47ebb8fcf9e4df5335f8868d7b4",
+              "updated": "2026-12-18T10:42:16Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix2.zip",
+              "size": 141502369,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix2/LarpMoreBetter-0.7.0-hotfix2.zip",
+              "id": 900611359,
+              "digest": "sha256:638ac18dbe1ba19c53056d9bcbacc9d9d18ed2eaae5a019012f87653bd8660b0",
+              "updated": "2026-12-18T10:43:41Z"
+            }
+          ],
           "date": "2026-12-18T10:43:42Z"
         },
         {
@@ -537,6 +1415,24 @@
           "assets": [
             "LarpMoreBetter-0.7.0-experimental.SHA256SUMS.txt",
             "LarpMoreBetter-0.7.0-experimental.zip"
+          ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.7.0-experimental.SHA256SUMS.txt",
+              "size": 104,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-experimental/LarpMoreBetter-0.7.0-experimental.SHA256SUMS.txt",
+              "id": 899603736,
+              "digest": "sha256:0166b589690dec0fce631cf8888804f7a6fabc7b2cd2ef816068fbbd0f305416",
+              "updated": "2026-12-18T05:54:27Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.7.0-experimental.zip",
+              "size": 150217279,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-experimental/LarpMoreBetter-0.7.0-experimental.zip",
+              "id": 899603735,
+              "digest": "sha256:da6f9a40faa946d442b780ccef98d428a2a1d7dad92e7d6f5ec39fe3175d153c",
+              "updated": "2026-12-18T05:55:06Z"
+            }
           ],
           "date": "2026-12-18T06:01:27Z"
         },
@@ -548,6 +1444,32 @@
             "LarpMoreBetter-0.7.0-hotfix1.SHA256SUMS.txt",
             "LarpMoreBetter-0.7.0-hotfix1.zip"
           ],
+          "files": [
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix1-dropin.zip",
+              "size": 27477463,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix1/LarpMoreBetter-0.7.0-hotfix1-dropin.zip",
+              "id": 900087529,
+              "digest": "sha256:8f297031f239d6f8122fe5be3a7c09e809fe3474148e9b70e9eaeebee2657048",
+              "updated": "2026-12-18T08:19:58Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix1.SHA256SUMS.txt",
+              "size": 205,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix1/LarpMoreBetter-0.7.0-hotfix1.SHA256SUMS.txt",
+              "id": 900087522,
+              "digest": "sha256:4955a1efd671d66449310e782a352418946fb8bb48bb893cf252b28711a2160d",
+              "updated": "2026-12-18T08:19:44Z"
+            },
+            {
+              "name": "LarpMoreBetter-0.7.0-hotfix1.zip",
+              "size": 150261745,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.7.0-hotfix1/LarpMoreBetter-0.7.0-hotfix1.zip",
+              "id": 900087526,
+              "digest": "sha256:9f7e4acd98824b3509f5a2f9ef48fe5703b1fe744cef5d02dfc8dd1ee4d85133",
+              "updated": "2026-12-18T08:20:27Z"
+            }
+          ],
           "date": "2026-12-18T08:20:28Z"
         },
         {
@@ -556,6 +1478,24 @@
           "assets": [
             "larp-more-better-v0.6.3-SHA256SUMS.txt",
             "larp-more-better-v0.6.3-universal.zip"
+          ],
+          "files": [
+            {
+              "name": "larp-more-better-v0.6.3-SHA256SUMS.txt",
+              "size": 104,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.6.3/larp-more-better-v0.6.3-SHA256SUMS.txt",
+              "id": 892879394,
+              "digest": "sha256:26ce4cabc75b214d2b1998c38df94ce238856fc43507ec5db0add973cde76c1d",
+              "updated": "2026-12-16T23:00:15Z"
+            },
+            {
+              "name": "larp-more-better-v0.6.3-universal.zip",
+              "size": 190774598,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.6.3/larp-more-better-v0.6.3-universal.zip",
+              "id": 892879395,
+              "digest": "sha256:eee480e0a40017ea2a8523c6638ce36a11c5576791c55975e8ad9da1ddc24048",
+              "updated": "2026-12-16T23:01:08Z"
+            }
           ],
           "date": "2026-12-16T23:01:10Z"
         },
@@ -567,6 +1507,32 @@
             "larp-more-better-v0.6.0-source-58cf4da.zip",
             "larp-more-better-v0.6.0-universal.zip"
           ],
+          "files": [
+            {
+              "name": "larp-more-better-v0.6.0-SHA256SUMS.txt",
+              "size": 213,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.6.0/larp-more-better-v0.6.0-SHA256SUMS.txt",
+              "id": 889856115,
+              "digest": "sha256:15368823197489d90830dc9c0d0812bf5ab5c68743ae5397aa3fd628f1c13a21",
+              "updated": "2026-12-16T10:12:29Z"
+            },
+            {
+              "name": "larp-more-better-v0.6.0-source-58cf4da.zip",
+              "size": 9664995,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.6.0/larp-more-better-v0.6.0-source-58cf4da.zip",
+              "id": 889856118,
+              "digest": "sha256:95ec8eb940754d3508934c23f37f8aec41562bcadc1c1c7dd7a6d2512a9f671b",
+              "updated": "2026-12-16T10:12:30Z"
+            },
+            {
+              "name": "larp-more-better-v0.6.0-universal.zip",
+              "size": 190693499,
+              "url": "https://github.com/larp-more-better/larp-more-better/releases/download/v0.6.0/larp-more-better-v0.6.0-universal.zip",
+              "id": 889856120,
+              "digest": "sha256:037a5604fa4103983bca79e27fce61dfd26c000114dd47e392b98dcee440c0af",
+              "updated": "2026-12-16T10:12:38Z"
+            }
+          ],
           "date": "2026-12-16T09:16:00Z"
         }
       ],
@@ -576,6 +1542,7 @@
       "url": "https://git.gtahub.st/LITH/anachronic/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v1.0.2",
@@ -584,6 +1551,32 @@
             "Anachronic-1.0.2-source.zip",
             "Anachronic-1.0.2.zip",
             "SHA256SUMS.txt"
+          ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.2-source.zip",
+              "size": 45120203,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.2/Anachronic-1.0.2-source.zip",
+              "id": 23190,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.2.zip",
+              "size": 17419501,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.2/Anachronic-1.0.2.zip",
+              "id": 23188,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 181,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.2/SHA256SUMS.txt",
+              "id": 23189,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T20:55:39Z"
         },
@@ -595,6 +1588,32 @@
             "Anachronic-1.0.1.zip",
             "SHA256SUMS.txt"
           ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.1-source.zip",
+              "size": 44838400,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1/Anachronic-1.0.1-source.zip",
+              "id": 22611,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.1.zip",
+              "size": 17218116,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1/Anachronic-1.0.1.zip",
+              "id": 22609,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 181,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1/SHA256SUMS.txt",
+              "id": 22610,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-26T07:30:15Z"
         },
         {
@@ -604,6 +1623,32 @@
             "Anachronic-1.0.1-rc.1-source.zip",
             "Anachronic-1.0.1-rc.1.zip",
             "SHA256SUMS.txt"
+          ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.1-rc.1-source.zip",
+              "size": 44578539,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1-rc.1/Anachronic-1.0.1-rc.1-source.zip",
+              "id": 21683,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.1-rc.1.zip",
+              "size": 16730856,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1-rc.1/Anachronic-1.0.1-rc.1.zip",
+              "id": 21681,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 191,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.1-rc.1/SHA256SUMS.txt",
+              "id": 21682,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-25T10:15:10Z"
         },
@@ -616,6 +1661,40 @@
             "Anachronic-1.0.0-UPDATE.zip",
             "SHA256SUMS.txt"
           ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.0-FRESH-INSTALL-part-1-of-2.zip",
+              "size": 13048228,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.0/Anachronic-1.0.0-FRESH-INSTALL-part-1-of-2.zip",
+              "id": 20937,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.0-FRESH-INSTALL-part-2-of-2.zip",
+              "size": 13524015,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.0/Anachronic-1.0.0-FRESH-INSTALL-part-2-of-2.zip",
+              "id": 20938,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.0-UPDATE.zip",
+              "size": 21692475,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.0/Anachronic-1.0.0-UPDATE.zip",
+              "id": 20940,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 320,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.0/SHA256SUMS.txt",
+              "id": 20939,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T20:56:13Z"
         }
       ],
@@ -625,6 +1704,7 @@
       "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "native-renderer-test-2",
@@ -632,6 +1712,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "vodka-continued-native-test-2.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 100,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/native-renderer-test-2/SHA256SUMS.txt",
+              "id": 23064,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-native-test-2.zip",
+              "size": 7261949,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/native-renderer-test-2/vodka-continued-native-test-2.zip",
+              "id": 23065,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T19:13:05Z"
         },
@@ -641,6 +1739,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "vodka-continued-native-test-1.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 100,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/native-renderer-test-1/SHA256SUMS.txt",
+              "id": 23036,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-native-test-1.zip",
+              "size": 7261632,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/native-renderer-test-1/vodka-continued-native-test-1.zip",
+              "id": 23037,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T18:28:18Z"
         },
@@ -652,6 +1768,32 @@
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.3/SHA256SUMS.txt",
+              "id": 23029,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 29600577,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.3/vodka-continued-linux-x86_64.tar.gz",
+              "id": 23031,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 27619893,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.3/vodka-continued-win64.zip",
+              "id": 23030,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-26T18:09:48Z"
         },
         {
@@ -661,6 +1803,32 @@
             "SHA256SUMS.txt",
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.2/SHA256SUMS.txt",
+              "id": 22533,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 29570011,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.2/vodka-continued-linux-x86_64.tar.gz",
+              "id": 22535,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 27578157,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.2/vodka-continued-win64.zip",
+              "id": 22534,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T05:18:30Z"
         },
@@ -672,6 +1840,32 @@
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.1/SHA256SUMS.txt",
+              "id": 22426,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 29054888,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.1/vodka-continued-linux-x86_64.tar.gz",
+              "id": 22428,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 27068201,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2-beta.1/vodka-continued-win64.zip",
+              "id": 22427,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-26T03:01:12Z"
         },
         {
@@ -681,6 +1875,32 @@
             "SHA256SUMS.txt",
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.1/SHA256SUMS.txt",
+              "id": 22306,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 28968970,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.1/vodka-continued-linux-x86_64.tar.gz",
+              "id": 22308,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26991184,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.1/vodka-continued-win64.zip",
+              "id": 22307,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-26T01:31:40Z"
         },
@@ -692,6 +1912,32 @@
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0/SHA256SUMS.txt",
+              "id": 22254,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 28977788,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0/vodka-continued-linux-x86_64.tar.gz",
+              "id": 22256,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26984185,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0/vodka-continued-win64.zip",
+              "id": 22255,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-25T23:58:55Z"
         },
         {
@@ -701,6 +1947,32 @@
             "SHA256SUMS.txt",
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.2/SHA256SUMS.txt",
+              "id": 22112,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 28903902,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.2/vodka-continued-linux-x86_64.tar.gz",
+              "id": 22114,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26855082,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.2/vodka-continued-win64.zip",
+              "id": 22113,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-25T20:37:42Z"
         },
@@ -712,6 +1984,32 @@
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.1/SHA256SUMS.txt",
+              "id": 21771,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 28927450,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.1/vodka-continued-linux-x86_64.tar.gz",
+              "id": 21772,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26847606,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.0-beta.1/vodka-continued-win64.zip",
+              "id": 21773,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-25T12:37:12Z"
         },
         {
@@ -722,6 +2020,32 @@
             "vodka-continued-linux-x86_64.tar.gz",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.2/SHA256SUMS.txt",
+              "id": 20993,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 28803802,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.2/vodka-continued-linux-x86_64.tar.gz",
+              "id": 20998,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26796762,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.2/vodka-continued-win64.zip",
+              "id": 20997,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T22:10:26Z"
         },
         {
@@ -730,6 +2054,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 93,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.1/SHA256SUMS.txt",
+              "id": 20828,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26665853,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.1/vodka-continued-win64.zip",
+              "id": 20832,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T18:25:52Z"
         },
@@ -740,6 +2082,24 @@
             "SHA256SUMS.txt",
             "vodka-continued-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 93,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.0/SHA256SUMS.txt",
+              "id": 20806,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 26665673,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.0/vodka-continued-win64.zip",
+              "id": 20807,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T17:20:50Z"
         },
         {
@@ -748,6 +2108,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "vodka-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 83,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.3/SHA256SUMS.txt",
+              "id": 20705,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-win64.zip",
+              "size": 26689148,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.3/vodka-win64.zip",
+              "id": 20706,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T14:39:33Z"
         },
@@ -758,6 +2136,24 @@
             "SHA256SUMS.txt",
             "vodka-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 83,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.2/SHA256SUMS.txt",
+              "id": 20331,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-win64.zip",
+              "size": 26828469,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.2/vodka-win64.zip",
+              "id": 20332,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T03:50:11Z"
         },
         {
@@ -766,6 +2162,24 @@
           "assets": [
             "SHA256SUMS.txt",
             "vodka-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 83,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.1/SHA256SUMS.txt",
+              "id": 20227,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-win64.zip",
+              "size": 26817873,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.1/vodka-win64.zip",
+              "id": 20228,
+              "digest": null,
+              "updated": null
+            }
           ],
           "date": "2026-12-24T01:54:14Z"
         },
@@ -776,30 +2190,52 @@
             "SHA256SUMS.txt",
             "vodka-win64.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 83,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.0/SHA256SUMS.txt",
+              "id": 20213,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-win64.zip",
+              "size": 26718530,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/v0.9.2-vram.1.2.0/vodka-win64.zip",
+              "id": 20212,
+              "digest": null,
+              "updated": null
+            }
+          ],
           "date": "2026-12-24T01:11:14Z"
         },
         {
           "tag": "v0.9.0-vram.1.1.2",
           "notes": "> **Notes only.** The download for this older version is not included here, so the install steps below do not apply.\n\nVODKA 0.9.0 with fixes for 12 GB graphics cards. The launcher and the in-game overlay show **0.9.0-fix 1.1.2**.\n\n**Not tested in game yet.** The freeze fix below, and the headlight and missing object fixes from 1.1.1, still need checking while playing.\n\n## New in 1.1.2\n\n- **Shorter freezes when a world loads.** 1.1.1 limited the wait for each slow shader to one second, but a frame that needed several waited for them in turn. One test froze for 4.4 seconds. The limit now covers the whole frame. Some objects may appear a moment later instead.\n- **Leaner source.** About 670 lines of code that only tests used are gone.\n\n## From 1.1.1\n\n- **Less grain under headlights.** The 0.9.0 fix for dark specks on roads covered one road shader. 41 more have it now. A few road shaders use a different layout and are not covered.\n- **No more pauses for a stuck shader.** One slow pipeline could hold every frame for up to half a second.\n- **Fewer missing objects in busy areas.** The pool for single draw views is 50% larger.\n- **The launcher no longer offers official updates.** They would replace these fixes. The update menu opens this project's releases.\n\n## Install\n\n1. Close the game and the launcher.\n2. Copy your VODKA folder somewhere safe as a backup.\n3. Extract `vodka-win64.zip` over the original folder and replace the files. Do not extract it into a new folder: your DLSS, Streamline, Direct3D and mod files are in the original one.\n4. Start `vodka-launcher.exe` from the original folder.\n\nThe first start takes a few minutes longer than usual, because it rebuilds its pipeline list. Let it finish before you load a save, and close other heavy programs. Later starts are fast again.\n\n## Things to watch for\n\n- Objects that appear late, or stay missing.\n- Flickering or wrong colours, especially on water and roads.\n\nTo turn off render target sharing, set the environment variable `LARP_ALIAS_SHARE=0` before starting the launcher.\n\nThis build does not use the performance profile that official builds use, so it may run slightly slower.\n\nBased on [VODKA](https://github.com/skuza-oss/vodka) by skuza, GPL-3.0-or-later. The source is on `main`.\n",
           "assets": [],
+          "files": [],
           "date": "2026-12-23T00:15:35Z"
         },
         {
           "tag": "v0.9.0-vram.1.1.1",
           "notes": "> **Notes only.** The download for this older version is not included here, so the install steps below do not apply.\n\nVODKA 0.9.0 with fixes for 12 GB graphics cards. The launcher and the in-game overlay show **0.9.0-fix 1.1.1**.\n\n**Not tested in game yet.** The headlight, stutter and missing object fixes still need checking while playing.\n\n## New in 1.1.1\n\n- **Less grain under headlights.** Low-angle light could show single dark specks on roads, because neighbouring pixels read the wrong level of the road's normal map. 0.9.0 fixed one road shader. This build fixes 41 more. A few road shaders use a different layout and are not covered.\n- **No more pauses for a stuck shader.** One slow pipeline could hold every frame for up to half a second, which showed as 2 fps stutters. The game now waits once and moves on.\n- **Fewer missing objects in busy areas.** The pool for single draw views could run out, and the draws that needed one were skipped. It is now 50% larger. The total stays the same.\n- **The launcher no longer offers official updates.** They would replace these fixes. The update menu now opens this project's releases.\n\n## Install\n\n1. Close the game and the launcher.\n2. Copy your VODKA folder somewhere safe as a backup.\n3. Extract `vodka-win64.zip` over the original folder and replace the files. Do not extract it into a new folder: your DLSS, Streamline, Direct3D and mod files are in the original one.\n4. Start `vodka-launcher.exe` from the original folder.\n\nThe first start takes a few minutes longer than usual. It prepares the changed shaders and rebuilds its pipeline list. Later starts are fast again.\n\n## Things to watch for\n\n- Flickering or wrong colours, especially on water and roads.\n- Short hitches while driving fast.\n\nTo turn off render target sharing, set the environment variable `LARP_ALIAS_SHARE=0` before starting the launcher.\n\nThis build does not use the performance profile that official builds use, so it may run slightly slower.\n\nBased on [VODKA](https://github.com/skuza-oss/vodka) by skuza, GPL-3.0-or-later. The source is on `main`.\n",
           "assets": [],
+          "files": [],
           "date": "2026-12-22T22:59:24Z"
         },
         {
           "tag": "v0.9.0-vram.1.1.0",
           "notes": "> **Notes only.** The download for this older version is not included here, so the install steps below do not apply.\n\nVODKA 0.9.0 with fixes for 12 GB graphics cards. The launcher and the in-game overlay show **0.9.0-fix 1.1.0**.\n\n**Not tested in game yet.** VRAM use, frame times and picture quality still need checking.\n\n## New in 1.1.0\n\n- **Neural Rendering no longer flickers on and off when VRAM is short.** After a pause it came back with room for its textures but not its model, so it paused again within a second, with a hitch each time. It now waits until everything fits.\n- **No needless shader rebuild.** The 1.0.0 build used different line endings from the official build, so part of the pipeline cache did not match. This build matches it again.\n- **Honest VRAM verdict.** The launcher no longer says \"Fits. Full texture detail.\" when your last run with the same settings ran short of memory.\n- **On and off mean the same everywhere.** Many advanced environment variables ignored words such as `false` and `no`.\n- **Leaner source.** About 10,400 lines of unused code, styles and shader sources are gone. The shader files in the download are unchanged.\n\n## From 1.0.0\n\n- Lower VRAM use on 12 GB cards: render targets share memory, and memory blocks are smaller.\n- The VRAM estimate learns from your last measured run.\n\n## Install\n\n1. Close the game and the launcher.\n2. Copy your VODKA folder somewhere safe as a backup.\n3. Extract `vodka-win64.zip` over the original folder and replace the files. Do not extract it into a new folder: your DLSS, Streamline, Direct3D and mod files are in the original one.\n4. Start `vodka-launcher.exe` from the original folder.\n\nDo not accept updates in the launcher. They come from the official project and replace these changes.\n\n## Things to watch for\n\n- Flickering or wrong colours, especially on water.\n- Short hitches while driving fast.\n\nTo turn off render target sharing, set the environment variable `LARP_ALIAS_SHARE=0` before starting the launcher.\n\nThis build does not use the performance profile that official builds use, so it may run slightly slower.\n\nBased on [VODKA](https://github.com/skuza-oss/vodka) by skuza, GPL-3.0-or-later. The source is on `main`.\n",
           "assets": [],
+          "files": [],
           "date": "2026-12-22T19:46:15Z"
         },
         {
           "tag": "v0.9.0-vram.1.0.0",
           "notes": "> **Notes only.** The download for this older version is not included here, so the install steps below do not apply.\n\nVODKA 0.9.0 with two changes for 12 GB graphics cards.\n\n**Not tested in game yet.** VRAM use, frame times and picture quality still need checking.\n\n## Changes\n\n- **Lower VRAM use on 12 GB cards.** Render targets now share memory when the VRAM budget is below 12 GiB. The limit was 10 GiB. General, geometry and texture memory also use smaller blocks on these cards. No graphics settings change.\n- **More accurate VRAM estimate.** The launcher now corrects its estimate using the last measured run on the same graphics card and driver. It never lowers the estimate.\n\n## Install\n\n1. Close the game and the launcher.\n2. Copy your VODKA folder somewhere safe as a backup.\n3. Extract `vodka-win64.zip` over the original folder and replace the files. Your DLSS, Streamline and mod files stay in place.\n4. Start `vodka-launcher.exe` from that same folder.\n\nUse the original folder, not the copy. The launcher remembers the exact `vodka.exe` it starts, so a copy would keep starting the old one.\n\nDo not accept updates in the launcher. They come from the official project and replace these changes.\n\n## Things to watch for\n\n- Flickering or wrong colours, especially on water.\n- Short hitches while driving fast.\n\nTo turn off render target sharing, set the environment variable `LARP_ALIAS_SHARE=0` before starting the launcher.\n\nThe shader files are the official 0.9.0 ones, unchanged.\n\nThis build does not use the performance profile that official builds use, so it may run slightly slower.\n\nBased on [VODKA](https://github.com/skuza-oss/vodka) by skuza, GPL-3.0-or-later. The source is on `main`.\n",
           "assets": [],
+          "files": [],
           "date": "2026-12-22T19:01:50Z"
         }
       ],
@@ -809,6 +2245,7 @@
       "url": "https://github.com/DKSus17/Suspect/releases",
       "status": "ok",
       "misses": 0,
+      "archive": [],
       "releases": [
         {
           "tag": "v2.4.0",
@@ -823,6 +2260,80 @@
             "VIctory-Suspect-Launcher.exe",
             "VIctory-Suspect-v2.4.0-licenses.zip",
             "VIctory-Suspect-v2.4.0-source.zip"
+          ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 19165,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/LEEME.txt",
+              "id": 946659253,
+              "digest": "sha256:8559622e9ad6a63a669e9dcce02bbefff958b29f2abce80114d25a50a83e11cf",
+              "updated": "2026-12-26T13:39:43Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 18396,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/README.txt",
+              "id": 946659243,
+              "digest": "sha256:02cbce796630d26a5ad215e1d0be0ab966ba0840aaa64b606f145603febf2dcb",
+              "updated": "2026-12-26T13:39:43Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/SHA256SUMS.txt",
+              "id": 946659247,
+              "digest": "sha256:3a4f030ec8f6e397e090f94cc192c49aa3dab9bfef89bd5393212742b5b0cbf5",
+              "updated": "2026-12-26T13:39:43Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 4507,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/stable.json",
+              "id": 946659255,
+              "digest": "sha256:0e75fa4e5eea6dc3d2915d72837962fe89c9bdabdfde774aaddecf4a1a755310",
+              "updated": "2026-12-26T13:39:43Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/stable.json.sig",
+              "id": 946659252,
+              "digest": "sha256:eac4ef6139632e51f633079f724d18ef3015f4ef857b8d08ccd22fd6dd472c7e",
+              "updated": "2026-12-26T13:39:43Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.4.0.zip",
+              "size": 388744559,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/VIctory-Suspect-Engine-2.4.0.zip",
+              "id": 946659323,
+              "digest": "sha256:d1d9d5de207ebedc53e4a46ec372e3e00cb6ca4344929f8683d369516a3c5ac2",
+              "updated": "2026-12-26T13:40:25Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 47616000,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/VIctory-Suspect-Launcher.exe",
+              "id": 946659335,
+              "digest": "sha256:73d5f6af22ec24ef1721c38ce268cfb13e9390535b8ded99f2417489b3020e38",
+              "updated": "2026-12-26T13:40:03Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.4.0-licenses.zip",
+              "size": 338777,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/VIctory-Suspect-v2.4.0-licenses.zip",
+              "id": 946659336,
+              "digest": "sha256:4ba39c229ede07d5c7c40efdcbd43a30fde55cccfb8f9300d7a1bb9d81e6959b",
+              "updated": "2026-12-26T13:39:44Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.4.0-source.zip",
+              "size": 75632809,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.4.0/VIctory-Suspect-v2.4.0-source.zip",
+              "id": 946659342,
+              "digest": "sha256:01e97f1d46036685568ee1c159e2235980c4b023d0aea38b1dc8a63263fd9138",
+              "updated": "2026-12-26T13:39:49Z"
+            }
           ],
           "date": "2026-12-26T13:40:48Z"
         },
@@ -840,6 +2351,80 @@
             "VIctory-Suspect-v2.3.0-licenses.zip",
             "VIctory-Suspect-v2.3.0-source.zip"
           ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 15990,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/LEEME.txt",
+              "id": 941563854,
+              "digest": "sha256:863bd68b4d88f00a81b8cf51bddae8ccac86cefead590c752f9b81f8e3392060",
+              "updated": "2026-12-25T16:25:28Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 15410,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/README.txt",
+              "id": 941563858,
+              "digest": "sha256:9eded7ab91dc35b727b6250b579bd4fec85eb4ceaf1ff4b0cecc16298e14ddcd",
+              "updated": "2026-12-25T16:25:28Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/SHA256SUMS.txt",
+              "id": 941563856,
+              "digest": "sha256:a97cb8071ae35ba25d8fec30487e9510a9f7c7bb2aed3bef36faf26c288ea4ba",
+              "updated": "2026-12-25T16:25:28Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 4024,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/stable.json",
+              "id": 941563820,
+              "digest": "sha256:767cea30243c215995cac0802ff1c0e72a9e6a9b8eb8691290b34d9313b5d15d",
+              "updated": "2026-12-25T16:25:28Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/stable.json.sig",
+              "id": 941563818,
+              "digest": "sha256:2f8bc3d31a33638db5c4f9461f6aa6e64ad8bb960486dde24ff0aa7df989ca7c",
+              "updated": "2026-12-25T16:25:28Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.3.0.zip",
+              "size": 388678001,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/VIctory-Suspect-Engine-2.3.0.zip",
+              "id": 941563908,
+              "digest": "sha256:6647c9f5f7901b6321aae2f251bea85c3a2657579356572c69d74cdb2aaee6e1",
+              "updated": "2026-12-25T16:25:50Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 47612416,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/VIctory-Suspect-Launcher.exe",
+              "id": 941563916,
+              "digest": "sha256:683abc9e372ca9e7502562f1ac0aa4da5969d75eb833139e107d7130e02e54d3",
+              "updated": "2026-12-25T16:25:33Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.3.0-licenses.zip",
+              "size": 336194,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/VIctory-Suspect-v2.3.0-licenses.zip",
+              "id": 941563960,
+              "digest": "sha256:495e363b05d0258374fa26b7e67ec63f32f9577ffff48bdacb7ee41d2d8f0a38",
+              "updated": "2026-12-25T16:25:31Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.3.0-source.zip",
+              "size": 75491421,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.3.0/VIctory-Suspect-v2.3.0-source.zip",
+              "id": 941563963,
+              "digest": "sha256:d91e87d430a20c04ae284a1b65a3386504ec9fc924dac2bb3c690eaf92dd3b40",
+              "updated": "2026-12-25T16:25:49Z"
+            }
+          ],
           "date": "2026-12-25T16:26:01Z"
         },
         {
@@ -855,6 +2440,80 @@
             "VIctory-Suspect-Launcher.exe",
             "VIctory-Suspect-v2.2.1-licenses.zip",
             "VIctory-Suspect-v2.2.1-source.zip"
+          ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 16668,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/LEEME.txt",
+              "id": 938607318,
+              "digest": "sha256:3a1ac7b5bc1790416ffd818115ee8896f0ce8fed7ae8f289db9340ca2e5f7aad",
+              "updated": "2026-12-25T04:53:03Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 16103,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/README.txt",
+              "id": 938607320,
+              "digest": "sha256:4adcbe451655e64ebc9099f860d471f79fbf6c400f895fb47f94aacfafb2e130",
+              "updated": "2026-12-25T04:53:03Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/SHA256SUMS.txt",
+              "id": 938607342,
+              "digest": "sha256:5dd190dfe99b67cc364508bb71502d302021becf32c7fb32c836b5ddf4cc5573",
+              "updated": "2026-12-25T04:53:03Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 3541,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/stable.json",
+              "id": 938607323,
+              "digest": "sha256:afaa1b93fe2ebcc408c1cee33a385bc36ff8d08ad71247bea2ba6ff0843dc272",
+              "updated": "2026-12-25T04:53:03Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/stable.json.sig",
+              "id": 938607324,
+              "digest": "sha256:b01326db7f637ca8bcfd96bf20bf15345233c56f6db04978cc4726b3ecd9183b",
+              "updated": "2026-12-25T04:53:03Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.2.1.zip",
+              "size": 388623838,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/VIctory-Suspect-Engine-2.2.1.zip",
+              "id": 938607368,
+              "digest": "sha256:b438ef17e56af40a0e19d71b51064f52af3be99febb209d80d5cf432fbf6a725",
+              "updated": "2026-12-25T04:53:25Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 46987264,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/VIctory-Suspect-Launcher.exe",
+              "id": 938607372,
+              "digest": "sha256:86322312dfed9042917f7a85b22a9aeb370abead35ea4398d8b8c6115041dbf4",
+              "updated": "2026-12-25T04:53:21Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.2.1-licenses.zip",
+              "size": 333183,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/VIctory-Suspect-v2.2.1-licenses.zip",
+              "id": 938607370,
+              "digest": "sha256:67d5f917c6cfea55aa0fefde34cf67d8d755a97c0bfed13bcd373af40b8c463e",
+              "updated": "2026-12-25T04:53:04Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.2.1-source.zip",
+              "size": 75283605,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.2.1/VIctory-Suspect-v2.2.1-source.zip",
+              "id": 938607374,
+              "digest": "sha256:f77d0294f02d4c89975604f2d9fbe0fdd1d3e2e1078f28c9cd0529cd7f204a32",
+              "updated": "2026-12-25T04:53:24Z"
+            }
           ],
           "date": "2026-12-25T04:53:49Z"
         },
@@ -872,6 +2531,80 @@
             "VIctory-Suspect-v2.1.0-licenses.zip",
             "VIctory-Suspect-v2.1.0-source.zip"
           ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 11920,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/LEEME.txt",
+              "id": 931165237,
+              "digest": "sha256:7d2418a32631360251d2553eebbc333fbdf4f7d68901b78ed2497eab4ddd59b4",
+              "updated": "2026-12-23T23:45:18Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 11524,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/README.txt",
+              "id": 931165243,
+              "digest": "sha256:2863ea56074173c01aca2b089b785bdecc6ab8154308763205936706750a2c42",
+              "updated": "2026-12-23T23:45:18Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/SHA256SUMS.txt",
+              "id": 931165244,
+              "digest": "sha256:940755363f597270ad4a980d9ad8357ac54d96d5b74cbcb1954d60620dabdc5f",
+              "updated": "2026-12-23T23:45:18Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 3058,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/stable.json",
+              "id": 931165236,
+              "digest": "sha256:9d91cdc74532ee53ab38be772ddf4cd930246764f85016740aeab3f493735c7b",
+              "updated": "2026-12-23T23:45:18Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/stable.json.sig",
+              "id": 931165242,
+              "digest": "sha256:428227b79fe6644a89be6eb5fb01df989ddfb011e9e238b3a833512aba57f04d",
+              "updated": "2026-12-23T23:45:18Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.1.0.zip",
+              "size": 146027347,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/VIctory-Suspect-Engine-2.1.0.zip",
+              "id": 931165313,
+              "digest": "sha256:fcf2e7369740864806f3fde7ca6565430da5942f0d9b64ced96e9d3209379e3f",
+              "updated": "2026-12-23T23:45:28Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 46707712,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/VIctory-Suspect-Launcher.exe",
+              "id": 931165318,
+              "digest": "sha256:0301b0536cde0a0ef93e9d5e8faf38388b782754ec10374d29718e0fe5940c01",
+              "updated": "2026-12-23T23:45:24Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.1.0-licenses.zip",
+              "size": 316187,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/VIctory-Suspect-v2.1.0-licenses.zip",
+              "id": 931165319,
+              "digest": "sha256:3d6a2b5ed5189d1975f16ae54620f486c6a01716704de65d08d78a8cd949e65f",
+              "updated": "2026-12-23T23:45:19Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.1.0-source.zip",
+              "size": 92420084,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.1.0/VIctory-Suspect-v2.1.0-source.zip",
+              "id": 931165323,
+              "digest": "sha256:409d1599cdd57743880786085a1cb6e2bd147f124efdaf8c59f415ef7b6b7284",
+              "updated": "2026-12-23T23:45:25Z"
+            }
+          ],
           "date": "2026-12-23T23:45:46Z"
         },
         {
@@ -888,6 +2621,80 @@
             "VIctory-Suspect-v2.0.1-licenses.zip",
             "VIctory-Suspect-v2.0.1-source.zip"
           ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 10733,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/LEEME.txt",
+              "id": 924969220,
+              "digest": "sha256:be8b519e9ea06a647cfefc94446e2dbedc27960b49d25b9abd79662395669de3",
+              "updated": "2026-12-23T01:14:04Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 10281,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/README.txt",
+              "id": 924969226,
+              "digest": "sha256:1c14b1e4c94c05f0e51cc9a1f8670f7a584d841a3c4390ae43ece457cd4e15f6",
+              "updated": "2026-12-23T01:14:04Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/SHA256SUMS.txt",
+              "id": 924969222,
+              "digest": "sha256:fad3006a5b8433be645958abfc28f8ea50671e4660c03dbbf801b7234f5e0b40",
+              "updated": "2026-12-23T01:14:04Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 2575,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/stable.json",
+              "id": 924969219,
+              "digest": "sha256:919ace28185fb2c169b145aa2ddfe43c70a7b15728619cb6cba9cfca4810a7ef",
+              "updated": "2026-12-23T01:14:04Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/stable.json.sig",
+              "id": 924969221,
+              "digest": "sha256:8f8558f319bcac2021d8a15a164e9618415ca56b387a5ce7f9c25a96bbb4f0c1",
+              "updated": "2026-12-23T01:14:04Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.0.1.zip",
+              "size": 145652585,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/VIctory-Suspect-Engine-2.0.1.zip",
+              "id": 924969307,
+              "digest": "sha256:c864adb622d66e4b7263403806a6bf8d8f195dee6030e382ccc00460df36afd5",
+              "updated": "2026-12-23T01:14:14Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 45917184,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/VIctory-Suspect-Launcher.exe",
+              "id": 924969321,
+              "digest": "sha256:4153d6d0e48c79c1cc5b14acd3a9938759639a8308732603ec1b48c5fbc5ecda",
+              "updated": "2026-12-23T01:14:09Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.0.1-licenses.zip",
+              "size": 313413,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/VIctory-Suspect-v2.0.1-licenses.zip",
+              "id": 924969332,
+              "digest": "sha256:425f75b8607f619984b4fbeee56fc02ae2a11b9cd0492e39a9bfbc6854c2a9a0",
+              "updated": "2026-12-23T01:14:06Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.0.1-source.zip",
+              "size": 30378853,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.1/VIctory-Suspect-v2.0.1-source.zip",
+              "id": 924969323,
+              "digest": "sha256:be2160c1ac006db4c3f4204542b1eda20fe7ee9c49dc545af98b78ef8543a11e",
+              "updated": "2026-12-23T01:14:08Z"
+            }
+          ],
           "date": "2026-12-23T01:14:30Z"
         },
         {
@@ -903,6 +2710,80 @@
             "VIctory-Suspect-Launcher.exe",
             "VIctory-Suspect-v2.0.0-licenses.zip",
             "VIctory-Suspect-v2.0.0-source.zip"
+          ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 9087,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/LEEME.txt",
+              "id": 924172304,
+              "digest": "sha256:0611b89533a6e4c5f6653902af22a6b0c74be1bd8887e18254e4fc117ca2d8c6",
+              "updated": "2026-12-22T22:01:51Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 8765,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/README.txt",
+              "id": 924172298,
+              "digest": "sha256:2a43f427b2204a226d3253c0155caf52392986f571762e70085acfd1f7eef6ed",
+              "updated": "2026-12-22T22:01:51Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 709,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/SHA256SUMS.txt",
+              "id": 924172296,
+              "digest": "sha256:bbabd166f7babe15b4084e24ffbe3b08977008c40dc09d2528927c48c57361f4",
+              "updated": "2026-12-22T22:01:51Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 2092,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/stable.json",
+              "id": 924172299,
+              "digest": "sha256:69e3b27416f6e12245a1d440cfb64fe1b73fe0d4d4bcec36ffae0f599eb45733",
+              "updated": "2026-12-22T22:01:51Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/stable.json.sig",
+              "id": 924172301,
+              "digest": "sha256:1b60c248a68aa5e8ebd1b61908edd15405403a73171cc31571965be1d7cb3444",
+              "updated": "2026-12-22T22:01:51Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-2.0.0.zip",
+              "size": 145545645,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/VIctory-Suspect-Engine-2.0.0.zip",
+              "id": 924172365,
+              "digest": "sha256:b6b2057b4ef263112fe8c09cc499d6b4a5aa32b870176fb9485f56e35b8c685c",
+              "updated": "2026-12-22T22:02:00Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 45917184,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/VIctory-Suspect-Launcher.exe",
+              "id": 924172372,
+              "digest": "sha256:52def86e55dad4c65404ebabe2ca673cc647c6be1311dcfa5a5898d7d6ccf220",
+              "updated": "2026-12-22T22:01:55Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.0.0-licenses.zip",
+              "size": 313412,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/VIctory-Suspect-v2.0.0-licenses.zip",
+              "id": 924172378,
+              "digest": "sha256:493e69989e0a29e6dab50991fe8f6f40d432dc22d3d33baeb3f91a307f8634cc",
+              "updated": "2026-12-22T22:01:52Z"
+            },
+            {
+              "name": "VIctory-Suspect-v2.0.0-source.zip",
+              "size": 30369658,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v2.0.0/VIctory-Suspect-v2.0.0-source.zip",
+              "id": 924172374,
+              "digest": "sha256:66f839394063f2823d96fa0daad220ea9cb3936b7debda488365e4ba8b89f519",
+              "updated": "2026-12-22T22:01:58Z"
+            }
           ],
           "date": "2026-12-22T22:02:52Z"
         },
@@ -925,6 +2806,120 @@
             "VIctory-Suspect-v1.2.0-source.zip",
             "VIctory-Suspect-v1.2.0.zip"
           ],
+          "files": [
+            {
+              "name": "BogdyMenu-1.0.0-suspect-source.zip",
+              "size": 5950088,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/BogdyMenu-1.0.0-suspect-source.zip",
+              "id": 912750424,
+              "digest": "sha256:b15c48a68ab331668e6d717a9f9dbbd0987db6eb0627b2c7ec56a5e86a9555b2",
+              "updated": "2026-12-20T22:03:19Z"
+            },
+            {
+              "name": "LEEME.txt",
+              "size": 2783,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/LEEME.txt",
+              "id": 912750414,
+              "digest": "sha256:400bf67547b5b27d971ca0c347e8b8d081305ba7bf671d5edc0a218dd08b43db",
+              "updated": "2026-12-20T22:03:18Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 2531,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/README.txt",
+              "id": 912750421,
+              "digest": "sha256:983d8242c8d14888bae0492b7affa783139565acd4c0bd4d3a1a5dcfe92ec18c",
+              "updated": "2026-12-20T22:03:18Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 1218,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/SHA256SUMS.txt",
+              "id": 912750416,
+              "digest": "sha256:e77e5b90510f9d134fcc2724026340889c3dc582414f81f86b607f6d86c87131",
+              "updated": "2026-12-20T22:03:18Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 1609,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/stable.json",
+              "id": 912750632,
+              "digest": "sha256:bc8b1a398e1251c0704ab18d223a3d59f8fc5326cf6774500a941b1f37292992",
+              "updated": "2026-12-20T22:03:21Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 130,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/stable.json.sig",
+              "id": 912750674,
+              "digest": "sha256:6e9c5e079f113339af2641cb057ae586ccf73e73ad5296f68bb610d5af59e837",
+              "updated": "2026-12-20T22:03:22Z"
+            },
+            {
+              "name": "VIctory-Suspect-1.2.0-NVIDIA-fuentes.zip",
+              "size": 13310004,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-1.2.0-NVIDIA-fuentes.zip",
+              "id": 912750415,
+              "digest": "sha256:97c8ea4cfdd8e9efd43d6564478cb41d53d5cd4b56bf34d85111340d798d0b9f",
+              "updated": "2026-12-20T22:03:19Z"
+            },
+            {
+              "name": "VIctory-Suspect-Engine-1.2.0.zip",
+              "size": 23643364,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-Engine-1.2.0.zip",
+              "id": 912750467,
+              "digest": "sha256:7f2df9eb0ad3c9e2eb44125a3cf9fce6e83a7d46f738f7cb2685f932566dae5d",
+              "updated": "2026-12-20T22:03:21Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher-1.2.0-source.zip",
+              "size": 4441318,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-Launcher-1.2.0-source.zip",
+              "id": 912750469,
+              "digest": "sha256:7dad1ad3441a7b4bf380fd42ab84d73a9c1bfa8428ac91c0e89edf5b8b667f6e",
+              "updated": "2026-12-20T22:03:20Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 18872832,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-Launcher.exe",
+              "id": 912750473,
+              "digest": "sha256:d2c382bf12006b8f2d9764b22653a349a83407e066e1c6cc74deaf03cf2ecf09",
+              "updated": "2026-12-20T22:03:20Z"
+            },
+            {
+              "name": "VIctory-Suspect-Runtime-1.2.0.zip",
+              "size": 26363506,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-Runtime-1.2.0.zip",
+              "id": 912750518,
+              "digest": "sha256:7def1643b1407501a3eaf43d4bd2bfb59855b4931c509e08d2b0874a9c73d22c",
+              "updated": "2026-12-20T22:03:22Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.2.0-licenses.zip",
+              "size": 236340,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-v1.2.0-licenses.zip",
+              "id": 912750574,
+              "digest": "sha256:4685572b43a8bea59b54bbb3bcf5c4fb59cf4f3dd91c52b12fcf7efb42a96ca9",
+              "updated": "2026-12-20T22:03:20Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.2.0-source.zip",
+              "size": 23535259,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-v1.2.0-source.zip",
+              "id": 912750594,
+              "digest": "sha256:6bf1ccafacb27b52b4068b7fd767fe5febee8bf616f2fc4c4c4c7f45c009cee4",
+              "updated": "2026-12-20T22:03:22Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.2.0.zip",
+              "size": 101395471,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.2.0/VIctory-Suspect-v1.2.0.zip",
+              "id": 912750620,
+              "digest": "sha256:cdd51a3b4a0a8766efdab82426bdf4603afc1af0ab6f4357db5e44a23c88ddd3",
+              "updated": "2026-12-20T22:03:27Z"
+            }
+          ],
           "date": "2026-12-20T22:03:30Z"
         },
         {
@@ -940,6 +2935,72 @@
             "VIctory-Suspect-v1.1.0-source.zip",
             "VIctory-Suspect-v1.1.0.zip"
           ],
+          "files": [
+            {
+              "name": "BogdyMenu-1.0.0-suspect-source.zip",
+              "size": 5946971,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/BogdyMenu-1.0.0-suspect-source.zip",
+              "id": 907329997,
+              "digest": "sha256:df958eaa71e0bd0d91a8efdcc1482b5e91589de1a93116e4caa5991917f382b5",
+              "updated": "2026-12-19T19:08:31Z"
+            },
+            {
+              "name": "LEEME.txt",
+              "size": 3131,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/LEEME.txt",
+              "id": 907330004,
+              "digest": "sha256:f527c3c077131e027623cad1324abb10473634cb715af4dbd8753c66802cfd23",
+              "updated": "2026-12-19T19:08:30Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 2791,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/README.txt",
+              "id": 907329999,
+              "digest": "sha256:ea10a282ddfe574fd3050aa900b525173604413bd014e5b264aeb179112c1010",
+              "updated": "2026-12-19T19:08:30Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 644,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/SHA256SUMS.txt",
+              "id": 907330000,
+              "digest": "sha256:132c1e3a363c059f420479a1e9fbef2fbc38b18d66fe9ca5f0e80a2571f7d4e1",
+              "updated": "2026-12-19T19:08:30Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 16880640,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/VIctory-Suspect-Launcher.exe",
+              "id": 907330001,
+              "digest": "sha256:a75b79ccaf67e54bf98224e5134092722170b19f3c403ad3cf68a3826051246b",
+              "updated": "2026-12-19T19:08:32Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.1.0-licenses.zip",
+              "size": 286522,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/VIctory-Suspect-v1.1.0-licenses.zip",
+              "id": 907330049,
+              "digest": "sha256:1b2fd4fa3424fb16e90e1a2ad3b14a8d52bbb67d4c94d0a3ff64ac64840d54e8",
+              "updated": "2026-12-19T19:08:32Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.1.0-source.zip",
+              "size": 18808029,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/VIctory-Suspect-v1.1.0-source.zip",
+              "id": 907330051,
+              "digest": "sha256:f73e9be98446943bc7429b468922a8bfd7739d367e6fb66906fc1b6fa06520eb",
+              "updated": "2026-12-19T19:08:33Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.1.0.zip",
+              "size": 81750427,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.1.0/VIctory-Suspect-v1.1.0.zip",
+              "id": 907330050,
+              "digest": "sha256:8e711c16b53ef0da0250ad11737becf34701f39aeb281dcca343c61bb05ae2fe",
+              "updated": "2026-12-19T19:08:37Z"
+            }
+          ],
           "date": "2026-12-19T19:09:33Z"
         },
         {
@@ -953,6 +3014,56 @@
             "VIctory-Suspect-v1.0.1-source.zip",
             "VIctory-Suspect-v1.0.1.zip"
           ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 499,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/SHA256SUMS.txt",
+              "id": 903813970,
+              "digest": "sha256:f2b93a1959f3fdc80da281bc1ae6d88b43e4c623903f9cd6d85600397cf5e391",
+              "updated": "2026-12-19T01:02:34Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 23497728,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/VIctory-Suspect-Launcher.exe",
+              "id": 903813973,
+              "digest": "sha256:2a2dafc1216b83347a181f71b0001c776ffa7a3bd3c8fd52657aaa8a7119ae16",
+              "updated": "2026-12-19T01:02:38Z"
+            },
+            {
+              "name": "VIctory-Suspect-menu-1.0.0-source.zip",
+              "size": 5946971,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/VIctory-Suspect-menu-1.0.0-source.zip",
+              "id": 903813975,
+              "digest": "sha256:df958eaa71e0bd0d91a8efdcc1482b5e91589de1a93116e4caa5991917f382b5",
+              "updated": "2026-12-19T01:02:35Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0.1-licenses.zip",
+              "size": 285861,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/VIctory-Suspect-v1.0.1-licenses.zip",
+              "id": 903813976,
+              "digest": "sha256:8760b6776aecf8856c7a2833f70d76ca76ea7b720e24f474da6c46030a6e1086",
+              "updated": "2026-12-19T01:02:34Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0.1-source.zip",
+              "size": 18135731,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/VIctory-Suspect-v1.0.1-source.zip",
+              "id": 903813968,
+              "digest": "sha256:31ba54a596ece7c7985b49eea3a45ded0982b60b25284564e31bf9b95840a1a6",
+              "updated": "2026-12-19T01:02:37Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0.1.zip",
+              "size": 73370593,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.1/VIctory-Suspect-v1.0.1.zip",
+              "id": 903814039,
+              "digest": "sha256:85595404a362a9f2ced2c08a0b4b8d42f97616006e4cdfe24acc52503cf63a88",
+              "updated": "2026-12-19T01:02:41Z"
+            }
+          ],
           "date": "2026-12-19T01:02:41Z"
         },
         {
@@ -964,6 +3075,48 @@
             "VIctory-Suspect-v1.0-licenses.zip",
             "VIctory-Suspect-v1.0.0-source.zip",
             "VIctory-Suspect-v1.0.0.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 392,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.0/SHA256SUMS.txt",
+              "id": 903813586,
+              "digest": "sha256:80d95b6205c36b582a6eebd9e9dfcf84d097d8fafb47b7a72ece2432fd35426a",
+              "updated": "2026-12-19T01:02:28Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 23036416,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.0/VIctory-Suspect-Launcher.exe",
+              "id": 903813587,
+              "digest": "sha256:a0a18db21f55c2233e23672c42f203d9cfab358d20bae414fa86e0f78e5c2f84",
+              "updated": "2026-12-19T01:02:29Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0-licenses.zip",
+              "size": 277370,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.0/VIctory-Suspect-v1.0-licenses.zip",
+              "id": 903813589,
+              "digest": "sha256:11f64c3ba962019c55aa1bf26937551fd033c60b74653ba9a5af1ace6bc33a2d",
+              "updated": "2026-12-19T01:02:28Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0.0-source.zip",
+              "size": 17456949,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.0/VIctory-Suspect-v1.0.0-source.zip",
+              "id": 903813591,
+              "digest": "sha256:a18fc363a9c47f9eafc1abab7abd1c3008d0ad015ed79f7546b9b891fd8c5273",
+              "updated": "2026-12-19T01:02:29Z"
+            },
+            {
+              "name": "VIctory-Suspect-v1.0.0.zip",
+              "size": 51981190,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v1.0.0/VIctory-Suspect-v1.0.0.zip",
+              "id": 903813585,
+              "digest": "sha256:7d591c1ebeb2c347f7ea5be87bf88b62ed05d48e14140cda5777da2dffe85c68",
+              "updated": "2026-12-19T01:02:31Z"
+            }
           ],
           "date": "2026-12-19T01:02:31Z"
         }
