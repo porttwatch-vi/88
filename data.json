@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-27T17:09:42.065226+00:00",
+  "checked": "2026-12-27T17:44:42.482647+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
-        "score": 96.5,
-        "testers": 260,
-        "fps": 36.2,
+        "score": 96.6,
+        "testers": 261,
+        "fps": 36.7,
         "rt": "on",
         "render": 1,
-        "vramGb": 12.2,
+        "vramGb": 12,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -18,11 +18,11 @@
       },
       {
         "name": "vodka-continued",
-        "score": 96.2,
-        "testers": 78,
-        "fps": 31.2,
+        "score": 96.5,
+        "testers": 86,
+        "fps": 31.5,
         "rt": "on",
-        "render": 0.95,
+        "render": 0.96,
         "vramGb": 10.8,
         "ramGb": 12,
         "playable": true,
@@ -32,9 +32,9 @@
       },
       {
         "name": "Suspect",
-        "score": 95.4,
+        "score": 95.3,
         "testers": 51,
-        "fps": 27.7,
+        "fps": 27.6,
         "rt": "on",
         "render": 0.97,
         "vramGb": 9.9,
@@ -47,8 +47,8 @@
       {
         "name": "victory-bogdy",
         "score": 93.8,
-        "testers": 159,
-        "fps": 31.5,
+        "testers": 160,
+        "fps": 31.6,
         "rt": "on",
         "render": 0.92,
         "vramGb": 13,
@@ -74,9 +74,9 @@
       },
       {
         "name": "tequila",
-        "score": 93.7,
+        "score": 93.6,
         "testers": 57,
-        "fps": 27,
+        "fps": 26.9,
         "rt": "on",
         "render": 0.97,
         "vramGb": 11.2,
@@ -88,9 +88,9 @@
       },
       {
         "name": "Darner",
-        "score": 93.1,
+        "score": 92.9,
         "testers": 55,
-        "fps": 28,
+        "fps": 27.8,
         "rt": "on",
         "render": 0.94,
         "vramGb": 12,
@@ -118,7 +118,7 @@
         "name": "vodka-rdna",
         "score": 90.3,
         "testers": 102,
-        "fps": 32.4,
+        "fps": 32.6,
         "rt": "on",
         "render": 0.8,
         "vramGb": 13.2,
@@ -145,7 +145,7 @@
       {
         "name": "LarpCity",
         "score": 3,
-        "testers": 58,
+        "testers": 57,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T17:07:15.377Z",
-    "checked": "2026-12-27T17:09:42.065226+00:00",
+    "updated": "2026-12-27T17:37:32.225Z",
+    "checked": "2026-12-27T17:44:42.482647+00:00",
     "status": "ok"
   },
   "ports": {
