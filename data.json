@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-27T22:54:24.395076+00:00",
+  "checked": "2026-12-27T23:29:14.981163+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.6,
-        "testers": 258,
-        "fps": 37.2,
+        "testers": 259,
+        "fps": 37.1,
         "rt": "on",
         "render": 1,
         "vramGb": 12,
@@ -19,7 +19,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 106,
+        "testers": 109,
         "fps": 30.2,
         "rt": "on",
         "render": 0.96,
@@ -32,12 +32,12 @@
       },
       {
         "name": "Suspect",
-        "score": 95.7,
+        "score": 95.5,
         "testers": 55,
-        "fps": 27.7,
+        "fps": 27.6,
         "rt": "on",
         "render": 0.98,
-        "vramGb": 9.9,
+        "vramGb": 10,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -75,7 +75,7 @@
       {
         "name": "tequila",
         "score": 94,
-        "testers": 59,
+        "testers": 60,
         "fps": 27.2,
         "rt": "on",
         "render": 0.97,
@@ -101,28 +101,28 @@
         }
       },
       {
-        "name": "coroq",
-        "score": 91.7,
-        "testers": 81,
-        "fps": 27.7,
+        "name": "mandy",
+        "score": 91.6,
+        "testers": 25,
+        "fps": 28.2,
         "rt": "on",
-        "render": 0.9,
-        "vramGb": 12,
-        "ramGb": 11,
+        "render": 0.87,
+        "vramGb": 11.7,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "mandy",
-        "score": 91.7,
-        "testers": 25,
-        "fps": 28.3,
+        "name": "coroq",
+        "score": 91.3,
+        "testers": 81,
+        "fps": 27.6,
         "rt": "on",
-        "render": 0.87,
-        "vramGb": 11.7,
-        "ramGb": 12,
+        "render": 0.89,
+        "vramGb": 12,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T22:52:32.274Z",
-    "checked": "2026-12-27T22:54:24.395076+00:00",
+    "updated": "2026-12-27T23:22:11.137Z",
+    "checked": "2026-12-27T23:29:14.981163+00:00",
     "status": "ok"
   },
   "ports": {
