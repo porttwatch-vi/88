@@ -1,0 +1,24 @@
+name: Windows desktop build
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'desktop/**'
+      - '.github/workflows/desktop.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyinstaller==6.12.0 pystray==0.19.5 pillow==11.1.0
+      - run: python -m py_compile desktop/portwatch.py
+      - run: python -m PyInstaller --onefile --windowed --name PortWatchVI desktop/portwatch.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PortWatchVI-Windows
+          path: dist/PortWatchVI.exe
