@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-27T03:17:10.152545+00:00",
+  "checked": "2026-12-27T03:24:12.544452+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 97.2,
-        "testers": 250,
+        "testers": 251,
         "fps": 36.3,
         "rt": "on"
       },
@@ -24,31 +24,31 @@
         "rt": "on"
       },
       {
+        "name": "Suspect",
+        "score": 93.7,
+        "testers": 47,
+        "fps": 26.9,
+        "rt": "on"
+      },
+      {
         "name": "tequila",
         "score": 93.6,
-        "testers": 46,
+        "testers": 43,
         "fps": 27,
         "rt": "on"
       },
       {
-        "name": "Suspect",
-        "score": 93.5,
-        "testers": 48,
-        "fps": 26.7,
-        "rt": "on"
-      },
-      {
         "name": "coroq",
-        "score": 92.5,
-        "testers": 79,
-        "fps": 27.8,
+        "score": 92.6,
+        "testers": 78,
+        "fps": 27.9,
         "rt": "on"
       },
       {
         "name": "Darner",
-        "score": 91.4,
+        "score": 91.5,
         "testers": 54,
-        "fps": 26.5,
+        "fps": 26.6,
         "rt": "on"
       },
       {
@@ -80,8 +80,8 @@
         "rt": "on"
       }
     ],
-    "updated": "2026-12-27T03:07:17.859Z",
-    "checked": "2026-12-27T03:17:10.152545+00:00",
+    "updated": "2026-12-27T03:22:24.283Z",
+    "checked": "2026-12-27T03:24:12.544452+00:00",
     "status": "ok"
   },
   "ports": {
