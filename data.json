@@ -1,7 +1,21 @@
 {
-  "checked": "2026-12-27T15:14:47.408236+00:00",
+  "checked": "2026-12-27T15:54:15.317359+00:00",
   "ranking": {
     "rows": [
+      {
+        "name": "vodka-continued",
+        "score": 96.5,
+        "testers": 59,
+        "fps": 31.4,
+        "rt": "on",
+        "render": 0.96,
+        "vramGb": 10.8,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
       {
         "name": "PengVIn",
         "score": 96.4,
@@ -11,20 +25,6 @@
         "render": 0.99,
         "vramGb": 12,
         "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "vodka-continued",
-        "score": 96.1,
-        "testers": 54,
-        "fps": 32.1,
-        "rt": "on",
-        "render": 0.95,
-        "vramGb": 11,
-        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
@@ -74,12 +74,12 @@
       },
       {
         "name": "tequila",
-        "score": 93.4,
-        "testers": 52,
-        "fps": 26.6,
+        "score": 93.7,
+        "testers": 54,
+        "fps": 26.8,
         "rt": "on",
         "render": 0.97,
-        "vramGb": 11.1,
+        "vramGb": 11,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -88,9 +88,9 @@
       },
       {
         "name": "Darner",
-        "score": 92.8,
+        "score": 92.9,
         "testers": 54,
-        "fps": 27.7,
+        "fps": 27.8,
         "rt": "on",
         "render": 0.94,
         "vramGb": 12,
@@ -102,9 +102,9 @@
       },
       {
         "name": "coroq",
-        "score": 92.5,
+        "score": 92.4,
         "testers": 79,
-        "fps": 27.8,
+        "fps": 27.7,
         "rt": "on",
         "render": 0.91,
         "vramGb": 11.5,
@@ -117,7 +117,7 @@
       {
         "name": "vodka-rdna",
         "score": 90.3,
-        "testers": 106,
+        "testers": 105,
         "fps": 32.5,
         "rt": "on",
         "render": 0.8,
@@ -145,7 +145,7 @@
       {
         "name": "LarpCity",
         "score": 3,
-        "testers": 63,
+        "testers": 61,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T15:07:31.874Z",
-    "checked": "2026-12-27T15:14:47.408236+00:00",
+    "updated": "2026-12-27T15:52:31.340Z",
+    "checked": "2026-12-27T15:54:15.317359+00:00",
     "status": "ok"
   },
   "ports": {
