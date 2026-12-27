@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T03:35:42.349069+00:00",
+  "checked": "2026-12-27T03:40:35.384615+00:00",
   "ranking": {
     "rows": [
       {
@@ -32,11 +32,11 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94.3,
+        "score": 94.6,
         "testers": 230,
         "fps": 28.1,
         "rt": "on",
-        "render": 0.91,
+        "render": 0.92,
         "vramGb": 9.7,
         "ramGb": 12,
         "playable": true,
@@ -45,24 +45,10 @@
         }
       },
       {
-        "name": "Suspect",
-        "score": 93.7,
-        "testers": 47,
-        "fps": 26.9,
-        "rt": "on",
-        "render": 0.95,
-        "vramGb": 9.9,
-        "ramGb": 18,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "tequila",
-        "score": 93.6,
-        "testers": 43,
-        "fps": 27,
+        "score": 93.7,
+        "testers": 44,
+        "fps": 27.1,
         "rt": "on",
         "render": 0.96,
         "vramGb": 11,
@@ -73,10 +59,24 @@
         }
       },
       {
+        "name": "Suspect",
+        "score": 93.6,
+        "testers": 47,
+        "fps": 26.8,
+        "rt": "on",
+        "render": 0.95,
+        "vramGb": 9.9,
+        "ramGb": 18,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "coroq",
-        "score": 92.6,
+        "score": 92.7,
         "testers": 78,
-        "fps": 27.9,
+        "fps": 28,
         "rt": "on",
         "render": 0.91,
         "vramGb": 11.5,
@@ -88,9 +88,9 @@
       },
       {
         "name": "Darner",
-        "score": 91.5,
+        "score": 91.4,
         "testers": 54,
-        "fps": 26.6,
+        "fps": 26.5,
         "rt": "on",
         "render": 0.93,
         "vramGb": 12,
@@ -157,8 +157,8 @@
         }
       }
     ],
-    "updated": "2026-12-27T03:22:24.283Z",
-    "checked": "2026-12-27T03:35:42.349069+00:00",
+    "updated": "2026-12-27T03:37:21.914Z",
+    "checked": "2026-12-27T03:40:35.384615+00:00",
     "status": "ok"
   },
   "ports": {
