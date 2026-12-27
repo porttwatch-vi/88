@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T14:37:38.380570+00:00",
+  "checked": "2026-12-27T15:14:47.408236+00:00",
   "ranking": {
     "rows": [
       {
@@ -19,8 +19,8 @@
       {
         "name": "vodka-continued",
         "score": 96.1,
-        "testers": 48,
-        "fps": 32.4,
+        "testers": 54,
+        "fps": 32.1,
         "rt": "on",
         "render": 0.95,
         "vramGb": 11,
@@ -33,7 +33,7 @@
       {
         "name": "Suspect",
         "score": 95.2,
-        "testers": 52,
+        "testers": 51,
         "fps": 27.5,
         "rt": "on",
         "render": 0.97,
@@ -74,12 +74,12 @@
       },
       {
         "name": "tequila",
-        "score": 93,
+        "score": 93.4,
         "testers": 52,
         "fps": 26.6,
         "rt": "on",
-        "render": 0.96,
-        "vramGb": 11.2,
+        "render": 0.97,
+        "vramGb": 11.1,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -117,7 +117,7 @@
       {
         "name": "vodka-rdna",
         "score": 90.3,
-        "testers": 107,
+        "testers": 106,
         "fps": 32.5,
         "rt": "on",
         "render": 0.8,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T14:37:20.701Z",
-    "checked": "2026-12-27T14:37:38.380570+00:00",
+    "updated": "2026-12-27T15:07:31.874Z",
+    "checked": "2026-12-27T15:14:47.408236+00:00",
     "status": "ok"
   },
   "ports": {
