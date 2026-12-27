@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-27T05:24:49.659011+00:00",
+  "checked": "2026-12-27T06:11:19.667214+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 97.2,
-        "testers": 253,
-        "fps": 36.8,
+        "testers": 254,
+        "fps": 37,
         "rt": "on",
         "render": 0.99,
         "vramGb": 11,
@@ -34,7 +34,7 @@
         "name": "victory-bogdy",
         "score": 94.4,
         "testers": 157,
-        "fps": 31.2,
+        "fps": 31.3,
         "rt": "on",
         "render": 0.92,
         "vramGb": 12,
@@ -46,9 +46,9 @@
       },
       {
         "name": "Suspect",
-        "score": 94.1,
-        "testers": 47,
-        "fps": 27,
+        "score": 94.2,
+        "testers": 49,
+        "fps": 27.1,
         "rt": "on",
         "render": 0.96,
         "vramGb": 9.9,
@@ -60,12 +60,12 @@
       },
       {
         "name": "tequila",
-        "score": 92.9,
-        "testers": 44,
-        "fps": 26.4,
+        "score": 93.3,
+        "testers": 47,
+        "fps": 26.7,
         "rt": "on",
         "render": 0.97,
-        "vramGb": 11.4,
+        "vramGb": 11.3,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -75,7 +75,7 @@
       {
         "name": "coroq",
         "score": 92.8,
-        "testers": 78,
+        "testers": 79,
         "fps": 28.1,
         "rt": "on",
         "render": 0.91,
@@ -149,8 +149,8 @@
       "suspect": 3,
       "darner": 4
     },
-    "updated": "2026-12-27T05:22:21.040Z",
-    "checked": "2026-12-27T05:24:49.659011+00:00",
+    "updated": "2026-12-27T06:07:32.064Z",
+    "checked": "2026-12-27T06:11:19.667214+00:00",
     "status": "ok"
   },
   "ports": {
