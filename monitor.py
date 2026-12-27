@@ -54,9 +54,10 @@ with ThreadPoolExecutor(max_workers=8) as pool:
      xf={f['name']:f for f in x.get('files',[])}
      yf={f['name']:f for f in y.get('files',[])}
      for file in xf.keys()&yf.keys():
-      if any(xf[file].get(k)!=yf[file].get(k) for k in ('id','size','digest','updated')):events.append({'port':name,'text':'File changed '+tag+': '+file,'time':now})
+      if any(xf[file].get(k)!=yf[file].get(k) for k in ('id','size','digest','updated')):events.append({'port':name,'text':'File replaced or changed '+tag+': '+file,'time':now})
      if x.get('files') is not None and x!=y:archive.append(dict(x,archived_at=now,revision=True))
   if status=='possibly removed' and prev.get('status')!=status:events.append({'port':name,'text':status,'time':now})
+  if status!='ok' and status!=prev.get('status'):events.append({'port':name,'text':'Source connection failed: '+status,'time':now})
   ports[name]={'url':url+'/releases','status':status,'misses':misses,'archive':archive,'releases':releases if releases is not None else before,'baseline':releases is not None or prev.get('baseline',False)}
 ranking=old.get('ranking',{})
 try:
@@ -78,7 +79,15 @@ try:
    if lab.get('playable',score>=30) and any(not(any(isinstance(g.get(k),(int,float)) for k in fields) or v.get('need',{}).get(part)==0) for part,fields in [('perf',['fps']),('render',['render']),('memory',['vramGb','ramGb'])]):continue
    views.append(dict(name=b.get('name',id),score=score,testers=testers,fps=g.get('fps',v.get('fps')),rt=mode,render=g.get('render'),vramGb=g.get('vramGb'),ramGb=g.get('ramGb'),playable=lab.get('playable'),milestones={k:lab.get(k) for k in ('exeRuns','firstFrame','mainMenu','inWorld','playable') if isinstance(lab.get(k),bool)}))
   if views:rows.append(max(views,key=lambda x:(x['score'],x['testers'])))
- ranking=dict(rows=sorted(rows,key=lambda x:(-x['score'],-x['testers'])),updated=c.get('updated'),checked=now,status='ok')
+ def norm(n):return ''.join(c for c in n.lower() if c.isascii() and c.isalnum())
+ def ranks(items):
+  tracked={norm(n) for n,_,_ in sources}
+  return {norm(b['name']):i+1 for i,b in enumerate(sorted((b for b in items if norm(b['name']) in tracked),key=lambda b:-b['score']))}
+ rows=sorted(rows,key=lambda x:(-x['score'],-x['testers']))
+ prior=ranks(ranking.get('rows',[]))
+ current=ranks(rows)
+ previous=prior if prior and prior!=current else ranking.get('previousRanks',{})
+ ranking=dict(rows=rows,previousRanks=previous,updated=c.get('updated'),checked=now,status='ok')
 except Exception as e:
  ranking=dict(ranking,status='unavailable',attempted=now)
 P.write_text(json.dumps({'checked':now,'ranking':ranking,'ports':ports,'events':(events+[e for e in old.get('events',[]) if e.get('port') in ports])[:500]},indent=2))
