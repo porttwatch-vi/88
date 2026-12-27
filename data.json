@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T02:34:38.493869+00:00",
+  "checked": "2026-12-27T02:38:55.790417+00:00",
   "ranking": {
     "rows": [
       {
@@ -25,23 +25,23 @@
       },
       {
         "name": "Suspect",
-        "score": 93.2,
+        "score": 93.5,
         "testers": 47,
         "fps": 26.7,
         "rt": "on"
       },
       {
         "name": "tequila",
-        "score": 93.1,
-        "testers": 42,
+        "score": 93.3,
+        "testers": 43,
         "fps": 26.9,
         "rt": "on"
       },
       {
         "name": "coroq",
-        "score": 92.5,
-        "testers": 76,
-        "fps": 27.8,
+        "score": 92.4,
+        "testers": 77,
+        "fps": 27.7,
         "rt": "on"
       },
       {
@@ -80,8 +80,8 @@
         "rt": "on"
       }
     ],
-    "updated": "2026-12-27T02:22:14.385Z",
-    "checked": "2026-12-27T02:34:38.493869+00:00",
+    "updated": "2026-12-27T02:37:16.230Z",
+    "checked": "2026-12-27T02:38:55.790417+00:00",
     "status": "ok"
   },
   "ports": {
