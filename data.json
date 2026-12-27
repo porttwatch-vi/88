@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T08:10:44.122796+00:00",
+  "checked": "2026-12-27T08:57:41.066136+00:00",
   "ranking": {
     "rows": [
       {
@@ -17,14 +17,14 @@
         }
       },
       {
-        "name": "larp-more-better",
+        "name": "Suspect",
         "score": 94.4,
-        "testers": 236,
-        "fps": 28.1,
+        "testers": 50,
+        "fps": 27.4,
         "rt": "on",
-        "render": 0.92,
-        "vramGb": 9.9,
-        "ramGb": 12,
+        "render": 0.96,
+        "vramGb": 10,
+        "ramGb": 18,
         "playable": true,
         "milestones": {
           "playable": true
@@ -32,27 +32,27 @@
       },
       {
         "name": "victory-bogdy",
-        "score": 94.4,
-        "testers": 157,
-        "fps": 31.3,
+        "score": 94.3,
+        "testers": 158,
+        "fps": 31.2,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 12,
-        "ramGb": 12,
+        "vramGb": 12.2,
+        "ramGb": 13,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "Suspect",
-        "score": 94.2,
-        "testers": 49,
-        "fps": 27.1,
+        "name": "larp-more-better",
+        "score": 94.1,
+        "testers": 237,
+        "fps": 28.1,
         "rt": "on",
-        "render": 0.96,
+        "render": 0.91,
         "vramGb": 9.9,
-        "ramGb": 18,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
@@ -145,12 +145,12 @@
     ],
     "previousRanks": {
       "larpmorebetter": 1,
-      "tequila": 2,
-      "suspect": 3,
+      "suspect": 2,
+      "tequila": 3,
       "darner": 4
     },
-    "updated": "2026-12-27T08:07:06.769Z",
-    "checked": "2026-12-27T08:10:44.122796+00:00",
+    "updated": "2026-12-27T08:52:31.977Z",
+    "checked": "2026-12-27T08:57:41.066136+00:00",
     "status": "ok"
   },
   "ports": {
