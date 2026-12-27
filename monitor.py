@@ -58,7 +58,30 @@ with ThreadPoolExecutor(max_workers=8) as pool:
      if x.get('files') is not None and x!=y:archive.append(dict(x,archived_at=now,revision=True))
   if status=='possibly removed' and prev.get('status')!=status:events.append({'port':name,'text':status,'time':now})
   ports[name]={'url':url+'/releases','status':status,'misses':misses,'archive':archive,'releases':releases if releases is not None else before,'baseline':releases is not None or prev.get('baseline',False)}
-P.write_text(json.dumps({'checked':now,'ports':ports,'events':(events+[e for e in old.get('events',[]) if e.get('port') in ports])[:500]},indent=2))
+ranking=old.get('ranking',{})
+try:
+ c=get('https://portwatch-vi.xyz/data/community.json')
+ t=get('https://portwatch-vi.xyz/data/tracker.json')
+ nuked={n.get('lab') for n in t.get('nukedBuilds',[])}
+ rows=[]
+ for id,b in c['builds'].items():
+  if id in nuked or b.get('status','testing')!='testing':continue
+  views=[]
+  for mode in ('on','off'):
+   m=b.get('modes',{}).get(mode,{})
+   testers=m.get('testers',b.get('testers',0) if b.get('rt')==mode else 0)
+   v=b if b.get('rt')==mode else m
+   lab=v.get('lab',{})
+   score=lab.get('score',v.get('score'))
+   if not isinstance(score,(int,float)) or testers<25:continue
+   g=v.get('gta',{})
+   if lab.get('playable',score>=30) and any(not(any(isinstance(g.get(k),(int,float)) for k in fields) or v.get('need',{}).get(part)==0) for part,fields in [('perf',['fps']),('render',['render']),('memory',['vramGb','ramGb'])]):continue
+   views.append(dict(name=b.get('name',id),score=score,testers=testers,fps=g.get('fps',v.get('fps')),rt=mode))
+  if views:rows.append(max(views,key=lambda x:(x['score'],x['testers'])))
+ ranking=dict(rows=sorted(rows,key=lambda x:(-x['score'],-x['testers'])),updated=c.get('updated'),checked=now,status='ok')
+except Exception as e:
+ ranking=dict(ranking,status='unavailable',attempted=now)
+P.write_text(json.dumps({'checked':now,'ranking':ranking,'ports':ports,'events':(events+[e for e in old.get('events',[]) if e.get('port') in ports])[:500]},indent=2))
 if events and os.getenv('DISCORD_WEBHOOK'):
  try:
   payload=json.dumps({'content':'Port Watch\\n'+'\\n'.join(e['port']+': '+e['text'] for e in events)[:1800]}).encode()
