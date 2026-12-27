@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-27T04:31:45.356094+00:00",
+  "checked": "2026-12-27T05:24:49.659011+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 97.2,
-        "testers": 252,
-        "fps": 36.3,
+        "testers": 253,
+        "fps": 36.8,
         "rt": "on",
         "render": 0.99,
         "vramGb": 11,
@@ -19,11 +19,11 @@
       {
         "name": "larp-more-better",
         "score": 94.5,
-        "testers": 231,
-        "fps": 28,
+        "testers": 232,
+        "fps": 28.1,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 9.7,
+        "vramGb": 9.8,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -34,7 +34,7 @@
         "name": "victory-bogdy",
         "score": 94.4,
         "testers": 157,
-        "fps": 31.3,
+        "fps": 31.2,
         "rt": "on",
         "render": 0.92,
         "vramGb": 12,
@@ -46,11 +46,11 @@
       },
       {
         "name": "Suspect",
-        "score": 93.8,
-        "testers": 48,
+        "score": 94.1,
+        "testers": 47,
         "fps": 27,
         "rt": "on",
-        "render": 0.95,
+        "render": 0.96,
         "vramGb": 9.9,
         "ramGb": 18,
         "playable": true,
@@ -59,9 +59,23 @@
         }
       },
       {
+        "name": "tequila",
+        "score": 92.9,
+        "testers": 44,
+        "fps": 26.4,
+        "rt": "on",
+        "render": 0.97,
+        "vramGb": 11.4,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "coroq",
         "score": 92.8,
-        "testers": 79,
+        "testers": 78,
         "fps": 28.1,
         "rt": "on",
         "render": 0.91,
@@ -73,28 +87,14 @@
         }
       },
       {
-        "name": "tequila",
-        "score": 92.6,
-        "testers": 44,
-        "fps": 26.3,
-        "rt": "on",
-        "render": 0.96,
-        "vramGb": 11.4,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "Darner",
-        "score": 91.2,
-        "testers": 54,
-        "fps": 26.3,
+        "score": 92.8,
+        "testers": 55,
+        "fps": 27.7,
         "rt": "on",
-        "render": 0.93,
+        "render": 0.94,
         "vramGb": 12,
-        "ramGb": 12,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -103,8 +103,8 @@
       {
         "name": "vodka-rdna",
         "score": 90.6,
-        "testers": 111,
-        "fps": 32.4,
+        "testers": 110,
+        "fps": 32.5,
         "rt": "on",
         "render": 0.81,
         "vramGb": 13.2,
@@ -117,7 +117,7 @@
       {
         "name": "LarpCity",
         "score": 27,
-        "testers": 72,
+        "testers": 71,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -141,20 +141,6 @@
         "milestones": {
           "playable": false
         }
-      },
-      {
-        "name": "ReVive",
-        "score": 0,
-        "testers": 25,
-        "fps": null,
-        "rt": "on",
-        "render": null,
-        "vramGb": null,
-        "ramGb": null,
-        "playable": false,
-        "milestones": {
-          "playable": false
-        }
       }
     ],
     "previousRanks": {
@@ -163,8 +149,8 @@
       "suspect": 3,
       "darner": 4
     },
-    "updated": "2026-12-27T04:22:33.380Z",
-    "checked": "2026-12-27T04:31:45.356094+00:00",
+    "updated": "2026-12-27T05:22:21.040Z",
+    "checked": "2026-12-27T05:24:49.659011+00:00",
     "status": "ok"
   },
   "ports": {
@@ -1874,6 +1860,42 @@
       "archive": [],
       "releases": [
         {
+          "tag": "vodka-continued-1.1.2",
+          "notes": "1.1.2 is a full release. The launcher offers it to you. If you come from 1.1.1, your saves, settings and shaders stay.\r\n\r\n**The first start stutters more than usual.** The graphics driver builds its own shaders again for every new version. Play a few minutes before you judge the FPS.\r\n\r\n## A bit faster than 1.1.1\r\n\r\nWith the normal renderer, as an 8 GB card at 1440p, DLSS Quality and Series X, two flights each:\r\n\r\n| City | FPS | 1% low | Peak VRAM | Processor work per frame |\r\n|---|---|---|---|---|\r\n| 1.1.1 | 48.5 and 49.4 | 30 and 24 | 6.6 GB | 376 and 376 ms |\r\n| **1.1.2** | **50.7 and 50.9** | 29 and 25 | 6.6 GB | 360 and 336 ms |\r\n\r\nThat is about 4% more FPS. The 1% low and the video memory are the same.\r\n\r\n## Native renderer (experimental, off by default)\r\n\r\nA second way to draw the game: **Settings \u2192 Graphics \u2192 Experimental \u2192 Renderer \u2192 Native**. It draws straight from the game's own data instead of translating it first. **Normal stays the default, and you lose nothing if you ignore this.**\r\n\r\nWe flew the same routes with 1.1.1 and with the native renderer, two flights each:\r\n\r\n| | FPS | 1% low | Peak VRAM | Processor |\r\n|---|---|---|---|---|\r\n| Open road, 1.1.1 | 55 | 24 and 37 | 5.8 GB | 60% |\r\n| Open road, native | 54 | 38 and 39 | 6.2 GB | 68% |\r\n| City, 1.1.1 | 49 | 27 and 37 | 6.6 GB | 63% |\r\n| City, native | 51 | 30 and 34 | 6.5 and 6.9 GB | 71% |\r\n\r\n**So on our PC it is about as fast as the normal renderer of 1.1.2, not faster.** On the open road it is steadier, and it needs a bit more video memory and processor. Players with other PCs reported both: some got more FPS, some far less. Try it and compare.\r\n\r\nWhat to know before you switch:\r\n\r\n- It needs **Windows 11 24H2** or newer. It does not run on Linux.\r\n- It does **not run on Radeon RX 6000** cards. The launcher does not let you choose it there.\r\n- **RTX 20 cards are untested.** You can choose it, but we do not know if it works.\r\n- **Not working with it yet:** HDR, Ray Reconstruction, Neural Rendering, FSR, XeSS and mods. Some other settings have no effect.\r\n- **It still crashes for some players**, also on NVIDIA. If it does, choose **Normal** again and use **Settings \u2192 Launcher \u2192 Send a report**.\r\n- The first start prepares its own shaders. That took about 7 minutes on our PC. Black boxes can show for a few seconds while the game loads.\r\n- Your saves are backed up before it starts. It uses the same ones.\r\n\r\nThe native renderer comes from **Hustler** by **CoinTosser** and contributors. **Ibn_razzi** brought it here ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)). We build it from source.\r\n\r\n## NVIDIA: crashes with DLSS frame generation\r\n\r\nThis is our most reported crash. It happens inside NVIDIA's driver, and it depends on the driver:\r\n\r\n| Driver | PCs that sent a crash report | of these, crashed inside the driver |\r\n|---|---|---|\r\n| 621 | 954 | 340 (36%) |\r\n| 617 | 75 | 5 (7%) |\r\n\r\n**If your game crashes with DLSS frame generation, install driver 617.42.** The launcher now tells you this next to the setting and after such a crash. This counts only PCs that sent a crash report, so it is not the share of all players.\r\n\r\nThe switch we turned on in Beta 3 did not help, so it is off again.\r\n\r\n## Also new since 1.1.1\r\n\r\n- **More FPS when the processor is the limit**, with the same picture: 69.6 instead of 64.8 on 6 cores in our Beta 2 test. If your graphics card is the limit, you will not notice it.\r\n- **Mod packages for VISE** show up in the launcher, each with a switch.\r\n- **AMD:** Anti-Lag 2 in the F10 menu. It needs testers.\r\n- **Resizable BAR** as a setting. It follows your BIOS.\r\n- **Max Quality**, a new preset for high-end cards, and MFG-Unlocker 1.8.1.\r\n- **Presets no longer turn on frame generation.**\r\n- **Clearer crash messages**, and reports that show how the game ran. By **ciborg900**: what a card lacks for the native renderer ([#408](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/408)).\r\n\r\nThe full list is in the [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/main/CHANGELOG.md).\r\n\r\n## Known problem\r\n\r\nIn our tests, 1.1.2 crashed in 1 of 15 starts (`0xC0000005`). It was the very first start of the new version. We could not make it happen again and do not know the cause. **If the game crashes on the first start, start it again.** If it keeps crashing, use **Settings \u2192 Launcher \u2192 Send a report**.\r\n\r\n## Install\r\n\r\n**From 1.0.0 or newer:** choose **Update** in the launcher. The first time you choose Native, the launcher downloads the missing files.\r\n\r\n**From VODKA 0.9.x or by hand:** back up your saves, then extract `vodka-continued-win64.zip` over your folder. For Linux, take `vodka-continued-linux-x86_64.tar.gz`.\r\n\r\n<details>\r\n<summary>How we measured</summary>\r\n\r\nRTX 4070 SUPER limited to 8 GB, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X, 1440p, DLSS Quality, no frame generation. Native figures are from Native Renderer Test 3, which has the same native renderer apart from error messages. One PC only: AMD, Intel and Linux are untested by us. One city flight with 1.1.1 drew a third less than the others and was repeated. For the comparison of the normal renderer, both versions were fresh copies with one warm-up each.\r\n\r\n</details>\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
+          "assets": [
+            "SHA256SUMS.txt",
+            "vodka-continued-linux-x86_64.tar.gz",
+            "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2/SHA256SUMS.txt",
+              "id": 23664,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 29630600,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2/vodka-continued-linux-x86_64.tar.gz",
+              "id": 23669,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 34874803,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.2/vodka-continued-win64.zip",
+              "id": 23670,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-27T04:44:03Z"
+        },
+        {
           "tag": "native-renderer-test-3",
           "notes": "> **This is an experiment, not an update.** Native can still crash or show a wrong picture. If you just want to play, use [1.1.1](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.1).\r\n\r\n## What's new since Test 2\r\n\r\n- **Native is a setting in the launcher now:** **Settings \u2192 Graphics \u2192 Renderer \u2192 Native**. No more command files. You can switch back to **Normal** at any time.\r\n- **Your own saves and settings.** Native uses the same saves as the normal renderer and makes a backup before it starts. Graphics settings such as Series S or X, resolution and DLSS count for it too.\r\n- **Resizable BAR is no longer required.** It is a setting that follows your BIOS. Native works without it, a bit slower.\r\n- **Fewer stutters.** Pictures come at even intervals, and more shaders are ready before you drive. Several of you reported 1% lows of 3 FPS, and this is meant to fix that.\r\n- **About 1.7 GB less video memory** than Test 2 on our test road.\r\n- **Better crash logs.** If the graphics card stops, the log now names the memory address. That is what we need to fix the crashes.\r\n\r\n## Is it faster?\r\n\r\n**It depends on the place.** On an open road native was faster. In the busy city both are about the same, because the graphics card is the limit there.\r\n\r\n| RTX 4070 SUPER with its memory limited like an 8 GB card, 1440p, Series X | Average FPS | 1% low | Peak VRAM |\r\n|---|---|---|---|\r\n| Open road, Normal | 60.0 | 33 | 5.6 GB |\r\n| **Open road, Native** | **64.7** | **44** | 5.8 GB |\r\n| Busy city, Normal | 49.8 | 31 | **6.6 GB** |\r\n| Busy city, Native | 47.7 | 34 | 6.9 GB |\r\n\r\nRyzen 9 7900X3D, 32 GB RAM, Windows 11, no frame generation, city with DLSS Quality. Mostly one flight each, and the road was measured with an earlier build of this test. **No real 8 GB card has been tested.** Native still needs a little more memory than Normal, so an 8 GB card can stutter in the city.\r\n\r\n## Known problems\r\n\r\n- **Crashes with \"GPU device removed\"** on some cards, reported on an RTX 4070 and an RX 7800 XT. We don't know the cause yet. **Your logs from this test help most here.**\r\n- **RX 6000 and older AMD cards** crash right after the start. Native needs RX 7000 or newer.\r\n- **Small black boxes on sunny ground** for 5 to 6 seconds while your save loads. They go away by themselves.\r\n- **Not working with Native yet:** HDR, Ray Reconstruction, Neural Rendering, FSR, XeSS and mods. Some other settings have no effect either.\r\n\r\n## You need\r\n\r\n- **Windows 11 24H2** or newer\r\n- **NVIDIA RTX 30 or newer, or AMD RX 7000 or newer**, with a current driver\r\n- The same game version that Vodka uses (1.0.2.1) and plenty of free disk space\r\n\r\n## How to test\r\n\r\n1. **Copy your saves** to a safe place. Native uses your real ones.\r\n2. Extract `vodka-continued-native-test-3.zip` into a **new, empty folder**, not over your Vodka folder.\r\n3. Start `vodka-continued-launcher.exe` and choose **Settings \u2192 Graphics \u2192 Renderer \u2192 Native**.\r\n4. Press **Play**. The first start prepares the shaders. That took 10 minutes on our Ryzen 9 and takes longer on smaller processors. Please don't skip it, or the game stutters while you play.\r\n\r\nTest 1 and 2 are not needed any more. You can delete their folders and `%LOCALAPPDATA%\\VodkaContinued\\Native`. **That folder also holds the saves you made with them.**\r\n\r\n## Please tell us\r\n\r\nUse **Settings \u2192 Launcher \u2192 Send a report** after you played, or post in the beta channels on Fluxer or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues) with \"Native Test 3\" in the title:\r\n\r\n- Did it crash? Where, and after how many minutes?\r\n- FPS and 1% low compared with **Normal** in the same place with the same settings\r\n- What looks wrong, best with a picture\r\n\r\n<details>\r\n<summary>What we checked</summary>\r\n\r\n- **Built from source** on our PC. The branch is [test/native-renderer](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/test/native-renderer).\r\n- **592 automated tests** of the native renderer pass, with and without Resizable BAR. One more is skipped, because Microsoft Defender stops it: it changes a copy of a Windows program. Native changes a copy of **your game program** in the same way.\r\n- **This package** was started through the launcher, loaded a save and flew through the city for a minute without a crash.\r\n- An earlier build of this test ran 19 minutes through sun, rain and night without a crash.\r\n- **Not checked:** AMD and Intel cards, real 8 GB cards, missions and long sessions.\r\n\r\n</details>\r\n\r\nThe native renderer comes from **Hustler** by **CoinTosser** and contributors. **Ibn_razzi** brought it to Vodka Continued ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)), with parts from **Darner**. Thanks to **Ary**, **Brodskive**, **Delta**, **Ditto**, **espeon**, **Nelby**, **Oli999**, **Serpent** and everyone else who tested Test 2!\r\n\r\nThe programs are not signed, so Windows or a virus scanner may warn. **Please do not turn your scanner off.** Stop there and tell us its name and message. Download only from this page and compare the file with `SHA256SUMS.txt`. License: GPL-3.0, with all notices in the package.",
           "assets": [
@@ -3328,6 +3350,11 @@
     }
   },
   "events": [
+    {
+      "port": "Vodka Continued",
+      "text": "New release vodka-continued-1.1.2",
+      "time": "2026-12-27T05:24:49.659011+00:00"
+    },
     {
       "port": "Vodka Continued",
       "text": "New release native-renderer-test-3",
