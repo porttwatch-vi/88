@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-27T03:52:31.772855+00:00",
+  "checked": "2026-12-27T04:31:45.356094+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 97.2,
-        "testers": 251,
-        "fps": 36.4,
+        "testers": 252,
+        "fps": 36.3,
         "rt": "on",
         "render": 0.99,
         "vramGb": 11,
@@ -18,9 +18,9 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94.6,
-        "testers": 230,
-        "fps": 28.1,
+        "score": 94.5,
+        "testers": 231,
+        "fps": 28,
         "rt": "on",
         "render": 0.92,
         "vramGb": 9.7,
@@ -45,24 +45,10 @@
         }
       },
       {
-        "name": "tequila",
-        "score": 93.7,
-        "testers": 44,
-        "fps": 27.1,
-        "rt": "on",
-        "render": 0.96,
-        "vramGb": 11,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "Suspect",
-        "score": 93.6,
-        "testers": 47,
-        "fps": 26.8,
+        "score": 93.8,
+        "testers": 48,
+        "fps": 27,
         "rt": "on",
         "render": 0.95,
         "vramGb": 9.9,
@@ -74,9 +60,9 @@
       },
       {
         "name": "coroq",
-        "score": 92.7,
-        "testers": 78,
-        "fps": 28,
+        "score": 92.8,
+        "testers": 79,
+        "fps": 28.1,
         "rt": "on",
         "render": 0.91,
         "vramGb": 11.5,
@@ -87,10 +73,24 @@
         }
       },
       {
+        "name": "tequila",
+        "score": 92.6,
+        "testers": 44,
+        "fps": 26.3,
+        "rt": "on",
+        "render": 0.96,
+        "vramGb": 11.4,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "Darner",
-        "score": 91.4,
+        "score": 91.2,
         "testers": 54,
-        "fps": 26.5,
+        "fps": 26.3,
         "rt": "on",
         "render": 0.93,
         "vramGb": 12,
@@ -104,7 +104,7 @@
         "name": "vodka-rdna",
         "score": 90.6,
         "testers": 111,
-        "fps": 32.5,
+        "fps": 32.4,
         "rt": "on",
         "render": 0.81,
         "vramGb": 13.2,
@@ -157,9 +157,14 @@
         }
       }
     ],
-    "previousRanks": {},
-    "updated": "2026-12-27T03:52:10.804Z",
-    "checked": "2026-12-27T03:52:31.772855+00:00",
+    "previousRanks": {
+      "larpmorebetter": 1,
+      "tequila": 2,
+      "suspect": 3,
+      "darner": 4
+    },
+    "updated": "2026-12-27T04:22:33.380Z",
+    "checked": "2026-12-27T04:31:45.356094+00:00",
     "status": "ok"
   },
   "ports": {
