@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-27T23:29:14.981163+00:00",
+  "checked": "2026-12-28T00:05:21.186182+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.6,
-        "testers": 259,
+        "testers": 260,
         "fps": 37.1,
         "rt": "on",
         "render": 1,
@@ -32,12 +32,12 @@
       },
       {
         "name": "Suspect",
-        "score": 95.5,
-        "testers": 55,
-        "fps": 27.6,
+        "score": 95.7,
+        "testers": 56,
+        "fps": 27.7,
         "rt": "on",
         "render": 0.98,
-        "vramGb": 10,
+        "vramGb": 9.9,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -90,7 +90,7 @@
         "name": "victory-bogdy",
         "score": 93.7,
         "testers": 161,
-        "fps": 31.4,
+        "fps": 31.5,
         "rt": "on",
         "render": 0.91,
         "vramGb": 12.7,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T23:22:11.137Z",
-    "checked": "2026-12-27T23:29:14.981163+00:00",
+    "updated": "2026-12-27T23:52:32.289Z",
+    "checked": "2026-12-28T00:05:21.186182+00:00",
     "status": "ok"
   },
   "ports": {
