@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T11:15:36.323149+00:00",
+  "checked": "2026-12-28T12:05:44.967496+00:00",
   "ranking": {
     "rows": [
       {
@@ -9,7 +9,7 @@
         "fps": 37.3,
         "rt": "on",
         "render": 1,
-        "vramGb": 12.1,
+        "vramGb": 12,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -18,11 +18,11 @@
       },
       {
         "name": "Suspect",
-        "score": 96.5,
-        "testers": 69,
-        "fps": 28.6,
+        "score": 96.4,
+        "testers": 70,
+        "fps": 28.7,
         "rt": "on",
-        "render": 0.98,
+        "render": 0.97,
         "vramGb": 9.9,
         "ramGb": 11,
         "playable": true,
@@ -32,12 +32,12 @@
       },
       {
         "name": "vodka-continued",
-        "score": 95.7,
-        "testers": 151,
+        "score": 95.5,
+        "testers": 154,
         "fps": 30.1,
         "rt": "on",
         "render": 0.93,
-        "vramGb": 10.8,
+        "vramGb": 11,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -60,12 +60,12 @@
       },
       {
         "name": "tequila",
-        "score": 94.1,
+        "score": 94.2,
         "testers": 64,
         "fps": 27.9,
         "rt": "on",
         "render": 0.95,
-        "vramGb": 11,
+        "vramGb": 10.9,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -74,9 +74,9 @@
       },
       {
         "name": "Darner",
-        "score": 94,
+        "score": 94.1,
         "testers": 64,
-        "fps": 29.3,
+        "fps": 29.4,
         "rt": "on",
         "render": 0.93,
         "vramGb": 12,
@@ -90,7 +90,7 @@
         "name": "victory-bogdy",
         "score": 93.7,
         "testers": 158,
-        "fps": 31.5,
+        "fps": 31.4,
         "rt": "on",
         "render": 0.91,
         "vramGb": 12.7,
@@ -116,9 +116,9 @@
       },
       {
         "name": "mandy",
-        "score": 91.5,
+        "score": 91.4,
         "testers": 29,
-        "fps": 28.4,
+        "fps": 28.3,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11.7,
@@ -131,7 +131,7 @@
       {
         "name": "vodka-rdna",
         "score": 90,
-        "testers": 88,
+        "testers": 87,
         "fps": 32.3,
         "rt": "on",
         "render": 0.79,
@@ -165,8 +165,8 @@
       "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T11:07:25.165Z",
-    "checked": "2026-12-28T11:15:36.323149+00:00",
+    "updated": "2026-12-28T11:52:23.119Z",
+    "checked": "2026-12-28T12:05:44.967496+00:00",
     "status": "ok"
   },
   "ports": {
