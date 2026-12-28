@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-28T00:05:21.186182+00:00",
+  "checked": "2026-12-28T01:15:45.296053+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.6,
-        "testers": 260,
+        "testers": 261,
         "fps": 37.1,
         "rt": "on",
         "render": 1,
@@ -18,12 +18,12 @@
       },
       {
         "name": "vodka-continued",
-        "score": 96.5,
-        "testers": 109,
+        "score": 96.4,
+        "testers": 113,
         "fps": 30.2,
         "rt": "on",
         "render": 0.96,
-        "vramGb": 10.8,
+        "vramGb": 11,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -32,9 +32,9 @@
       },
       {
         "name": "Suspect",
-        "score": 95.7,
-        "testers": 56,
-        "fps": 27.7,
+        "score": 95.9,
+        "testers": 58,
+        "fps": 27.9,
         "rt": "on",
         "render": 0.98,
         "vramGb": 9.9,
@@ -46,9 +46,9 @@
       },
       {
         "name": "Darner",
-        "score": 95.1,
-        "testers": 57,
-        "fps": 29.5,
+        "score": 95,
+        "testers": 58,
+        "fps": 29.4,
         "rt": "on",
         "render": 0.95,
         "vramGb": 11.6,
@@ -60,9 +60,9 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94.7,
+        "score": 94.8,
         "testers": 244,
-        "fps": 28.7,
+        "fps": 28.8,
         "rt": "on",
         "render": 0.91,
         "vramGb": 9.9,
@@ -74,11 +74,11 @@
       },
       {
         "name": "tequila",
-        "score": 94,
+        "score": 94.4,
         "testers": 60,
-        "fps": 27.2,
+        "fps": 27.3,
         "rt": "on",
-        "render": 0.97,
+        "render": 0.98,
         "vramGb": 11,
         "ramGb": 12,
         "playable": true,
@@ -101,20 +101,6 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 91.6,
-        "testers": 25,
-        "fps": 28.2,
-        "rt": "on",
-        "render": 0.87,
-        "vramGb": 11.7,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "coroq",
         "score": 91.3,
         "testers": 81,
@@ -129,9 +115,23 @@
         }
       },
       {
+        "name": "mandy",
+        "score": 91.2,
+        "testers": 27,
+        "fps": 28.1,
+        "rt": "on",
+        "render": 0.86,
+        "vramGb": 11.7,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "vodka-rdna",
         "score": 90.3,
-        "testers": 95,
+        "testers": 94,
         "fps": 32.3,
         "rt": "on",
         "render": 0.8,
@@ -145,7 +145,7 @@
       {
         "name": "LarpCity",
         "score": 3,
-        "testers": 55,
+        "testers": 54,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-27T23:52:32.289Z",
-    "checked": "2026-12-28T00:05:21.186182+00:00",
+    "updated": "2026-12-28T01:07:31.842Z",
+    "checked": "2026-12-28T01:15:45.296053+00:00",
     "status": "ok"
   },
   "ports": {
@@ -1894,6 +1894,42 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "vodka-continued-1.1.4-beta.1",
+          "notes": "> **This is a test version.** It can crash or behave differently from 1.1.3. If you just want to play, stay on [1.1.3](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3). The launcher does not offer betas, and it will offer you the finished version once it is out.\r\n\r\n## Path tracing (experimental, off by default)\r\n\r\nSunlight, lamps, bounced light, reflections, glass and water worked out with rays, and cleaned by DLSS Ray Reconstruction. From **[VIPT](https://github.com/noasden/VIPT)** by **noasden** (GPL-3.0).\r\n\r\n**Turn it on:** Settings \u2192 Graphics \u2192 Experimental \u2192 **Path tracing**. In the game, **F1** opens its menu with four quality profiles, **F2** compares both halves of the picture, and **F3** switches it on and off.\r\n\r\n- **NVIDIA RTX only**, on Windows, with the **Normal** renderer.\r\n- **It is heavy.** On our RTX 4070 SUPER at 1440p with DLSS Quality it ran at 37 instead of 56 FPS, with about 0.6 GB more video memory.\r\n- DLSS is switched on for it, frame generation off: nobody has tested the two together yet. Neural Rendering and path tracing cannot be on at the same time either.\r\n- The first start needs about half a minute more until its light appears.\r\n- Known from its author: shadows of trees can stand still, and lamps indoors can have halos.\r\n\r\n## NVIDIA: a possible fix for the crash with DLSS frame generation\r\n\r\nThis is our most reported crash. **Sanjxz** put the calls to NVIDIA's frame generation in order: they no longer overlap with showing a picture, and frame generation is switched off cleanly after Alt+Tab, when minimized and when the size changes ([#261](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/261)).\r\n\r\n**We cannot reproduce the crash on our PC, so we need you.** If you had it, please play with frame generation as before and tell us: does it still crash, after how long, and with which driver?\r\n\r\n## Native renderer (experimental, off by default)\r\n\r\n- **Frame generation for RTX 20 and 30, and up to 4x on RTX 40.** Native now loads the MFG Unlocker and DLSS INT8, as the normal renderer does. On our RTX 4070 SUPER, 3x showed about three pictures for each real one, at 46 real FPS on the road. **RTX 20 and 30 are not tested yet:** please tell us if it works. By **ciborg900** ([#448](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/448), [#450](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/450)). Reported by **wolrkaiser** and **OBi**.\r\n- **Sharper textures with DLSS.** Grass, gravel and asphalt were blurry. By **Sinkleberg** ([#456](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/456)). `LARP_SECONDARY_MIP_BIAS=off` gives the old look.\r\n- **Known problems:** black bars on 16:10 and ultrawide screens, broken shapes sticking out of the ground now and then, and at night a yellow-green strip of light in pool water. If they bother you, choose **Normal** again.\r\n\r\n## New players start on Series X\r\n\r\nFresh installations now start on **Series X** with the **Quality** preset. If you already use Vodka Continued, your settings stay. If the FPS are too low, choose **Series S**: on some cards it is much faster.\r\n\r\n**The presets now say what they remove.** Max FPS, Performance and Balanced show fewer people and cars and a shorter view distance. Only Quality and Max Quality show everything.\r\n\r\n## PortWatch test\r\n\r\nA new preset with everything a report to [PortWatch](https://portwatch-vi.xyz/lab/) asks for: 4K output from 1440p, ray tracing on, no frame generation and the FPS on the picture. It is meant for cards with 12 GB or more. Without a 4K screen, turn on DSR or VSR first. The next preset you choose brings your own settings back.\r\n\r\n## Shorter logs without your name\r\n\r\nOn slow PCs nearly every frame wrote its own line, so the slowest PCs had the biggest logs. The game now sums them up, and `launcher.log` and `last-run.log` leave the user name out of folder paths. Please still look through a log before you post it.\r\n\r\n## When Windows is short of memory\r\n\r\nThe start then skips prepared shaders. Those the game has drawn before are now loaded in the background once you play. It ran without errors in our tests, but we could not show that it means fewer freezes. **A larger page file is still the real fix:** see **System \u2192 Health \u2192 PC recommendations**. `LARP_PRELOAD_LATER=0` turns it off.\r\n\r\n## Before you start\r\n\r\n1. Back up your saves. The beta uses the same ones as your normal installation.\r\n2. Extract the package into a **new, empty folder**, not over your normal installation or an earlier beta.\r\n3. Give the first start time. The graphics driver builds its shaders again for every new version, so it stutters, and the city can load slowly. Stand still for a minute or two before you drive off.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X. One drive each with this finished package:\r\n\r\n| Drive | Real FPS | 1% low |\r\n|---|---|---|\r\n| City, 4K from 1440p (DLSS Quality), no frame generation | 42.9 | 11.7 |\r\n| City, the same with 2x frame generation, two changes to another window | 30 (59 shown) | not measured |\r\n| Road, 1440p, path tracing | 37.8 | 30.2 |\r\n| Road, 1440p, native with 3x frame generation | 46.4 | 38.6 |\r\n\r\nNo crash. On the very first start of this version parts of the city were missing for a while, because the graphics driver builds its shaders again. AMD cards, RTX 20 and 30 and Linux were not tested in the game.\r\n\r\n</details>\r\n\r\n## Community\r\n\r\nReport problems in the beta channels on our **[Fluxer server](https://fluxer.gg/YJWuNBDf)** or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues), with \"1.1.4 Beta 1\" in the title.\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
+          "assets": [
+            "SHA256SUMS.txt",
+            "vodka-continued-linux-x86_64.tar.gz",
+            "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.1/SHA256SUMS.txt",
+              "id": 24738,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 31178776,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.1/vodka-continued-linux-x86_64.tar.gz",
+              "id": 24745,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 36423076,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.1/vodka-continued-win64.zip",
+              "id": 24746,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-28T00:16:22Z"
+        },
         {
           "tag": "vodka-continued-1.1.3",
           "notes": "1.1.3 repairs what your reports about 1.1.2 showed. The launcher offers it to you. Your saves, settings and shaders stay.\r\n\r\n**The first start stutters more than usual.** The graphics driver builds its own shaders again for every new version. Play a few minutes before you judge the FPS.\r\n\r\n## Fixed\r\n\r\n- **A crash about 12 seconds after the start** (`+0x31f50`). The game sometimes asked for memory before it had set it up. It now waits for it. In a sample of the reports for 1.1.2, 28 of 1013 PCs had this crash. We never saw it on our own PC, so please tell us if it still happens. Ported from **Darner** by **trustno1-coder** and brought here by **Sanjxz** ([#274](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/274)).\r\n- **A crash in mission scripts** when a list is missing. Also from [#274](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/274).\r\n- **\"System memory is low\" although many GB are free.** What runs out is Windows' limit for RAM and page file together. The game now says so, and the launcher has the fix: **System \u2192 Health \u2192 PC recommendations**. Reported by **travalorfr**.\r\n- **More freezes are named as freezes**, not as crashes of the game.\r\n\r\n## Native renderer (experimental, off by default)\r\n\r\n- **It no longer looks as if nothing happens.** Native prepares shaders before its first start. The launcher said that the game was running and minimized itself. It now stays open and shows the progress.\r\n- **No stretched picture on 16:10, 21:9 and 32:9 screens.** The picture keeps its shape, with black bars. By **Sinkleberg** ([#430](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/430)).\r\n- **F10 no longer crashes** when mouse and keyboard control is off. Reported by **YourDevil54** ([#537](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues/537)).\r\n- **Closed on all Radeon cards for now.** On RX 7000 and 9000, the graphics card often stopped responding within a minute. If you used Native on a Radeon card, choose **Normal** again under **Settings \u2192 Graphics \u2192 Experimental \u2192 Renderer**.\r\n\r\n**What the first start of Native looks like:** the launcher prepares shaders. Then a window asks you to click **Open the game**. Start the story. The game closes once, prepares again and opens to play. This took about 15 minutes on our PC. After an update, Native prepares again.\r\n\r\n## NVIDIA: crashes with DLSS frame generation\r\n\r\nThis is still our most reported crash. **Driver 617.42 helps most, and 2x is safer than 3x or 4x.** These are the PCs with a 621 driver and DLSS frame generation that sent a report about 1.1.2:\r\n\r\n| Frame generation | PCs | of these, crashed inside the driver |\r\n|---|---|---|\r\n| 2x | 289 | 33% |\r\n| 3x | 193 | 52% |\r\n| 4x | 160 | 59% |\r\n\r\nA PC that used more than one setting counts in each row. With driver 617 it was 7% of 39 PCs. This counts only PCs that sent a report, so it is not the share of all players. A possible fix is planned for the next beta.\r\n\r\n## Help us with Radeon cards\r\n\r\n- **Normal renderer:** RX 7000 and 9000 cards still stop responding for some of you, often after an hour or more. We do not know the cause yet. Please use **Settings \u2192 Launcher \u2192 Send a report** after such a crash.\r\n- **Native:** if you want to test it, set `LARP_NATIVE_RADEON=1` as a custom environment variable in the launcher. If it crashes, start it a second time and send that report. It then says at which work the card stopped.\r\n\r\nThe full list is in the [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/main/CHANGELOG.md).\r\n\r\n## Install\r\n\r\n**From 1.0.0 or newer:** choose **Update** in the launcher.\r\n\r\n**From VODKA 0.9.x or by hand:** back up your saves, then extract `vodka-continued-win64.zip` over your folder. For Linux, take `vodka-continued-linux-x86_64.tar.gz`.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47. One drive with the normal renderer as an 8 GB card at 1440p (Series X, DLSS Quality): 55 FPS on average, 1% low 34, 5.6 GB of video memory. These figures are from an earlier build of 1.1.3 with the same code. In one of six later drives, most of the world was missing. It was the first one, right after we had built the program on the same SSD. The other five were complete, so we think the SSD was still busy, but we could not prove it. Two first starts of Native through the launcher, F10 on every page, and the window in three shapes. One PC only: Radeon, Intel, Linux and real wide screens are untested by us.\r\n\r\n</details>\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
@@ -3655,6 +3691,11 @@
     }
   },
   "events": [
+    {
+      "port": "Vodka Continued",
+      "text": "New release vodka-continued-1.1.4-beta.1",
+      "time": "2026-12-28T01:15:45.296053+00:00"
+    },
     {
       "port": "Suspect",
       "text": "New release v3.0.1",
