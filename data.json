@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T12:05:44.967496+00:00",
+  "checked": "2026-12-28T13:09:47.861536+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,12 +18,12 @@
       },
       {
         "name": "Suspect",
-        "score": 96.4,
-        "testers": 70,
+        "score": 96.3,
+        "testers": 72,
         "fps": 28.7,
         "rt": "on",
         "render": 0.97,
-        "vramGb": 9.9,
+        "vramGb": 10,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -32,12 +32,12 @@
       },
       {
         "name": "vodka-continued",
-        "score": 95.5,
-        "testers": 154,
+        "score": 95.7,
+        "testers": 155,
         "fps": 30.1,
         "rt": "on",
         "render": 0.93,
-        "vramGb": 11,
+        "vramGb": 10.8,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -46,12 +46,12 @@
       },
       {
         "name": "larp-more-better",
-        "score": 95,
+        "score": 95.6,
         "testers": 247,
-        "fps": 29.1,
+        "fps": 29.3,
         "rt": "on",
-        "render": 0.91,
-        "vramGb": 10,
+        "render": 0.93,
+        "vramGb": 10.1,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -61,7 +61,7 @@
       {
         "name": "tequila",
         "score": 94.2,
-        "testers": 64,
+        "testers": 66,
         "fps": 27.9,
         "rt": "on",
         "render": 0.95,
@@ -73,41 +73,27 @@
         }
       },
       {
-        "name": "Darner",
-        "score": 94.1,
-        "testers": 64,
-        "fps": 29.4,
-        "rt": "on",
-        "render": 0.93,
-        "vramGb": 12,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "victory-bogdy",
         "score": 93.7,
-        "testers": 158,
-        "fps": 31.4,
+        "testers": 159,
+        "fps": 31.3,
         "rt": "on",
         "render": 0.91,
         "vramGb": 12.7,
-        "ramGb": 14,
+        "ramGb": 13,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "coroq",
-        "score": 91.5,
-        "testers": 83,
-        "fps": 27.8,
+        "name": "Darner",
+        "score": 93.4,
+        "testers": 63,
+        "fps": 29.6,
         "rt": "on",
-        "render": 0.89,
-        "vramGb": 12,
+        "render": 0.92,
+        "vramGb": 13,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -116,13 +102,27 @@
       },
       {
         "name": "mandy",
-        "score": 91.4,
-        "testers": 29,
-        "fps": 28.3,
+        "score": 93.2,
+        "testers": 28,
+        "fps": 29.3,
         "rt": "on",
-        "render": 0.86,
+        "render": 0.89,
         "vramGb": 11.7,
         "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "coroq",
+        "score": 91.5,
+        "testers": 84,
+        "fps": 27.8,
+        "rt": "on",
+        "render": 0.89,
+        "vramGb": 12,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -145,7 +145,7 @@
       {
         "name": "LarpCity",
         "score": 3,
-        "testers": 48,
+        "testers": 47,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -165,8 +165,8 @@
       "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T11:52:23.119Z",
-    "checked": "2026-12-28T12:05:44.967496+00:00",
+    "updated": "2026-12-28T13:07:18.760Z",
+    "checked": "2026-12-28T13:09:47.861536+00:00",
     "status": "ok"
   },
   "ports": {
