@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T19:30:58.599519+00:00",
+  "checked": "2026-12-28T20:15:27.465292+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,12 +18,12 @@
       },
       {
         "name": "Suspect",
-        "score": 96.4,
-        "testers": 98,
-        "fps": 29.1,
+        "score": 96.3,
+        "testers": 102,
+        "fps": 29,
         "rt": "on",
         "render": 0.96,
-        "vramGb": 9.9,
+        "vramGb": 10,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -32,9 +32,9 @@
       },
       {
         "name": "tequila",
-        "score": 96.4,
-        "testers": 81,
-        "fps": 30.3,
+        "score": 96.3,
+        "testers": 83,
+        "fps": 29.9,
         "rt": "on",
         "render": 0.94,
         "vramGb": 10.3,
@@ -47,8 +47,8 @@
       {
         "name": "vodka-continued",
         "score": 95.8,
-        "testers": 171,
-        "fps": 30.5,
+        "testers": 172,
+        "fps": 30.3,
         "rt": "on",
         "render": 0.93,
         "vramGb": 10.7,
@@ -74,9 +74,9 @@
       },
       {
         "name": "Darner",
-        "score": 94.5,
-        "testers": 66,
-        "fps": 30.1,
+        "score": 94.3,
+        "testers": 68,
+        "fps": 29.8,
         "rt": "on",
         "render": 0.91,
         "vramGb": 11.6,
@@ -89,12 +89,12 @@
       {
         "name": "victory-bogdy",
         "score": 93.4,
-        "testers": 171,
-        "fps": 31.1,
+        "testers": 174,
+        "fps": 31.4,
         "rt": "on",
         "render": 0.91,
         "vramGb": 13.2,
-        "ramGb": 12,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -102,12 +102,12 @@
       },
       {
         "name": "mandy",
-        "score": 93.3,
-        "testers": 31,
-        "fps": 29.4,
+        "score": 92.4,
+        "testers": 33,
+        "fps": 29.1,
         "rt": "on",
-        "render": 0.86,
-        "vramGb": 10.7,
+        "render": 0.85,
+        "vramGb": 11,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -116,9 +116,9 @@
       },
       {
         "name": "coroq",
-        "score": 92.2,
+        "score": 92.1,
         "testers": 87,
-        "fps": 28.5,
+        "fps": 28.4,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -130,11 +130,11 @@
       },
       {
         "name": "vcrr",
-        "score": 90.8,
+        "score": 90.5,
         "testers": 25,
-        "fps": 27.4,
+        "fps": 27.3,
         "rt": "on",
-        "render": 0.84,
+        "render": 0.83,
         "vramGb": 10.7,
         "ramGb": 12,
         "playable": true,
@@ -146,7 +146,7 @@
         "name": "vodka-rdna",
         "score": 89.4,
         "testers": 86,
-        "fps": 32.2,
+        "fps": 32.1,
         "rt": "on",
         "render": 0.77,
         "vramGb": 13.2,
@@ -179,8 +179,8 @@
       "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T19:22:17.866Z",
-    "checked": "2026-12-28T19:30:58.599519+00:00",
+    "updated": "2026-12-28T20:07:17.423Z",
+    "checked": "2026-12-28T20:15:27.465292+00:00",
     "status": "ok"
   },
   "ports": {
