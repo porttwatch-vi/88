@@ -1,30 +1,16 @@
 {
-  "checked": "2026-12-28T16:09:26.621092+00:00",
+  "checked": "2026-12-28T17:04:02.905198+00:00",
   "ranking": {
     "rows": [
       {
         "name": "Suspect",
-        "score": 97.1,
-        "testers": 82,
-        "fps": 29.5,
-        "rt": "on",
-        "render": 0.97,
-        "vramGb": 9.9,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "tequila",
         "score": 96.5,
-        "testers": 70,
-        "fps": 29.8,
+        "testers": 86,
+        "fps": 29.2,
         "rt": "on",
-        "render": 0.94,
+        "render": 0.96,
         "vramGb": 10,
-        "ramGb": 12,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -33,8 +19,8 @@
       {
         "name": "PengVIn",
         "score": 96.4,
-        "testers": 269,
-        "fps": 37.5,
+        "testers": 270,
+        "fps": 37.7,
         "rt": "on",
         "render": 0.99,
         "vramGb": 12,
@@ -45,10 +31,24 @@
         }
       },
       {
+        "name": "tequila",
+        "score": 96.3,
+        "testers": 72,
+        "fps": 29.9,
+        "rt": "on",
+        "render": 0.93,
+        "vramGb": 10,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "vodka-continued",
         "score": 95.8,
-        "testers": 160,
-        "fps": 30.6,
+        "testers": 163,
+        "fps": 30.5,
         "rt": "on",
         "render": 0.93,
         "vramGb": 10.7,
@@ -60,11 +60,11 @@
       },
       {
         "name": "larp-more-better",
-        "score": 95.2,
-        "testers": 248,
-        "fps": 29.1,
+        "score": 95,
+        "testers": 250,
+        "fps": 29.2,
         "rt": "on",
-        "render": 0.92,
+        "render": 0.91,
         "vramGb": 10.1,
         "ramGb": 11,
         "playable": true,
@@ -73,26 +73,12 @@
         }
       },
       {
-        "name": "Darner",
-        "score": 94.7,
-        "testers": 65,
-        "fps": 30,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 11.6,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "victory-bogdy",
-        "score": 94.4,
+        "score": 94.7,
         "testers": 163,
-        "fps": 31.7,
+        "fps": 31.8,
         "rt": "on",
-        "render": 0.92,
+        "render": 0.93,
         "vramGb": 12,
         "ramGb": 12,
         "playable": true,
@@ -101,13 +87,27 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 93.3,
-        "testers": 28,
-        "fps": 29.4,
+        "name": "Darner",
+        "score": 94.5,
+        "testers": 65,
+        "fps": 30.1,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.91,
         "vramGb": 11.6,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "mandy",
+        "score": 93.9,
+        "testers": 30,
+        "fps": 29.3,
+        "rt": "on",
+        "render": 0.88,
+        "vramGb": 10.5,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -116,11 +116,11 @@
       },
       {
         "name": "coroq",
-        "score": 92.1,
-        "testers": 86,
-        "fps": 28.7,
+        "score": 91.7,
+        "testers": 87,
+        "fps": 28,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 12,
         "ramGb": 11,
         "playable": true,
@@ -131,8 +131,8 @@
       {
         "name": "vodka-rdna",
         "score": 89.7,
-        "testers": 87,
-        "fps": 31.9,
+        "testers": 86,
+        "fps": 32.1,
         "rt": "on",
         "render": 0.78,
         "vramGb": 13.2,
@@ -165,8 +165,8 @@
       "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T16:07:32.560Z",
-    "checked": "2026-12-28T16:09:26.621092+00:00",
+    "updated": "2026-12-28T16:52:31.039Z",
+    "checked": "2026-12-28T17:04:02.905198+00:00",
     "status": "ok"
   },
   "ports": {
