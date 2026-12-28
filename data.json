@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-28T01:15:45.296053+00:00",
+  "checked": "2026-12-28T02:18:27.807116+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.6,
-        "testers": 261,
-        "fps": 37.1,
+        "testers": 262,
+        "fps": 37.3,
         "rt": "on",
         "render": 1,
         "vramGb": 12,
@@ -18,11 +18,11 @@
       },
       {
         "name": "vodka-continued",
-        "score": 96.4,
-        "testers": 113,
-        "fps": 30.2,
+        "score": 96.6,
+        "testers": 117,
+        "fps": 30.3,
         "rt": "on",
-        "render": 0.96,
+        "render": 0.97,
         "vramGb": 11,
         "ramGb": 12,
         "playable": true,
@@ -32,12 +32,12 @@
       },
       {
         "name": "Suspect",
-        "score": 95.9,
+        "score": 95.3,
         "testers": 58,
-        "fps": 27.9,
+        "fps": 27.7,
         "rt": "on",
-        "render": 0.98,
-        "vramGb": 9.9,
+        "render": 0.97,
+        "vramGb": 10,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -46,9 +46,9 @@
       },
       {
         "name": "Darner",
-        "score": 95,
+        "score": 95.2,
         "testers": 58,
-        "fps": 29.4,
+        "fps": 29.6,
         "rt": "on",
         "render": 0.95,
         "vramGb": 11.6,
@@ -89,7 +89,7 @@
       {
         "name": "victory-bogdy",
         "score": 93.7,
-        "testers": 161,
+        "testers": 160,
         "fps": 31.5,
         "rt": "on",
         "render": 0.91,
@@ -102,9 +102,9 @@
       },
       {
         "name": "coroq",
-        "score": 91.3,
+        "score": 91.4,
         "testers": 81,
-        "fps": 27.6,
+        "fps": 27.7,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -116,9 +116,9 @@
       },
       {
         "name": "mandy",
-        "score": 91.2,
+        "score": 91.3,
         "testers": 27,
-        "fps": 28.1,
+        "fps": 28.2,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11.7,
@@ -131,7 +131,7 @@
       {
         "name": "vodka-rdna",
         "score": 90.3,
-        "testers": 94,
+        "testers": 93,
         "fps": 32.3,
         "rt": "on",
         "render": 0.8,
@@ -145,7 +145,7 @@
       {
         "name": "LarpCity",
         "score": 3,
-        "testers": 54,
+        "testers": 53,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -164,8 +164,8 @@
       "darner": 4,
       "tequila": 5
     },
-    "updated": "2026-12-28T01:07:31.842Z",
-    "checked": "2026-12-28T01:15:45.296053+00:00",
+    "updated": "2026-12-28T02:07:24.180Z",
+    "checked": "2026-12-28T02:18:27.807116+00:00",
     "status": "ok"
   },
   "ports": {
@@ -175,6 +175,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v0.8.0",
+          "notes": "**A smoother native version, new picture options, a mod Marketplace, and early support for AMD Radeon and Intel Arc.**\n\n**GPU support:** NVIDIA RTX is recommended. AMD Radeon and Intel Arc cards are in **early support**: not every card works yet, and picture faults are possible.\n\nUpdate from the launcher (**\u27f3 Update & Restart**) or download `tequila-win64.zip` below.\n\n**Coming from 0.7:** run **Prepare Shaders** once. Pipelines you already have are used again where possible. The classic version stays the default.\n\n### Native version: smoother and faster\n- **Fewer stutters on the first drives.** 659 more pipelines are compiled before play (by Ememas07 in #156), and a new version prepares its own programs once instead of compiling them while you play.\n- **No wait on a stuck pipeline.** When one has been compiling for more than half a minute, what it draws is left out until it is ready. Before, every frame waited for it anew (from Darner by trustno1-coder, brought by Ememas07).\n- **Optimized GPU shaders:** 124 of the game's programs come in a shorter form that draws the same picture.\n- **Textures arrive sooner:** the threads that bring them to the card go before the engine's waiting workers (by Ememas07 in #153), and first views no longer wait behind finer levels.\n- **Memory goes back after a rush:** the buffers textures are loaded through are given back, also while others are in use (by Ememas07 in #155). A texture let go before it was loaded is no longer kept uncounted, so the memory limit holds (from Fidelity by 808squigg).\n- **Steadier frame times** after a late picture or a changed FPS limit, and less work for the processor.\n- **Less work with ray tracing off:** the engine's scene for the rays rests (from COROQ).\n- **8 GB cards:** Ray Reconstruction no longer switches on and off when memory is short, and texture streaming is tuned for them (#112).\n- **PCs with two graphics cards:** the dedicated one is chosen on its own (#110).\n- **Updating from 0.7:** Prepare Shaders no longer stops with \"pipelines cannot be kept\". Pipelines kept from before are used again, and compiled anew only when they cannot be trusted.\n- **The driver's shader cache is kept** on PCs where Windows has no cache folder of its own (#113, #114, #116).\n- **When the graphics card stops,** the end of the log and `crashes.log` name what it was working on.\n\n### Picture\n- **RenoDX HDR**, next to HDR10: choose **Off**, **HDR10** or **RenoDX HDR** in the launcher, in the native version and in Classic. It rolls bright highlights off softly, keeps their colour and protects contrast in the shadows. HDR10 stays as it was. Uses the tone mapping of RenoDX by clshortfuse.\n- **Yellow filter** (F10, native version and Classic): how much of the game's warm tint stays, from 100% (the game's own look, the default) to 0% (neutral). It applies at once and costs no performance (by Ememas07, from Beer by Beer-XOF).\n- **DLSS 5 neural rendering has four levels** on the Picture page of F10: Intensity, Local Structure, Local Tone and Skin Structure. The defaults are the model's own (by Ememas07, options from Beer).\n- **Sharp Sun & Night Shadows**, a new option in Settings \u2192 Graphics, off by default: sharper shadows from the sun with a wider range, and crisper shadows from lamps at night (by Peacerabbit).\n- **Steady Indirect Light** (native version, on by default): light coming from other surfaces no longer flashes with DLSS and DLAA, for example on the shelves in shops (by Ememas07, from Beer, Fidelity and Darner).\n- **Ray-traced reflections reach farther** in the native version: cars and people come into them from farther away, at every quality level (by Ememas07).\n- **Sharper Textures**, a new option in Settings \u2192 Graphics for the native version, off by default: textures are loaded for the resolution of your screen and not for the smaller one DLSS or FSR works at. It uses more video memory.\n- **Experimental Path Tracing** now sits directly under Max Ray Tracing. **Lite** adds contact shadows and guides the reflections. **Full** adds shadows from the sun and light bouncing from surfaces. It needs the native version and DLSS Ray Reconstruction.\n- **Televisions and the beginning of a new game are no longer green** (from Darner and LMB).\n- **Clouds:** an older shader pack or folder no longer brings the blocks back.\n- **Native version:** a texture could show the wrong picture when the engine wrote a new view at the same moment (by albiiced, brought by Ememas07).\n\n### AMD Radeon and Intel Arc: early support\n- **Tequila now supports AMD Radeon and Intel Arc cards, as early support.** It does not work on every card yet, and some cards can show picture faults: please report what you see. NVIDIA RTX stays the recommended choice.\n- **AMD Foliage Fix (RX 6000)**, a new option for Classic, off by default: made for the dark, stair-stepped outlines around trees on the Radeon RX 6000 series. It applies to Play and to Prepare Shaders.\n- **Native version:** the light estimate looks for the depth texture where AMD cards keep it.\n- **Shader pack:** the changes for AMD apply only to the cards that need them. NVIDIA and Intel cards keep the shaders they had.\n\n### In the game\n- **Ray Reconstruction: Off, On or Force on**, in the launcher and in the F10 and F1 menus. **Force on** keeps it and Max Ray Tracing active on cards with less than 10 GB. It replaces the older switch in the launcher and takes your choice over (by Ememas07).\n- **No mouse arrow over the game with Keyboard and mouse off.** It still shows in our own menus and while another program is in front.\n- **F9** starts as a thin strip in the corner. Press it again for a small card, and once more for the full panel.\n- **F3** switches DLSS 5 neural rendering on and off while you play.\n- **DualSense speaker:** all off, only the police radio, or all on. The radio now works alone, while phone and menus stay on your main output (by Ememas07).\n- **PlayStation triggers no longer vibrate while they zoom the map** (by Ememas07).\n- **5.1 and 7.1 outputs** get surround sound and not headphone stereo (#103).\n- **Weather:** a weather cheat no longer stops the check that frees stuck weather (#108).\n- **The game's own pause menu is back as it was**, without entries for Trophies and the Tequila menu. **F1** still opens the Tequila menu.\n\n### Mods\n- **Marketplace**, a new page in the launcher: add the address of a mod source, then browse, install, update and remove its mods. It comes without any source. A source on the web cannot reach into your own network, and one that does not answer no longer stops the update check of the others.\n- **Homestead** loads first in the native version, and the other mods wait until it has found the game (by albiiced and Ememas07 in #146).\n- **GameInput mods and TrueKeys** are supported in the native version, and the log names a mod that switches off work on the processor (#77, #87, #93).\n- **VISE and other mod loaders** no longer take the low addresses the native version needs (#115).\n- **MFG-Unlocker 1.8.2** (by Ememas07 in #148). The launcher says when another version is installed and has a button for the update. Its menu no longer opens over the native version on the first start.\n- **For mod makers:** a mod can hear which Story Mode save was loaded or written (by albiiced and Ememas07 in #147).\n\n### Launcher\n- **Search settings:** one field over all tabs of Settings, in your language and in English. **Ctrl+K** opens it from every page (by Ememas07 in #122).\n- **Settings \u2192 Sound** for the native version: output device, volume, mute in the background, speakers, latency, audio cores and real-time audio (from COROQ).\n- **Report a problem:** one click makes an anonymized .zip with logs, crash records, facts about your PC, your settings and the list of your mods, and copies it so you can paste it. Nothing is sent on its own, and it holds no saves, memory dumps, screenshots or game files (by Ememas07).\n- **A start that fails says why.** You see the error itself, or what to check when there is none (by Ememas07).\n- **A warning before Max Ray Tracing is lost:** when too little video memory is free, you choose before the start to force it on, play anyway or cancel (by Ememas07).\n- **Without Resizable BAR** the launcher tells you before Play what to change and where to check it (by Ememas07).\n- **A new folder plays without a visit to Runtimes:** the Direct3D 12 component is put in place on its own (by Ememas07).\n- **`--play`** starts the game with your saved settings and without the launcher's window (#97).\n- **The fog filter** can be set in the launcher and is kept from the start of the game.\n- **Moving saves** waits for an antivirus or OneDrive that has one open.\n- **The opening film** is the first thing you see. The page no longer shows before it.\n- **Taskbar icons** of the launcher and the native window are right again (by Ememas07).\n- **Linux:** the scripts start `tequila.exe` (#25).\n- **Discord Rich Presence is off by default.** You turn it on in the launcher under Settings.\n\n",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 84,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.8.0/SHA256SUMS.txt",
+              "id": 955485838,
+              "digest": "sha256:e9f34963ef2a82e248ce7c4df6e2e5744eac58d6e25efad599aca907dcf6dfc5",
+              "updated": "2026-12-28T01:29:48Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 69969781,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.8.0/tequila-win64.zip",
+              "id": 955485902,
+              "digest": "sha256:0024554668b30fb2fbfd73c185f84c24d7e6b64a2def60921595c8371bea0b3c",
+              "updated": "2026-12-28T01:30:07Z"
+            }
+          ],
+          "date": "2026-12-28T01:30:21Z"
+        },
         {
           "tag": "v0.7.2",
           "notes": "**Trophies, fixes for the native PC version, and a new Mods page.**\n\n**GPU support: NVIDIA RTX only.** AMD Radeon and Intel Arc GPUs are not supported.\n\nUpdate from the launcher (**\u27f3 Update & Restart**) or download `tequila-win64.zip` below.\n\n**Your shaders are kept** when you come from 0.7.1: only the one for fog is made again. The classic version stays the default.\n\n### Trophies\n- **The game's 54 trophies, on your PC.** A new **Trophies** page in the launcher shows the ones you have and how far you are with the others. Those worth 50 G or more have a golden cup and a sound of their own.\n- **A notice in the game** when you unlock one, in the colours of your theme with a soft sound.\n- **Make it yours:** **Customize** on that page has three sizes, six places on the screen, and how loud it is.\n- **Classic and native** share the same list. What your save already has is taken over at the first start, without a row of notices.\n- **On by default;** **Record trophies** on that page turns it off. It stays on your PC and has no link to an Xbox account.\n\n### Fixed in both versions\n- **Fog and clouds:** one of our programs wrote its light into the wrong textures (#91, thanks to Stervakim and Ememas07).\n\n### Fixed in the native version\n- **It starts with ray tracing off** (#55, #59, thanks to Ememas07). It closed at once before.\n- **Series S: pitch-black shadows** (#55, thanks to ssobii2). It may help with the white glare too: tell us if you still see it.\n- **Wrong or broken textures** when the game removes one that is still in use (thanks to spidercraft).\n- **Roads, walls and floors are sharp at flat angles:** 16x anisotropic filtering on every surface texture.\n- **Stains and markings** no longer lose whole 8\u00d78 squares.\n- **Moving objects no longer go missing from ray traced reflections** in crowded places (cards with 10 GB or more).\n- **HDR:** no more white dots with sharpening.\n- **Sound** no longer drops out at high frame rates.\n- **Phone camera:** its picture is no longer too bright.\n- **Loading screens and the main menu stop at 60 FPS,** so your card no longer runs at full load there. The game itself is not capped.\n- **Windows 10, and Windows 11 before 24H2:** the native version can start there with Resizable BAR and Windows' Developer Mode on (#61, thanks to Ememas07). Not tested by us: tell us how it goes.\n- **PCs without Resizable BAR** stay on the classic version, which is much faster there.\n- **PCs with two graphics cards:** the card that was checked is the one that is used.\n- **Cards under 10 GB:** Max Ray Tracing stays off where Ray Reconstruction has no room. F10 shows if it is really on.\n\n### Mods\n- **New Mods page:** drop a `.zip`, a folder, a `.dll` or an `.asi` on it. It asks before it replaces a file, says why a mod cannot load, and removed mods are kept in `mods\\removed`.\n- **Mods made for the classic version, and VISE, load in the native one too** (thanks to Ememas07).\n- **MFG Unlocker** works in the native version with a DLSS preset of your choice (thanks to Ememas07).\n\n### Controllers\n- **First-person shortcut** for controllers in F10 of the native version, off by default: Square/X with D-Pad Down, L3 with R3, or a Steam grip.\n- **Xbox controllers:** vibration follows the game's slider and no longer stays on.\n- **PlayStation button pictures** corrected.\n\n### New options in the native version (F10, off or neutral by default)\n- **Sharper textures** and **Color temperature**.\n- **NR Passes** and **NR Color Tone** for DLSS 5 neural rendering.\n\n### Launcher\n- **Lists (resolution, aspect ratio, DLSS and the others) open in the look of the launcher,** no longer as a grey Windows list.\n- **Prepare Shaders works for the native version** (thanks to Ememas07).\n- **Import from Previous TEQUILA**, in PC Setup: saves, settings, keys, mods and shaders from another folder. It only copies, and backs up what is there first.\n- **NVIDIA shader cache:** works on Windows accounts that are not administrators.\n- **Keybinds** opens even when `bindings.ini` has lines Tequila does not know, and keeps them (#54, thanks to Ememas07 and timorjay).\n\nFull list and credits: [CHANGELOG.md](https://github.com/recompdev/tequila/blob/main/CHANGELOG.md), [ATTRIBUTION.md](https://github.com/recompdev/tequila/blob/main/ATTRIBUTION.md). Everything new in 0.7: [v0.7.0 notes](https://github.com/recompdev/tequila/releases/tag/v0.7.0).\n\n`tequila-win64.zip` SHA-256: `2867cdb7221e29c2b18e4f347491e24e6382a07c97c3fb3ab1ac0fe0f6846d0a`\n",
@@ -3691,6 +3718,11 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v0.8.0",
+      "time": "2026-12-28T02:18:27.807116+00:00"
+    },
     {
       "port": "Vodka Continued",
       "text": "New release vodka-continued-1.1.4-beta.1",
