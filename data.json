@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-28T06:36:24.035487+00:00",
+  "checked": "2026-12-28T08:07:13.654109+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 96.6,
         "testers": 263,
-        "fps": 37.6,
+        "fps": 37.7,
         "rt": "on",
         "render": 1,
         "vramGb": 12,
@@ -17,24 +17,10 @@
         }
       },
       {
-        "name": "vodka-continued",
-        "score": 96.3,
-        "testers": 134,
-        "fps": 30.6,
-        "rt": "on",
-        "render": 0.95,
-        "vramGb": 10.7,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "Suspect",
-        "score": 96.1,
-        "testers": 63,
-        "fps": 28.4,
+        "score": 96.2,
+        "testers": 65,
+        "fps": 28.5,
         "rt": "on",
         "render": 0.97,
         "vramGb": 9.9,
@@ -45,10 +31,24 @@
         }
       },
       {
+        "name": "vodka-continued",
+        "score": 96,
+        "testers": 138,
+        "fps": 30.7,
+        "rt": "on",
+        "render": 0.94,
+        "vramGb": 10.8,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "larp-more-better",
-        "score": 94.9,
+        "score": 95,
         "testers": 245,
-        "fps": 28.9,
+        "fps": 29,
         "rt": "on",
         "render": 0.91,
         "vramGb": 9.9,
@@ -60,9 +60,9 @@
       },
       {
         "name": "tequila",
-        "score": 94.8,
-        "testers": 58,
-        "fps": 27.6,
+        "score": 94.9,
+        "testers": 61,
+        "fps": 27.7,
         "rt": "on",
         "render": 0.97,
         "vramGb": 10.5,
@@ -88,9 +88,9 @@
       },
       {
         "name": "Darner",
-        "score": 92.5,
-        "testers": 59,
-        "fps": 28,
+        "score": 93.1,
+        "testers": 61,
+        "fps": 28.6,
         "rt": "on",
         "render": 0.92,
         "vramGb": 12,
@@ -102,9 +102,9 @@
       },
       {
         "name": "coroq",
-        "score": 91.4,
-        "testers": 82,
-        "fps": 27.7,
+        "score": 91.5,
+        "testers": 83,
+        "fps": 27.8,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -116,9 +116,9 @@
       },
       {
         "name": "mandy",
-        "score": 91.2,
+        "score": 91.4,
         "testers": 29,
-        "fps": 28.1,
+        "fps": 28.3,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11.7,
@@ -144,8 +144,8 @@
       },
       {
         "name": "LarpCity",
-        "score": 27,
-        "testers": 52,
+        "score": 3,
+        "testers": 50,
         "fps": null,
         "rt": "on",
         "render": null,
@@ -160,13 +160,13 @@
     "previousRanks": {
       "vodkacontinued": 1,
       "suspect": 2,
-      "darner": 3,
-      "larpmorebetter": 4,
-      "tequila": 5,
+      "larpmorebetter": 3,
+      "tequila": 4,
+      "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T06:22:08.636Z",
-    "checked": "2026-12-28T06:36:24.035487+00:00",
+    "updated": "2026-12-28T07:52:05.596Z",
+    "checked": "2026-12-28T08:07:13.654109+00:00",
     "status": "ok"
   },
   "ports": {
@@ -1832,6 +1832,60 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v1.0.3",
+          "notes": "# Anachronic 1.0.3\r\n\r\nNew since 1.0.2: controller settings, more graphics options, a sorted F10 menu, and a fix for the crash when you change shadow quality.\r\n\r\nIt is for PCs with a GeForce RTX card. You need your own, legally obtained copy of the game: the Xbox Series version, build 1.0.2.1. Nothing of the game comes with this.\r\n\r\n**On this page:** [New](#new) \u00b7 [Fixed](#fixed) \u00b7 [Under the hood](#under-the-hood) \u00b7 [Speed](#speed) \u00b7 [Update](#update-from-1-0-1-or-1-0-2) \u00b7 [New install](#new-install) \u00b7 [Which file do I need?](#which-file-do-i-need) \u00b7 [Known problems](#known-problems)\r\n\r\n## New\r\n\r\n### Controllers\r\n\r\n- **Change every button**, separately for on foot, driving, flying and boats.\r\n- **Sticks:** sensitivity and response curve.\r\n- **DualSense:** strength of vibration, haptics and triggers, the light bar, and what swipes on the touchpad press. The back buttons of a DualSense Edge can be set too.\r\n\r\n### Graphics\r\n\r\nAll of these are off until you turn them on.\r\n\r\n- **Path traced light.** Rays from every pixel light the scene, in place of the game's light probes. Shadows and reflections stay the game's own ray tracing. It needs Ray Reconstruction and costs a lot of speed.\r\n- **DLSS 5.** NVIDIA's neural rendering goes over the finished picture. It is for RTX 50 cards with driver 610.88 or newer. RTX 20, 30 and 40 can use a version made by the community, which is slow on these cards. Download it under **Runtimes** first.\r\n- **Sharpening** after DLSS or Ray Reconstruction, with RCAS or CAS.\r\n- **Full-detail reflections:** a ray for every pixel, without Ray Reconstruction too.\r\n- **Weather fix:** the weather changes by itself and fits the season.\r\n\r\n### Smoothness\r\n\r\n- **Reflex 2 Frame Warp** turns each picture to where you aim right before it is shown. It rests while frame generation is on. Download it under **Runtimes** first.\r\n- **Your own frame-rate cap,** from 20 to 360.\r\n- **Even frame starts,** for smoother pacing when your graphics card is the slower part.\r\n- **Ready files** keeps unpacked game files on your disk. At night in a busy street we saw about half as many long frames. By day there was no difference.\r\n\r\n### Camera and controls\r\n\r\n- **Wider views** on foot and in vehicles.\r\n- **The mouse wheel zooms** through scopes and binoculars.\r\n- **First person** can be on another key than F7.\r\n- **Exit Game** is in the pause menu, on its Game page.\r\n- **TrueKeys by FiveNine:** if you have it installed, the game uses it for keyboard and mouse.\r\n\r\n### F9 and F10\r\n\r\n- **F10 is sorted into seven pages** with headings: Graphics, Display, Controls, Key bindings, Controller, DualSense and Advanced.\r\n- **Both open and react at once.**\r\n\r\n### Launcher\r\n\r\n- **The renderer of 1.0.0 is back as a choice,** with the new F9 and F10. It uses the same saves and has its own settings. You find it under **Experimental / New**.\r\n- **Themes,** one of them black and white. All animations can be turned off.\r\n- **Stop game:** Play turns into it while the game runs.\r\n- **8 GB Smooth,** a new preset with half as many people and cars and no Ray Reconstruction.\r\n- **Cleaner picture from the start:** every graphics preset now turns off motion blur, depth of field, vignettes, dark screen edges and heat haze, and new installations start without them. You can turn each one on again in F10.\r\n- **Experimental / New** has every new setting in one place.\r\n\r\n### Texture packs (optional)\r\n\r\nThe launcher can make a second copy of the game's textures that your graphics card unpacks by itself. The packs take about 60 GB, and 75 GB have to be free while they are made. **You do not need them:** on our PC the frame rate stayed about the same.\r\n\r\n## Fixed\r\n\r\n- **The game crashed at random after changing the shadow quality in F10.** 1.0.2 has this fault too.\r\n- **The game could freeze in the first minutes** on PCs where Windows Developer Mode is on. We closed the likely cause. 1.0.1 and 1.0.2 have this too: turn off **Stop the driver's background work** in the launcher's Settings there.\r\n- **A frame-rate cap raised from 30** counts at once, without a restart.\r\n- **Hair no longer glows** when the sun is behind it.\r\n- **Pictures that mods show in phone apps** no longer stay on the first one.\r\n- **\"No low addresses are to be had\" at the start:** we changed what probably causes it. If you still see it, please send a report.\r\n\r\n## Under the hood\r\n\r\n- **Less card memory for buffers,** and a setting for how much old textures may hold (**Texture cache**).\r\n- **F9 costs less** while it is open.\r\n\r\n`CHANGELOG.md` in the download lists every change.\r\n\r\n## Speed\r\n\r\nDo not expect more frames per second from this update alone. The new graphics options cost speed when you turn them on, so try one at a time.\r\n\r\n## Update from 1.0.1 or 1.0.2\r\n\r\n1. Close the game and the launcher.\r\n2. Unpack `Anachronic-1.0.3.zip`, copy everything out of the new `Anachronic-1.0.3` folder into your old folder, and replace the files. Your saves, settings and mods stay.\r\n3. Open **Get Ready** and press **Start** once. The next start of the game prepares some more for your card.\r\n\r\n## New install\r\n\r\n1. Unpack `Anachronic-1.0.3.zip` into a **new folder** with about 25 GB free. Not over 1.0.0 and not into the game's folder.\r\n2. Start `Anachronic.exe`. The files are not signed, so Windows may warn about an unknown app.\r\n3. Open **Get Ready**, choose your game's folder, read and accept the licences, and press **Start**. That takes about 15 minutes, once.\r\n4. Press **Play**. The first time, the game opens, you start the story, and when the world begins to load it **closes by itself**. That is meant to happen. Then a window prepares everything for your card: about 10 minutes on a fast processor, up to an hour on a slow one. After that the game opens again.\r\n\r\nYou need a new NVIDIA driver and Windows 11 24H2 or later. Turn Resizable BAR on if your PC has it: the game is faster with it.\r\n\r\n## Which file do I need?\r\n\r\n| File | For whom |\r\n|---|---|\r\n| `Anachronic-1.0.3.zip` | **Everybody.** This is the only one you need. |\r\n| `Anachronic-1.0.3-renderer-1.0.0.zip` | Nobody by hand. The launcher downloads it if you choose the renderer of 1.0.0. |\r\n| The two files ending in `-source.zip` | Developers |\r\n| `SHA256SUMS.txt` | Checksums, if you want to check your download |\r\n\r\n## Known problems\r\n\r\n- Path traced light, DLSS 5, Frame Warp, TrueKeys and the controller settings are new and have been tried on few PCs. If something looks or feels wrong, set it back to Default.\r\n- Frame generation needs a lot of card memory. With 8 GB it can make things slower until the next start, most of all with the best sun shadows.\r\n- FSR and XeSS have to be downloaded under **Runtimes** before you choose them. Their frame generation only works while an upscaler is on.\r\n- Ultrawide pictures (21:9) can look stretched.\r\n- After several changes of settings while you play, the game can get slower. A restart helps.\r\n\r\n## If something is wrong\r\n\r\nClose the game and open **Send Feedback** in the launcher. Nothing is sent by itself. Post the text and the zip file on our [Fluxer server](https://fluxer.gg/FYBn33EA), or open an issue here.\r\n\r\n## Source and credits\r\n\r\nYou can read the source right here, without downloading anything: [browse the source of 1.0.3](https://git.gtahub.st/LITH/anachronic/src/tag/v1.0.3). The same files are in `Anachronic-1.0.3-source.zip`, and those of the 1.0.0 renderer in `Anachronic-1.0.3-renderer-1.0.0-source.zip`.\r\n\r\nBased on Hustler by CoinTosser, which stands on VODKA by skuza and contributors and on larp. New in this version: sharpening, Frame Warp and the controller options from VODKA, with tomk134's camera prediction; DLSS 5 after larp's; hair shadows after Tequila by recompdev; the weather fix by sov87; texture packs after LMB and NightHammer1000. Feel_Fried found the fault with the phone's pictures. `CREDITS.md` in the download names everybody. License: GPL-3.0-or-later. Not made or supported by the teams named here, the makers of the game, Microsoft, NVIDIA, AMD or Intel.\r\n",
+          "assets": [
+            "Anachronic-1.0.3-renderer-1.0.0-source.zip",
+            "Anachronic-1.0.3-renderer-1.0.0.zip",
+            "Anachronic-1.0.3-source.zip",
+            "Anachronic-1.0.3.zip",
+            "SHA256SUMS.txt"
+          ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.3-renderer-1.0.0-source.zip",
+              "size": 26121139,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.3/Anachronic-1.0.3-renderer-1.0.0-source.zip",
+              "id": 25061,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.3-renderer-1.0.0.zip",
+              "size": 19725634,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.3/Anachronic-1.0.3-renderer-1.0.0.zip",
+              "id": 25060,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.3-source.zip",
+              "size": 43751055,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.3/Anachronic-1.0.3-source.zip",
+              "id": 25062,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.3.zip",
+              "size": 16936635,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.3/Anachronic-1.0.3.zip",
+              "id": 25059,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 392,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.3/SHA256SUMS.txt",
+              "id": 25058,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-28T07:18:43Z"
+        },
         {
           "tag": "v1.0.2",
           "notes": "# Anachronic 1.0.2\r\n\r\nA smaller update after 1.0.1: ray tracing options that were missing, less work for the processor, and a likely crash fix.\r\n\r\nIt is for PCs with a GeForce RTX card. You need your own, legally obtained copy of the game: the Xbox Series version, build 1.0.2.1. Nothing of the game comes with this.\r\n\r\n**On this page:** [New](#new) \u00b7 [Fixed](#fixed) \u00b7 [Under the hood](#under-the-hood) \u00b7 [Speed](#speed) \u00b7 [Update from 1.0.1](#update-from-1-0-1) \u00b7 [New install](#new-install) \u00b7 [Known problems](#known-problems)\r\n\r\n## New\r\n\r\n**Ray tracing**, in the launcher under **Engine Settings > Ray tracing** and in the game under **F10**\r\n\r\n- **Ultra RT** is back, now with two levels. **Crisp** smooths traced light less, so reflections and light trail less behind what moves. **Max** goes further and lets rays look three times as far.\r\n- **Ultra GI**, **ray-traced shadows** and a finer level of ray-traced detail, **BVH ultra+**, stand in one place.\r\n\r\nAll of these are off, or at the game's own value, until you change them. They cost a lot of speed, and the highest levels need a lot of card memory: turn on one at a time. Ray-traced shadows of lamps count from the next start.\r\n\r\n**Launcher**\r\n\r\n- **Get Ready** can prepare the shaders again, or make all of them new, with one button.\r\n- After a session in which the NVIDIA driver had to build finished shaders again, the launcher says so and what stops it.\r\n\r\n## Fixed\r\n\r\n- **A crash after long pauses** with **Fast simulation** on. We found a likely cause and closed it. If the game still crashes after a pause, please send a report.\r\n- **Photos taken with the phone** in the game have the right colors.\r\n\r\n## Under the hood\r\n\r\n- **Less copying between the card and your PC's memory.** The game had the card send textures back that nothing ever read, most of all for the water. In a drive of three minutes that was about 30 GB, and it is left out now.\r\n- **Less work for the processor:** worker threads sleep and wake more cheaply, threads that wait for each other give way, and a few hot spots of the engine take fewer steps.\r\n- **Only what changed goes to the card** when the game writes to a large buffer again.\r\n- **Less stutter in a first run:** more is prepared ahead, from what other PCs needed.\r\n\r\nThese come from Nerr's larp-nerr 7.1 and recompdev's Tequila 0.7.0. `CHANGELOG.md` in the download lists every change, with a switch to turn each one off.\r\n\r\n## Speed\r\n\r\nOn our PC (RTX 5060, Core i5-10400, 1440p, DLSS Balanced) the frame rate is about the same as in 1.0.1: around 2.5 % higher in our drive by day, no difference at night.\r\n\r\n## Update from 1.0.1\r\n\r\n1. Close the game and the launcher.\r\n2. Unpack `Anachronic-1.0.2.zip`, copy everything out of the new `Anachronic-1.0.2` folder into your old folder, and replace the files. Your saves, settings and mods stay.\r\n3. Open **Get Ready** and press **Start** once. The next start of the game prepares some more for your card.\r\n\r\nThe same works from release candidate 1.\r\n\r\n## New install\r\n\r\n1. Unpack `Anachronic-1.0.2.zip` into a **new folder** with about 25 GB free. Not over 1.0.0 and not into the game's folder.\r\n2. Start `Anachronic.exe`. The files are not signed, so Windows may warn about an unknown app.\r\n3. Open **Get Ready**, choose your game's folder, read and accept the licences, and press **Start**. That takes about 15 minutes, once.\r\n4. Press **Play**. The first time, the game opens, you start the story, and when the world begins to load it **closes by itself**. That is meant to happen. Then a window prepares everything for your card: about 10 minutes on a fast processor, up to an hour on a slow one. After that the game opens again.\r\n\r\nYou need a new NVIDIA driver and Windows 11 24H2 or later. Turn Resizable BAR on if your PC has it: the game is faster with it.\r\n\r\nNew since 1.0.0? The [1.0.1 page](https://git.gtahub.st/LITH/anachronic/releases/tag/v1.0.1) explains the new launcher, the card memory settings and where everything went.\r\n\r\n## Known problems\r\n\r\n- Frame generation needs a lot of card memory. With 8 GB it can make things slower until the next start.\r\n- FSR and XeSS have to be downloaded under **Runtimes** before you choose them. Their frame generation only works while an upscaler is on.\r\n- Ultrawide pictures (21:9) can look stretched.\r\n- After several changes of settings while you play, the game can get slower. A restart helps.\r\n\r\n## If something is wrong\r\n\r\nClose the game and open **Send Feedback** in the launcher. Nothing is sent by itself. Post the text and the zip file on our [Fluxer server](https://fluxer.gg/FYBn33EA), or open an issue here.\r\n\r\n## Source and credits\r\n\r\nThe source is `Anachronic-1.0.2-source.zip`. `SHA256SUMS.txt` has the checksums.\r\n\r\nBased on Hustler by CoinTosser, which stands on VODKA by skuza and contributors and on larp. New in this version: work after larp-nerr by Nerr, Tequila by recompdev, and Ultra RT after sov87. Fast simulation by PengVIn, Ray Reconstruction after Fidelity by 808squigg, many fixes and settings after Darner, HDR tone mapper by Carlos Lopez Jr. (RenoDX). `CREDITS.md` in the download names everybody. License: GPL-3.0-or-later. Not made or supported by the Hustler, VODKA, Darner, Nerr or Tequila teams, the makers of the game, Microsoft, NVIDIA, AMD or Intel.\r\n",
@@ -3866,6 +3920,11 @@
     }
   },
   "events": [
+    {
+      "port": "Anachronic",
+      "text": "New release v1.0.3",
+      "time": "2026-12-28T08:07:13.654109+00:00"
+    },
     {
       "port": "Mandy",
       "text": "New release v2.2.3",
