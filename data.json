@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T05:35:29.978371+00:00",
+  "checked": "2026-12-28T06:36:24.035487+00:00",
   "ranking": {
     "rows": [
       {
@@ -19,7 +19,7 @@
       {
         "name": "vodka-continued",
         "score": 96.3,
-        "testers": 130,
+        "testers": 134,
         "fps": 30.6,
         "rt": "on",
         "render": 0.95,
@@ -47,7 +47,7 @@
       {
         "name": "larp-more-better",
         "score": 94.9,
-        "testers": 244,
+        "testers": 245,
         "fps": 28.9,
         "rt": "on",
         "render": 0.91,
@@ -60,27 +60,13 @@
       },
       {
         "name": "tequila",
-        "score": 94.6,
-        "testers": 61,
-        "fps": 27.5,
+        "score": 94.8,
+        "testers": 58,
+        "fps": 27.6,
         "rt": "on",
-        "render": 0.98,
-        "vramGb": 11,
+        "render": 0.97,
+        "vramGb": 10.5,
         "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "Darner",
-        "score": 94.6,
-        "testers": 59,
-        "fps": 29.6,
-        "rt": "on",
-        "render": 0.94,
-        "vramGb": 12,
-        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -89,7 +75,7 @@
       {
         "name": "victory-bogdy",
         "score": 93.7,
-        "testers": 159,
+        "testers": 158,
         "fps": 31.4,
         "rt": "on",
         "render": 0.91,
@@ -101,10 +87,24 @@
         }
       },
       {
+        "name": "Darner",
+        "score": 92.5,
+        "testers": 59,
+        "fps": 28,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 12,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "coroq",
-        "score": 91.3,
-        "testers": 83,
-        "fps": 27.6,
+        "score": 91.4,
+        "testers": 82,
+        "fps": 27.7,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -116,9 +116,9 @@
       },
       {
         "name": "mandy",
-        "score": 91.3,
+        "score": 91.2,
         "testers": 29,
-        "fps": 28.2,
+        "fps": 28.1,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11.7,
@@ -131,7 +131,7 @@
       {
         "name": "vodka-rdna",
         "score": 90.3,
-        "testers": 91,
+        "testers": 90,
         "fps": 32.3,
         "rt": "on",
         "render": 0.8,
@@ -165,8 +165,8 @@
       "tequila": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T05:22:13.976Z",
-    "checked": "2026-12-28T05:35:29.978371+00:00",
+    "updated": "2026-12-28T06:22:08.636Z",
+    "checked": "2026-12-28T06:36:24.035487+00:00",
     "status": "ok"
   },
   "ports": {
@@ -644,6 +644,51 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.2.3",
+          "notes": "**The first start after the update may prepare part of the shaders again, once.** The native engine prepares itself once more for this version, before you play\n\n**The Classic engine is now called \u201cStable\u201d.** Only the name changes\n\n**Native engine (still experimental)**\n- Frame generation: DLSS, FSR and XeSS. XeSS made no pictures while Frame Warp was on\n- A lot of work against stutters: more shaders are ready before you play, the one a picture waits for goes first, and the engine does less work at a time\n- Built with a profile of the game being played (PGO), as Stable is\n- Memory: given back after a peak, and handed to the card in larger pieces\n- The game closed after some weather was chosen, the hurricane for one player. Likely cause fixed, the crash itself was not made to happen here\n- It could stop at its start with the error 0xCFFFFFFF, mostly on AMD cards\n- The \u201cUltimate Edition\u201d option counts here too, for owners of the edition or its upgrade. With this engine it also stands for the Vintage Vice City Pack. Off by default\n- The Benchmark page can measure it, and says which engine was measured\n- Measured on our laptop RTX 4070, against the Classic 2.2.2, on the same VIrage route: +9% FPS around Jason's house, +7% in the city, +17% driving fast. While driving fast, frames over 50 ms went from 49 to 8. One run against two, so take a few points either way. Other cards may differ\n\n**Antivirus**\n- Bitdefender took `make-pack.exe`, a file of the native engine, by mistake. It is made another way now: 0 of 68 antivirus programs on VirusTotal flag it, against 8 before\n- If a file is taken anyway, the update goes on without the native engine, and the launcher says what is wrong. Before, the choice of engine just went away\n\n**Crashes and freezes (Stable)**\n- In the city, in scripts and missions, at the start, and long waits that never ended\n- An RTX 20 or 30 with MFG Unlocker made its shaders for the wrong card, and stuttered or froze\n- AMD: what waits for the card no longer grows without end\n\n**Picture (Stable)**\n- No more dark boxes that come and go under street lamps at night\n- Full reflections at 4K on NVIDIA: no more stripes in the lower third\n- Indirect light at Low: the grain no longer crawls\n- Far textures that turned black\n\n**Online (beta)**\n- As a guest: people no longer fall over for nothing, cars stop without jerks, and shops work\n- Not tried by us with two real players\n\n**Launcher and options**\n- One time left for the whole preparation. At a PC's very first start it comes late and is too long at first, then corrects itself\n- You can write back to our answer to your report, for reports sent from this version on\n- VSync, and an option to hide the low memory warning\n- Two advanced options written on one line are both used\n- Go back to 2.2.2 from the arrow beside the version number\n- A crash names the mod it stopped in, and a launcher left open finds updates\n\n**Linux**\n- The native engine runs, and the launcher's Stop, display and drives are mended\n- DLSS frame generation makes frames on an RTX 30 with MFG Unlocker\n\n**Not fixed yet**\n- RTX 50: the graphics card can stop in some places. We are looking for the cause with players\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.3.\n",
+          "assets": [
+            "Mandy.exe",
+            "SHA256SUMS.txt",
+            "mandy-linux64.tar.gz",
+            "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 25801728,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.3/Mandy.exe",
+              "id": 23,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 169,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.3/SHA256SUMS.txt",
+              "id": 26,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-linux64.tar.gz",
+              "size": 62534503,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.3/mandy-linux64.tar.gz",
+              "id": 25,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 84295937,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.3/mandy-win64.zip",
+              "id": 24,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-28T05:41:35Z"
+        },
         {
           "tag": "v2.2.2",
           "notes": "**The first start after the update takes a few minutes on NVIDIA**: the shaders are translated again (4 and a half minutes on our laptop RTX 4070), and the pipelines made by 2.2.1 are used again. AMD and Intel Arc cards make part of the shaders again, once. The native engine has its own first preparation (23 minutes on our PC)\n\n**New: a second engine, \u201cNative\u201d (experimental)**\n- Above PLAY, choose Classic or Native. Classic stays the default: nothing changes if you leave it alone\n- It is the same game, made into a real Windows program on your PC from your own copy, with the game's drawing functions replaced by ours. On our laptop RTX 4070, standing still: Jason's house +23%, countryside +14%, street at night +6%. Driving is not measured yet\n- Your F1, F3 and F4 menus, keys, mods, saves, \u201cQuit game\u201d and online play are the same. While it is chosen, the launcher glows: you cannot miss it\n- Its first preparation is long (23 minutes on our PC) and takes about 4 GB. Your saves are copied first. If it cannot start, Mandy goes back to Classic and tells you why\n- It is young: expect bugs, and send us a report. Known: online, the name above a friend can be missing\n\n**\u201cQuit game\u201d in the pause menu**\n- Save and quit, quit without saving, or cancel. During a mission Mandy does not save, and says so\n\n**Launcher**\n- **Import your own mods**: a file, a folder or a zip, with the button or dropped on the Mods page. You can turn them off or remove them\n- **Go back to an older version**: press the arrow beside the version number, top right, and choose 2.2.1 or 2.2.0. Your saves stay, and the shaders of the version just before too (with 30 GB free on the drive), so going back to 2.2.1 prepares nothing again. Not on Linux yet\n- **My reports**: the number, state and answer of every report you sent\n- The time left while shaders are prepared can be trusted from the start: it could say 45 hours\n- \u201cStop\u201d closes the game properly\n- A bug report now keeps the stutters and errors of a long session\n\n**Online (beta)**\n- People near you no longer vanish: they lost their place to drivers too far away to be seen\n- Those who get knocked down fall, and get up again. Passers-by walk at their real pace\n- Closing the game tells your friends at once\n- As a guest, the host's cars no longer appear right in your path: on a motorbike that could kill you. One that still lands on you passes through you. Not tried with two real players yet\n\n**Picture**\n- \u201cReflections in full detail\u201d: the sea and glass keep their reflections. The sea was a flat dark blue\n- Dark squares in the sky: damaged pixels are now removed before DLSS, FSR or XeSS (Classic engine). It may help, we could not reproduce the squares here\n- Series S on an 8 GB card: DLSS Quality and full textures by default, for a sharper picture. If you already have settings, click \u201cApply the recommended settings\u201d\n- Intel XeSS as a choice of upscaler, on every card (F1 \u2192 Picture). The launcher fetches Intel's file when you choose it\n- FSR frame generation: the bumper and the car's shadow no longer smear\n- DLSS frame generation goes on when you alt-tab or play on a second screen, as long as the game stays visible\n- DLSS frame generation: the car's shadow is held in place at high speed\n- The light behind moving cars is the game's own again: our smoothing of it is off\n- RTX 50 with drivers 616 to 620: no more mosaic picture\n- Photo mode saves your pictures in Pictures\\Mandy\n- An option to play without ray tracing, for small cards: F1 \u2192 Advanced\n\n**Sound, controller and comfort**\n- No more crackling sound on laptop processors and recent Intel ones\n- F4 \u2192 Money works when your character has 0 $\n- \u201cController only\u201d (F1 \u2192 Controls): the game ignores the keyboard and the mouse\n- The triggers of Xbox controllers rumble\n- On a controller, the mouse arrow no longer shows when you open a menu or the map, nor stays after you close it\n\n**Crashes**\n- 26 places where the game could close: loading, teleports, long sessions, changing an option in F1\n- NVIDIA: a driver crash with DLSS frame generation, mostly on the RTX 5060. Likely cause, never seen on our PCs\n- AMD: memory given back while the card could still read it\n- AMD: ray tracing's memory is no longer taken away while it is in use, which froze the card in another project's tests. One more shader is fixed for the RX 7000, indoors and in garages\n- A crash report now says which program was at fault\n\n**Linux**\n- One file, `mandy-linux64.tar.gz`: unpack it and run `Mandy`\n- From now on, the launcher updates itself on Linux too\n- We could not try the game on Linux ourselves for this version\n- Prepared shaders are found again with an NVIDIA card: 25 s instead of 167\n- Fewer crashes when loading a save\n\n**Not fixed yet**\n- Trails with frame generation: some players see them, and we could not reproduce them here\n- Rare freezes of the graphics card\n- Online: the clothes shop may refuse to open\n\n**Not tried by us**\n- AMD and Intel cards: fixed from players' reports, not played by us\n- Online with two real PCs\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.2.\n",
@@ -3821,6 +3866,11 @@
     }
   },
   "events": [
+    {
+      "port": "Mandy",
+      "text": "New release v2.2.3",
+      "time": "2026-12-28T06:36:24.035487+00:00"
+    },
     {
       "port": "Tequila",
       "text": "New release v0.8.1",
