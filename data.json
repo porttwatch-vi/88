@@ -1,29 +1,15 @@
 {
-  "checked": "2026-12-29T15:27:50.570475+00:00",
+  "checked": "2026-12-29T16:23:48.077682+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 279,
-        "fps": 39.2,
+        "testers": 282,
+        "fps": 39,
         "rt": "on",
         "render": 0.95,
-        "vramGb": 12.4,
-        "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "larp-more-better",
-        "score": 97.2,
-        "testers": 240,
-        "fps": 30.9,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 10.1,
+        "vramGb": 12.2,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -45,9 +31,23 @@
         }
       },
       {
+        "name": "Suspect",
+        "score": 96.7,
+        "testers": 111,
+        "fps": 29.3,
+        "rt": "on",
+        "render": 0.93,
+        "vramGb": 9.8,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "victory-bogdy",
         "score": 96.5,
-        "testers": 167,
+        "testers": 166,
         "fps": 32,
         "rt": "on",
         "render": 0.9,
@@ -59,28 +59,28 @@
         }
       },
       {
-        "name": "Suspect",
-        "score": 96.4,
-        "testers": 109,
-        "fps": 29,
+        "name": "Darner",
+        "score": 96.5,
+        "testers": 67,
+        "fps": 30,
         "rt": "on",
-        "render": 0.93,
-        "vramGb": 9.8,
-        "ramGb": 11,
+        "render": 0.9,
+        "vramGb": 11.6,
+        "ramGb": 13,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "Darner",
+        "name": "larp-more-better",
         "score": 96.2,
-        "testers": 65,
-        "fps": 30,
+        "testers": 241,
+        "fps": 30.3,
         "rt": "on",
         "render": 0.89,
-        "vramGb": 13,
-        "ramGb": 11,
+        "vramGb": 10.3,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -88,13 +88,13 @@
       },
       {
         "name": "coroq",
-        "score": 94.1,
+        "score": 93.7,
         "testers": 81,
         "fps": 28.2,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.88,
         "vramGb": 12,
-        "ramGb": 11,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "vodkacontinued": 1,
-      "suspect": 2,
-      "larpmorebetter": 3,
+      "larpmorebetter": 1,
+      "vodkacontinued": 2,
+      "suspect": 3,
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T15:22:04.881Z",
-    "checked": "2026-12-29T15:27:50.570475+00:00",
+    "updated": "2026-12-29T16:22:10.453Z",
+    "checked": "2026-12-29T16:23:48.077682+00:00",
     "status": "ok"
   },
   "ports": {
