@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T17:17:33.619804+00:00",
+  "checked": "2026-12-29T18:02:18.251199+00:00",
   "ranking": {
     "rows": [
       {
@@ -32,13 +32,27 @@
       },
       {
         "name": "vodka-continued",
-        "score": 96.5,
-        "testers": 186,
+        "score": 96.9,
+        "testers": 188,
         "fps": 30,
         "rt": "on",
-        "render": 0.9,
+        "render": 0.91,
         "vramGb": 11,
         "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "Suspect",
+        "score": 96.7,
+        "testers": 112,
+        "fps": 29.6,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 9.9,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -73,24 +87,10 @@
         }
       },
       {
-        "name": "Suspect",
-        "score": 96,
-        "testers": 110,
-        "fps": 29,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 9.9,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "coroq",
-        "score": 93.9,
-        "testers": 82,
-        "fps": 28.4,
+        "score": 94.3,
+        "testers": 83,
+        "fps": 28.7,
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
@@ -116,9 +116,9 @@
       },
       {
         "name": "clancy-larp",
-        "score": 91.5,
-        "testers": 59,
-        "fps": 26,
+        "score": 92.1,
+        "testers": 60,
+        "fps": 26.5,
         "rt": "on",
         "render": 0.89,
         "vramGb": 10,
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "vodkacontinued": 1,
-      "suspect": 2,
+      "larpmorebetter": 1,
+      "vodkacontinued": 2,
       "darner": 3,
-      "larpmorebetter": 4,
+      "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T17:07:21.360Z",
-    "checked": "2026-12-29T17:17:33.619804+00:00",
+    "updated": "2026-12-29T17:52:23.479Z",
+    "checked": "2026-12-29T18:02:18.251199+00:00",
     "status": "ok"
   },
   "ports": {
@@ -2149,6 +2149,42 @@
         }
       ],
       "releases": [
+        {
+          "tag": "vodka-continued-1.1.4",
+          "notes": "1.1.4 makes the new **Native** renderer the default, adds a **Multiplayer** page and brings **path tracing** as an experiment. The launcher offers it to you. Your saves and settings stay.\r\n\r\n**The first start takes longer.** Native prepares its shaders for several minutes, and the graphics driver builds its own again. Play a few minutes before you judge the FPS.\r\n\r\n## Native is the default, and Normal is called Legacy\r\n\r\n- **If you already play,** the launcher asks you once. Nothing changes without your yes.\r\n- **New installations** with a GeForce RTX or Radeon RX 9000 card start on **Native**. Other cards and Linux start on **Legacy**, which is the old renderer with a new name.\r\n- **Switch at any time:** Settings \u2192 Graphics \u2192 **Renderer**.\r\n- **Native now has** HDR, Ray Reconstruction, FSR, XeSS, Neural Rendering, mods, ultrawide, the full F10 menu and the launcher's settings. By **Ibn_razzi** ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)) and **Sinkleberg**, with fixes by **akswfwq**, **awwab12**, **ChefKoch**, **ciborg900**, **dinkaden** and **Shorty**.\r\n\r\n**Choose Legacy if**\r\n\r\n- **the game closes after 20 to 50 minutes.** On some NVIDIA cards the graphics card stops in Native. We have not found the cause yet. 10 of the 19 NVIDIA PCs that sent us a report about Native in Beta 3 had this.\r\n- **water, glass or shadows under cars look wrong,** or Neural Rendering stops.\r\n- **you have 8 GB of video memory or less.** Native needs about 0.5 GB more.\r\n- **you want path tracing.**\r\n\r\n## New\r\n\r\n- **Multiplayer page:** install **[FasterMP](https://git.gtahub.st/FasterMP/FasterMP)** there, choose your name and a server, and press **Play online**. FasterMP loads only in a game you start with that button. It is a mod by other authors and not part of our download: the launcher asks first and installs it only if they signed it. We have not joined a server ourselves yet. Servers are run by players and see your internet address, so join only those you trust.\r\n- **Path tracing, an experiment:** Settings \u2192 Graphics \u2192 Experimental. NVIDIA RTX and Legacy only, and very heavy. From **[VIPT](https://github.com/noasden/VIPT)** by **noasden**.\r\n- **Stable and Beta in the launcher:** choose which releases it offers, and go back to an earlier one. By **Sinkleberg** ([#827](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/827)).\r\n- **The benchmark measures the renderer you play with** and uses [VIrage](https://github.com/VIrage-bench/VIrage) 1.0.0. By **Ibn_razzi**.\r\n- **Mouse cursor on the weapon wheel:** hold Tab and point at a weapon. The idea is from **PengVIn** by **joshdude**.\r\n- **New installations start on Series X with Quality.** The other presets now say what they remove. Your own choice stays.\r\n\r\n## Fixed\r\n\r\n- **White rooms and floors that reflect the sky,** when a wrong shader folder was chosen.\r\n- **The game starts again** when the launcher still remembers a deleted folder.\r\n- **Legacy: a stuck USB or Bluetooth device** no longer stops the game while it loads. Tested only with a simulated device.\r\n- **Legacy, ray tracing on NVIDIA:** about 0.26 GB less video memory. By **Sinkleberg** ([#737](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/737)).\r\n- **Logs are shorter** and no longer contain your Windows user name in folder paths.\r\n- **More than 90 smaller improvements** by **Sinkleberg**. The [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/main/CHANGELOG.md) names every pull request.\r\n\r\n**If you come from Beta 3:** the Renderer setting shows on the Graphics page again. Before, only the search found it.\r\n\r\n## NVIDIA with DLSS frame generation\r\n\r\nPlease use driver **617.42**. Many crashes with 621.47 are one fault inside that driver, which we cannot repair. 2x crashed less often than 3x and 4x in your reports.\r\n\r\n## Install\r\n\r\n**From 1.0.0 or newer:** choose **Update** in the launcher.\r\n\r\n**From VODKA 0.9.x or by hand:** back up your saves, then extract `vodka-continued-win64.zip` over your folder. For Linux, take `vodka-continued-linux-x86_64.tar.gz`.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X, 4K with DLSS Quality, ray tracing on, no frame generation. City, one minute, two drives each:\r\n\r\n| | FPS | 1% low | Video memory, peak |\r\n|---|---|---|---|\r\n| Native, 1.1.4 | 38.8 and 38.1 | 30 and 31 | 8.5 to 8.6 GB |\r\n| Native, Beta 3 | 38.4 and 37.6 | 31 and 29 | 8.4 to 8.5 GB |\r\n| Legacy, Beta 1 | 35.7 and 36.3 | 19 and 28 | 8.0 to 8.1 GB |\r\n\r\nNVIDIA Reflex was off in Native, its new default, and on in Legacy. The 1.1.4 drives used a test build with the same game code shortly before this package. We did not drive this route with 1.1.3.\r\n\r\nAMD and Intel cards, real 8 GB cards, Windows 10, Linux, photo mode and joining a server were not tested by us.\r\n\r\n</details>\r\n\r\n## Community\r\n\r\nQuestions and problems: our **[Fluxer server](https://fluxer.gg/YJWuNBDf)** or an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues).\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
+          "assets": [
+            "SHA256SUMS.txt",
+            "vodka-continued-linux-x86_64.tar.gz",
+            "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4/SHA256SUMS.txt",
+              "id": 26749,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 31916589,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4/vodka-continued-linux-x86_64.tar.gz",
+              "id": 26752,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 39148343,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4/vodka-continued-win64.zip",
+              "id": 26753,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-29T17:29:41Z"
+        },
         {
           "tag": "vodka-continued-1.1.4-beta.3",
           "notes": "> **This is a test version.** It can crash or behave differently from 1.1.3. If you just want to play, stay on [1.1.3](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3). The launcher does not offer betas, and it will offer you the finished version once it is out.\r\n\r\n## Native is the default now\r\n\r\n- **Normal is called Legacy.** It is the same renderer with a new name.\r\n- **New installations** with a GeForce RTX or Radeon RX 9000 card start on **Native**. Other cards and Linux start on **Legacy**.\r\n- **If you already play,** the launcher asks you once. Nothing changes without your yes.\r\n- **Switch at any time:** Settings \u2192 Graphics \u2192 **Renderer**. The first start of Native prepares its shaders, which takes several minutes.\r\n- **Choose Legacy** for path tracing. With 8 GB of video memory or less it can also be the better choice, because Native needs about 0.4 GB more.\r\n\r\n## Multiplayer has its own page\r\n\r\n- **Install [FasterMP](https://git.gtahub.st/FasterMP/FasterMP)** there, choose your name and a server, and press **Play online**. The game joins the server once the world has loaded. FasterMP loads only in a game you start with that button, never otherwise.\r\n- **It is a mod by other authors** and not part of our download. The launcher asks first, downloads it from their site and installs it only if they signed it.\r\n- **It works in Native and Legacy.** We opened its window in both. **We have not joined a server from the launcher yet**, so please tell us how that goes.\r\n- Servers are run by players and see your internet address. Join only those you trust.\r\n\r\n## Other changes\r\n\r\n- **Mods in Native:** some mods, such as Achievements, crashed the game at the start. That is fixed. Mods made for Legacy may still not do their job in Native.\r\n- **Mouse cursor on the weapon wheel:** hold Tab and point at a weapon, in both renderers. The idea is from **PengVIn** by **joshdude**.\r\n- **Native, faster at 4K with DLSS:** 39 instead of 34 FPS in our city flight, with about 0.5 GB less video memory than in Beta 2. NVIDIA Reflex is off by default for that. Most of it is by **Ibn_razzi** ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)).\r\n- **Native, lights at night** no longer flicker for single frames on NVIDIA cards. By **dinkaden** ([#754](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/754)).\r\n- **Native on Radeon and with FSR frame generation:** faster, and right colours in HDR. By **akswfwq** ([#779](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/779), [#781](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/781)).\r\n- **Legacy, ray tracing on NVIDIA:** 0.26 GB less video memory at the same speed. By **Sinkleberg** ([#737](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/737)).\r\n- **White rooms and floors that reflect the sky:** a wrong shader folder caused this for at least one player. The game now uses its own folder then.\r\n- **The benchmark uses [VIrage](https://github.com/VIrage-bench/VIrage) 1.0.0.** Older results stay visible, but are not compared with new ones. It still measures Legacy.\r\n- **Legacy, a stuck USB or Bluetooth device** no longer stops the game while it loads. This happened to one player who had **Quit Game in the pause menu** on. We could only test it with a simulated device.\r\n- **The game starts again** when the launcher still remembers a deleted folder.\r\n- **About 70 smaller fixes** by **Sinkleberg** and one by **ZekyFraise**. The [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/next-release/CHANGELOG.md) names every pull request.\r\n\r\n## Good to know\r\n\r\n- **NVIDIA with DLSS frame generation:** please use driver **617.42**. In our reports, 29 % of the crashes with 621.47 were one fault inside that driver, and none with 617.42.\r\n- **Tested on one PC only**, with an RTX 4070 SUPER.\r\n- **Known problems:** a nearly white picture outdoors on one RTX 2060, and wrong reflections in Native for one player. We are looking for the causes.\r\n\r\n## Install\r\n\r\n1. Back up your saves.\r\n2. Extract the package into a **new, empty folder**, not over your normal installation or an earlier beta, and start `vodka-continued-launcher.exe`.\r\n3. Give the first start time. Both renderers prepare their shaders again for a new version.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X, 4K with DLSS Quality, ray tracing on, no frame generation. City, one minute, one drive each:\r\n\r\n| | FPS | 1% low | Video memory |\r\n|---|---|---|---|\r\n| Native, Beta 2 | 33.9 | 25.9 | 8.9 GB |\r\n| Native, this beta | 38.6 | 30.8 | 8.4 GB |\r\n| Legacy, before | 36.6 | not compared | 8.0 GB |\r\n\r\nNative ran with NVIDIA Reflex off, its new default, and Legacy with Reflex on. These drives were made with test builds shortly before this package. Two changes came after them and are checked by automatic tests only: FasterMP loading just with **Play online**, and the stuck USB or Bluetooth device.\r\n\r\n[#737](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/737) in Legacy, on and off in the same build: 34.8 and 35.1 FPS, 7.67 and 7.93 GB of video memory. Pictures inside a house look the same.\r\n\r\nAMD and Intel cards, 8 GB cards, Windows 10 and Linux were not tested by us.\r\n\r\n</details>\r\n\r\n## Community\r\n\r\nReport problems in the beta channels on our **[Fluxer server](https://fluxer.gg/YJWuNBDf)** or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues), with \"1.1.4 Beta 3\" in the title.\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
@@ -5007,6 +5043,11 @@
     }
   },
   "events": [
+    {
+      "port": "Vodka Continued",
+      "text": "New release vodka-continued-1.1.4",
+      "time": "2026-12-29T18:02:18.251199+00:00"
+    },
     {
       "port": "Suspect",
       "text": "Edited release v1.0.1",
