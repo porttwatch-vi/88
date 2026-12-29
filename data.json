@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-29T11:46:19.428684+00:00",
+  "checked": "2026-12-29T12:33:50.393501+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 273,
-        "fps": 39,
+        "testers": 274,
+        "fps": 39.3,
         "rt": "on",
         "render": 0.96,
         "vramGb": 12.2,
@@ -18,11 +18,11 @@
       },
       {
         "name": "larp-more-better",
-        "score": 97.6,
-        "testers": 235,
+        "score": 97.2,
+        "testers": 237,
         "fps": 31,
         "rt": "on",
-        "render": 0.93,
+        "render": 0.92,
         "vramGb": 10.1,
         "ramGb": 10,
         "playable": true,
@@ -33,7 +33,7 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 181,
+        "testers": 183,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
@@ -46,9 +46,9 @@
       },
       {
         "name": "Suspect",
-        "score": 96.7,
-        "testers": 100,
-        "fps": 29.3,
+        "score": 96.4,
+        "testers": 101,
+        "fps": 29,
         "rt": "on",
         "render": 0.93,
         "vramGb": 10,
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T11:37:25.147Z",
-    "checked": "2026-12-29T11:46:19.428684+00:00",
+    "updated": "2026-12-29T12:22:13.330Z",
+    "checked": "2026-12-29T12:33:50.393501+00:00",
     "status": "ok"
   },
   "ports": {
