@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-29T12:33:50.393501+00:00",
+  "checked": "2026-12-29T13:42:46.899654+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 274,
-        "fps": 39.3,
+        "testers": 275,
+        "fps": 39.7,
         "rt": "on",
         "render": 0.96,
         "vramGb": 12.2,
@@ -19,8 +19,8 @@
       {
         "name": "larp-more-better",
         "score": 97.2,
-        "testers": 237,
-        "fps": 31,
+        "testers": 238,
+        "fps": 30.9,
         "rt": "on",
         "render": 0.92,
         "vramGb": 10.1,
@@ -45,9 +45,23 @@
         }
       },
       {
+        "name": "victory-bogdy",
+        "score": 96.5,
+        "testers": 164,
+        "fps": 31.5,
+        "rt": "on",
+        "render": 0.9,
+        "vramGb": 13.2,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "Suspect",
         "score": 96.4,
-        "testers": 101,
+        "testers": 104,
         "fps": 29,
         "rt": "on",
         "render": 0.93,
@@ -59,23 +73,9 @@
         }
       },
       {
-        "name": "victory-bogdy",
-        "score": 96.2,
-        "testers": 165,
-        "fps": 32,
-        "rt": "on",
-        "render": 0.89,
-        "vramGb": 13.2,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "Darner",
         "score": 96.2,
-        "testers": 61,
+        "testers": 63,
         "fps": 30,
         "rt": "on",
         "render": 0.89,
@@ -102,12 +102,12 @@
       },
       {
         "name": "mandy",
-        "score": 93.1,
-        "testers": 29,
-        "fps": 28,
+        "score": 93.4,
+        "testers": 30,
+        "fps": 28.5,
         "rt": "on",
-        "render": 0.87,
-        "vramGb": 11.7,
+        "render": 0.86,
+        "vramGb": 11.6,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T12:22:13.330Z",
-    "checked": "2026-12-29T12:33:50.393501+00:00",
+    "updated": "2026-12-29T13:37:31.923Z",
+    "checked": "2026-12-29T13:42:46.899654+00:00",
     "status": "ok"
   },
   "ports": {
