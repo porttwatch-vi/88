@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-28T23:57:20.716605+00:00",
+  "checked": "2026-12-29T01:44:48.357048+00:00",
   "ranking": {
     "rows": [
       {
         "name": "tequila",
-        "score": 96.6,
-        "testers": 95,
-        "fps": 30.5,
+        "score": 96.4,
+        "testers": 102,
+        "fps": 30.2,
         "rt": "on",
         "render": 0.94,
-        "vramGb": 10,
+        "vramGb": 10.3,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -18,12 +18,12 @@
       },
       {
         "name": "PengVIn",
-        "score": 96.4,
-        "testers": 280,
-        "fps": 38,
+        "score": 96,
+        "testers": 281,
+        "fps": 37.9,
         "rt": "on",
-        "render": 0.99,
-        "vramGb": 12,
+        "render": 0.98,
+        "vramGb": 12.1,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -33,8 +33,8 @@
       {
         "name": "vodka-continued",
         "score": 95.8,
-        "testers": 184,
-        "fps": 30.4,
+        "testers": 190,
+        "fps": 30.1,
         "rt": "on",
         "render": 0.93,
         "vramGb": 10.7,
@@ -46,9 +46,9 @@
       },
       {
         "name": "Suspect",
-        "score": 95.8,
-        "testers": 115,
-        "fps": 28.7,
+        "score": 95.7,
+        "testers": 118,
+        "fps": 28.6,
         "rt": "on",
         "render": 0.95,
         "vramGb": 9.9,
@@ -60,26 +60,12 @@
       },
       {
         "name": "larp-more-better",
-        "score": 94.9,
-        "testers": 253,
-        "fps": 29.1,
-        "rt": "on",
-        "render": 0.91,
-        "vramGb": 10.1,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "Darner",
-        "score": 94.7,
-        "testers": 71,
-        "fps": 30.3,
+        "score": 95.1,
+        "testers": 255,
+        "fps": 29,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 11.6,
+        "vramGb": 10.1,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -90,7 +76,7 @@
         "name": "mandy",
         "score": 94.5,
         "testers": 35,
-        "fps": 30.6,
+        "fps": 30.8,
         "rt": "on",
         "render": 0.88,
         "vramGb": 10.5,
@@ -101,10 +87,24 @@
         }
       },
       {
+        "name": "Darner",
+        "score": 93.5,
+        "testers": 73,
+        "fps": 30.4,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 13,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "victory-bogdy",
         "score": 93.4,
         "testers": 180,
-        "fps": 31.8,
+        "fps": 32,
         "rt": "on",
         "render": 0.91,
         "vramGb": 13.2,
@@ -116,9 +116,9 @@
       },
       {
         "name": "coroq",
-        "score": 92.2,
+        "score": 91.9,
         "testers": 87,
-        "fps": 28.5,
+        "fps": 28.2,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -130,11 +130,11 @@
       },
       {
         "name": "vcrr",
-        "score": 91,
+        "score": 90.4,
         "testers": 25,
-        "fps": 28,
+        "fps": 27.7,
         "rt": "on",
-        "render": 0.82,
+        "render": 0.81,
         "vramGb": 10.5,
         "ramGb": 12,
         "playable": true,
@@ -146,7 +146,7 @@
         "name": "vodka-rdna",
         "score": 89.4,
         "testers": 84,
-        "fps": 32.1,
+        "fps": 31.9,
         "rt": "on",
         "render": 0.77,
         "vramGb": 13.2,
@@ -158,9 +158,9 @@
       },
       {
         "name": "Palmline",
-        "score": 87.9,
-        "testers": 28,
-        "fps": 24,
+        "score": 87.8,
+        "testers": 27,
+        "fps": 23.9,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12.1,
@@ -172,9 +172,9 @@
       },
       {
         "name": "larpcity",
-        "score": 86.2,
+        "score": 86.4,
         "testers": 34,
-        "fps": 21.5,
+        "fps": 21.7,
         "rt": "on",
         "render": 0.87,
         "vramGb": 10.6,
@@ -201,14 +201,14 @@
     ],
     "previousRanks": {
       "tequila": 1,
-      "suspect": 2,
-      "vodkacontinued": 3,
+      "vodkacontinued": 2,
+      "suspect": 3,
       "larpmorebetter": 4,
       "darner": 5,
       "mandy": 6
     },
-    "updated": "2026-12-28T23:52:15.804Z",
-    "checked": "2026-12-28T23:57:20.716605+00:00",
+    "updated": "2026-12-29T01:37:13.465Z",
+    "checked": "2026-12-29T01:44:48.357048+00:00",
     "status": "ok"
   },
   "ports": {
@@ -218,6 +218,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v0.8.2",
+          "notes": "Update from the launcher (**\u27f3 Update & Restart**) or download `tequila-win64.zip` below.\n\n## v0.8.2 (2026-12-29) \u2014 Mod Manager V2, XeSS/XeMFG, Debug Tab, Faster Startup, Controller Prompts & Stability\n\n- **Shader compatibility:** `render.pack` from v0.8.0 / v0.8.1 stays compatible. Updated shader programs and `often.bin` pipelines compile automatically on first start.\n\n### Launcher, Mods & UI\n- **Mod Manager V2:** install, update, toggle, and remove mods as packages (including multi-ZIP installs), organize sets with Collections, undo updates/removals, and roll back interrupted changes (by albiiced). Paginated mod sources now crawl all pages and eagerly resolve card thumbnails (#102).\n- **One-click VISE 1.2.0 switch (#147):** the pinned VISE 1.2.0 runner (by letilav0) appears as an off-by-default switch under **Mods \u2192 Installed**; turning it on downloads and installs the SHA-256-verified archive into the right Classic and Native folders (with private payload, stream/texture deployment, DGTX texture streaming, Story save forwarding, and fixed toggle handling). Nothing is downloaded, installed, or loaded while off.\n- **Liquid Glass UI alignment:** harmonized the v0.8.2 Mod Manager and Debug tab with Tequila's Liquid Glass aesthetic across dark and `paper` light themes.\n- **Debug tab (#143):** set `LARP_*` / `TEQUILA_*` variables right in Launcher Settings without a command window, with a searchable list of ~1,689 variables.\n- **XeSS / XeMFG & fixes (#152):** opt-in XeSS frame generation (XeMFG with MFG-Unlocker 1.8 and XeSS engine for DLSS INT8), fixing Enhanced Barriers state mismatches on sanitized XeSS inputs, sanitized motion vectors for Frame Generation under XeSS/FSR, `tickhold` 1\u00d7 V-Sync refresh leak under Intel XeFG, live multiplier pause/reset, `xefgSwapChainGetLastPresentStatus` checks, and launcher `own_int8` INI scoping/save ordering.\n- **VIrage v1.0.0 (headless) benchmark runtime:** optional download on the Runtimes page (by Marc Mas); benchmarks settle at noon and record 1% and 0.1% lows. Benchmark Results opens VIrage's actual results folder.\n- **New launcher toggles & tools:** **Clear Shader Cache** beside Prepare Shaders (#85), **Ray Tracing** toggle in Settings \u203a Graphics (#144), **Total FPS Cap** (#142, requested by raduagc), configurable **performance overlay hotkey** and persisted Off/Simple/Full mode (#72), **Steady Indirect Light warning** across all languages (#141), **F10 camera switch notice toggle** (#133), **Allow dev updates** (on by default; official `recompdev/tequila` releases always come first), NVIDIA **Developer Mode tip**, **Export Settings** while playing, multi-profile launch prompt & `VodkaPlayers.asi` warning (#92), **VODKA settings & Series S import fixes** (#55, #168), Native/DLAA persistence & F10 save (#101), MFG-Unlocker mismatch logs & crash advice gated on actual load (#214), and Cancel grace period during Prepare Shaders.\n- **Translations:** complete **Simplified Chinese** (#213, by Coalmeow) and **Vietnamese** (#119, by ALei2310) translations across the launcher, trophies, and Native.\n\n### Lights, Reflections, Upscaling & Visuals\n- **RTX 50 dark sky/cloud/fog blocks fixed:** bounds-checks the cloud shadow sample in `gather_classified` (Ememas07/tequila #9, by jorjanion), alongside early-depth sky/cloud block fixes.\n- **AMD RDNA 2 RT shadow fixes:** preserves negative bent-cone tilt on RDNA 2 with RT (`LARP_RDNA2_BENT_CONES=0` reverts) and softens dark shadows during exposure changes (`LARP_RDNA2_NIGHT_SHADOWS=0` reverts), with an **AMD RDNA2 shadow fix** toggle in Launcher Settings \u2192 Advanced (by zadyma and Marc Mas).\n- **Path Tracing fixes & stratification (#30, #70, #86, #153):** fixes `PtSlots::snapshot` `raw_bias` stride for `R32_UINT` typed uint descriptors (fixing plain index buffers, cutout sun shadows, and 4\u00d7 oversized bounds), preserves reservoir `age` in `pt_reuse_spatial.hlsl`, adds Full PT stratification to cut shadow/penumbra boiling, stabilizes headlights/contact shadows/rain, settles indirect GI sooner, and logs clear activation blockers.\n- **DLSS 5 (`neural_rendering`) Force On (#151) & HDR black-level fix (#89):** adds `Off / On / Force on` across Native, Classic, F1/F10, and Launcher (matching Ray Reconstruction), bypassing pressure/relapse/lockout auto-disables while keeping DLL/hardware/format checks intact, and fixes HDR near-black lifting/clipping.\n- **Full-detail reflections & upscale fix (#139):** new option in Settings \u2192 Graphics and F10 (off by default, Native & Classic); full-detail reflections below Ultra are no longer enlarged as if half size.\n- **Ray Reconstruction, reflections & shadows:** water RR guides and motion (#61), **16\u00d7 anisotropic filtering** on static samplers (#93), **street-lamp RT structures** and cleared borrowed view flags (#90), **car-bumper shadow trail fix** restricting GI history searches to foliage (#150, from Fidelity `hustler-10`), **Steady Indirect Light probe grain fix** (#104), **parked cars & people steady RT reflections** (`LARP_RT_STEADY_OBJECTS=0` reverts), **broken `2ee026ab4e20bbd5` mesh override disabled by default**, RT-off truly disabling Max RT and RR, consecutive-failure gating for Max RT with RR, reflection recovery after GI leaves Ultra (#57), satin wrap reflection distances & Max RR glimmer fix (#100), finite reflection samples (#66), lamp shadow tile ordering (#60), **full-resolution sun shadows & Sharp Shadows** (#45), **Blackwell 616\u2013620 sun-shadow fallback** (#48, #107), and **concrete road normal gradients** (#53).\n- **Image, sky, weather & display:** **milder night lens-flare resolution floor** (#149, #201; 270 px ceiling, `div = 3` cap), **smoother tree LOD crossfade** (#154; 10 m default), **HDR gray shadow lift** (#252), **0.4 s VRR flicker fix** (#241), **HDR `+Inf`/NaN clamp** on plain RR-miss fallback (#94), **ultrawide Safe Zone**, **16:10 & ultrawide phone photos** (#109), **smooth weather fade** & `varied` weather fix (#32, #56), and **draw distance applied from the first world frame** (#68).\n\n### Stability, Performance, CPU & VRAM\n- **Faster Startup (#136):** integrates Faster Startup for the first world load in Native with a launcher toggle (by Zlizz3R, MIT).\n- **Hybrid Intel CPU fixes (#49, #148, #209):** automatically detects shared-E-core hybrid CPUs, caps automatic `pc-reads` workers to 2, avoids automatic Full `ReaderShield` hitches (reported by leighstappen), keeps driver compile threads on E-cores (`LARP_DRIVER_THREADS=0/1`), and replaces Toolhelp thread snapshots with `NtGetNextThread` to eliminate 140\u2013340 ms stalls.\n- **Shader preload, warmup & cache resilience:** combined preload for driving-stall, `met.bin`, compute, and updated `often.bin` pipelines behind a bounded \"Play now\" wait window, unified RAM/commit caps, **stale driver-cache self-healing** (#98), and **driver shader cache preserved when `D3DSCache` is truncated**.\n- **VRAM & memory stability:** **file-texture heap compaction allowed under severe fragmentation during streaming** plus paced compaction (#114), **idle 4K interface target release made opt-in** (`LARP_PC_RENDER_IDLE_TARGETS=1` to enable), lazy depth twins & idle eviction, deferred D3D12 releases with low-VRAM/retry handling (#73), 6\u20138 GB VRAM residency & RR headroom (#97, #105, #106, #110, #112, #117), idle DLSS memory release (#54), 2 GiB frame-data arena boundary fix (#224), coalescing short-address allocator (#200), granule `MEM_DECOMMIT` fallback (#177), failed texture upload & abandoned present list guards (#193, #194), and linear-clamp unused sampler fallback (#50).\n- **Broad Native GPU, RT, PT, RR, CPU & streaming optimizations (#44, #46, #59, #63, #71, #74\u2013#81, #87, #91, #99, #113, #116, #118\u2013#122, #124\u2013#131, #135, #189, #207):** batched DLSS/RR/RT/PT barriers and in-place PT lit output, precomputed reflected hit displacement, shared BLAS/RT build inputs, 64-entry L1 program cache & 8-shard PSO lookup, combined copy lists & queue coalescing, transient descriptor caching, packed texture transitions & deferred UAV restores, trimmed sparse SIMD uploads, reduced tile-copy lock contention, intact streaming submissions & 64-job upload split, third swap-chain back buffer on Streamline windows when FG is off, 5 auto workers with async compute below 24 threads, command-page lending & Zen 2 placement, retirement-order-independent GPU queue timing, fast non-raw record pre-filter, low-latency audio/film stutter fixes, fewer idle wakeups, and dynamic UI texture recheck stall fixes.\n- **Frame rate, FG, crashes & tooling:** **map & pause menu follow player FPS cap** (#65, #137), **Reflex pacing under DLSS 2x FG cap** (#69), **3x/4x FG follow-game & pacing on RTX 20/30** with MFG Unlocker & DLSS INT8 coexistence (#67, #103), single long-frame DLSS-G resilience (#115), **cutscene-pause crash fix** (#145), **Pause menu Exit Game** (#95), **F10 timestamps & Streamline backbuffer hazard fix** (#111), **F9 1% lows fix** (#132), **hitch diagnostics** (#138) & **15 s stall thread stacks** (#62), **PE checksum & per-install stamp** on generated `native/tequila.exe` (#123), **PGO training build parity** (#216), and **Linux `VKD3D_CONFIG` `no_descriptor_heap`** (#251) & consistent `tequila` naming (#215).\n\n### Prompts, Controllers & Mod Compatibility\n- **New PlayStation & keyboard/mouse prompts (#140, #146):** redrawn button, stick, D-pad, key, mouse, and wheel icons across Native and Classic (drawn by Kole, triangle & supplemental keys by AeroWeak).\n- **DualSense & Xbox controllers:** opt-in USB haptics chain, Haptics/Trigger Boost, touchpad map pan/zoom, and background pads (from GIN TONIC AMERICA); **Xbox impulse triggers** toggle with restored v0.7.1 strength (`LARP_IMPULSE_COMFORT=1` for softer).\n- **Mod compatibility:** **ViceHook V2** startup order, **FasterMP 198 V7** adapter, **TrueKeys V2** mods-folder adapter, **Fluid Smoke Dynamics v4.1.7**, **Opus audio bridge**, **Enhanced Gore** overlay support, **`DynamicWeatherSeasons.asi`** weather hook yield (Ememas07/tequila #2), and harmless mods keeping Native CPU job hooks enabled.\n- **Input & settings:** map POI snap & hidden Windows cursor, scripted minigame mouse-to-right-stick (#84), aircraft keyboard roll/throttle bindings & `GasRiseMs`/`GasFallMs`, **Alt+Enter persistence** & benchmark resettle (#52), atomic **`bindings.ini` save retry** (#51), and clean `settings.ini` handling for foreign keys.\n\n### Classic version\n- Smooth weather fades & `varied` weather fix (#56), heap corruption crash logging (#62), Full-detail reflections & upscale fix (#139), DLSS 5 Force On (#151), milder night lens-flare floor (#149), Pause menu Exit Game (#95), and new PlayStation / keyboard / mouse prompts (#140, #146).\n\n### Special Thanks & Credits\n- **Huge special thanks to Marc Mas and Nero (`thefrizzynero`)** for the massive amount of engineering, fixes, optimizations, and testing that made Tequila v0.8.2 possible.\n- **v0.8.2 contributors & upstream:** **albiiced**, **Zlizz3R**, **Kole**, **AeroWeak**, **jorjanion**, **zadyma**, **mayathaim-hue**, **WaterFB (linx)**, **Sebastiannnnnnnnnnnnnnnn**, **GIN TONIC AMERICA** (and **Chris346logo**), **letilav0** (VISE), **dashdogy**, **sdli1995**, **Coalmeow**, **ALei2310**, **SixEyedVixen**, **otormund**, **dotab**, **timorjay**, **Elinchi**, **nickolasdeluca**, **SPIN0ZAi**, **Nept3k**, **Taylor Beeston**, **raduagc**, **VK** (`skuzadev` & contributors), **larp-more-better (LMB)**, **Fidelity** (`808squigg`), **Darner** (`TrustNo1`), **PengVIn**, **COROQ**, **Beer**, and our community testers on Fluxer.\n- Full per-feature and license attribution: [ATTRIBUTION.md](https://github.com/recompdev/tequila/blob/main/ATTRIBUTION.md).",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.8.2/SHA256SUMS.txt",
+              "id": 962052030,
+              "digest": "sha256:127be483624d87885b33ce080d5a97dc4b0dbc55f2e08eff18f4129fad7e3ee1",
+              "updated": "2026-12-29T01:37:46Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 72649220,
+              "url": "https://github.com/recompdev/tequila/releases/download/v0.8.2/tequila-win64.zip",
+              "id": 962051426,
+              "digest": "sha256:0c89233fc3aa6e0a773ff66c058f27b1f7254201473caa4674898bc4fbf0da74",
+              "updated": "2026-12-29T01:37:46Z"
+            }
+          ],
+          "date": "2026-12-29T01:37:38Z"
+        },
         {
           "tag": "v0.8.1",
           "notes": "## v0.8.1 (2026-12-28) \u2014 Stability, lower VRAM fragmentation, less GI ghosting and safer shader preparation\n\n- **No shader pack rebuild required:** v0.8.0 shader packs (`render.pack`) remain compatible on NVIDIA and Intel cards.\n\n### Native version: stability and memory\n- **More resilient shader preparation:** a driver-compiler crash on one pipeline no longer stops Prepare Shaders on every start (`broken.rs`), and preparation caps its RAM use so the PC does not run out of memory (`filling.rs`). Progress is no longer double-counted after a final crash.\n- **Better VRAM behavior on 8\u201312 GB cards:** buffer heaps drop from 4 MiB to 1 MiB to cut fragmentation, released texture slots are batched per frame, and Windows-evicted textures are tracked via PDH (`MOVED OUT` in the overlay above 64 MiB) and moved back into fresh VRAM heaps once headroom stays steady and respects the shared-memory reserve.\n- **Shorter waits on rewritten textures:** textures rewritten repeatedly (such as video frames and small depth maps) wait at most 8 ms instead of 50 ms.\n- **Safer ray-tracing structure inputs:** streamed memory whose buffer is already gone is copied temporarily instead of pinning the page in place; unannounced sibling ranges in the same 64 KiB granule and updates in later frames are always re-copied, and live buffers or in-place pages are left untouched.\n- **Larger engine pools:** world object (3,000) and named-thing (60,000) pools are enlarged to prevent pool-full crashes.\n- **Matching null descriptors:** empty UAV and SRV slots emit matching null descriptors instead of SRV-only nulls.\n- **Low ray-traced reflections:** cars keep Medium's corner budget in Low ray-traced reflections (`LARP_RT_ROOM=0` disables it).\n- **UI and input:** skips `DrawTextW` on empty strings in the F10 panel, and lets an input mod's virtual pad claim the player slot when no physical controller is connected.\n\n### Picture\n- **Lower CPU overhead by default (Native):** **Far RT Reflections** (`LARP_RT_FAR_OBJECTS`) is now an opt-in switch in Settings \u2192 Graphics (off by default) instead of forcing moving objects into ray-traced reflections from 1 degree at every quality level.\n- **Steady Indirect Light is now off by default** (opt-in in Settings \u2192 Graphics; existing profiles are switched off once on upgrade and can be turned back on). When enabled, the updated `34fb51b8a0312e82` program keeps stable diffuse GI on glossy/translucent resets (including full `HOLD_COUNT`), rejects occluded foreground history, and releases stale shadow/light behind moving vehicles while keeping gather fills on the same plane.\n\n### Classic version\n- **Startup crash guards:** waits for uninitialized frame pools (`+0x31f50`), steps over the `+0x2279daa` stall breakpoint, and guards missing script-list entries (`+0x3de39f1`) while honoring `LARP_SCRIPT_GUARD=0` even when the parachute guard is active.",
@@ -2148,6 +2175,42 @@
         }
       ],
       "releases": [
+        {
+          "tag": "vodka-continued-1.1.4-beta.3",
+          "notes": "> **This is a test version.** It can crash or behave differently from 1.1.3. If you just want to play, stay on [1.1.3](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3). The launcher does not offer betas, and it will offer you the finished version once it is out.\r\n\r\n## Native is the default now\r\n\r\n- **Normal is called Legacy.** It is the same renderer with a new name.\r\n- **New installations** with a GeForce RTX or Radeon RX 9000 card start on **Native**. Other cards and Linux start on **Legacy**.\r\n- **If you already play,** the launcher asks you once. Nothing changes without your yes.\r\n- **Switch at any time:** Settings \u2192 Graphics \u2192 **Renderer**. The first start of Native prepares its shaders, which takes several minutes.\r\n- **Choose Legacy** for path tracing. With 8 GB of video memory or less it can also be the better choice, because Native needs about 0.4 GB more.\r\n\r\n## Multiplayer has its own page\r\n\r\n- **Install [FasterMP](https://git.gtahub.st/FasterMP/FasterMP)** there, choose your name and a server, and press **Play online**. The game joins the server once the world has loaded. FasterMP loads only in a game you start with that button, never otherwise.\r\n- **It is a mod by other authors** and not part of our download. The launcher asks first, downloads it from their site and installs it only if they signed it.\r\n- **It works in Native and Legacy.** We opened its window in both. **We have not joined a server from the launcher yet**, so please tell us how that goes.\r\n- Servers are run by players and see your internet address. Join only those you trust.\r\n\r\n## Other changes\r\n\r\n- **Mods in Native:** some mods, such as Achievements, crashed the game at the start. That is fixed. Mods made for Legacy may still not do their job in Native.\r\n- **Mouse cursor on the weapon wheel:** hold Tab and point at a weapon, in both renderers. The idea is from **PengVIn** by **joshdude**.\r\n- **Native, faster at 4K with DLSS:** 39 instead of 34 FPS in our city flight, with about 0.5 GB less video memory than in Beta 2. NVIDIA Reflex is off by default for that. Most of it is by **Ibn_razzi** ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)).\r\n- **Native, lights at night** no longer flicker for single frames on NVIDIA cards. By **dinkaden** ([#754](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/754)).\r\n- **Native on Radeon and with FSR frame generation:** faster, and right colours in HDR. By **akswfwq** ([#779](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/779), [#781](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/781)).\r\n- **Legacy, ray tracing on NVIDIA:** 0.26 GB less video memory at the same speed. By **Sinkleberg** ([#737](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/737)).\r\n- **White rooms and floors that reflect the sky:** a wrong shader folder caused this for at least one player. The game now uses its own folder then.\r\n- **The benchmark uses [VIrage](https://github.com/VIrage-bench/VIrage) 1.0.0.** Older results stay visible, but are not compared with new ones. It still measures Legacy.\r\n- **Legacy, a stuck USB or Bluetooth device** no longer stops the game while it loads. This happened to one player who had **Quit Game in the pause menu** on. We could only test it with a simulated device.\r\n- **The game starts again** when the launcher still remembers a deleted folder.\r\n- **About 70 smaller fixes** by **Sinkleberg** and one by **ZekyFraise**. The [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/next-release/CHANGELOG.md) names every pull request.\r\n\r\n## Good to know\r\n\r\n- **NVIDIA with DLSS frame generation:** please use driver **617.42**. In our reports, 29 % of the crashes with 621.47 were one fault inside that driver, and none with 617.42.\r\n- **Tested on one PC only**, with an RTX 4070 SUPER.\r\n- **Known problems:** a nearly white picture outdoors on one RTX 2060, and wrong reflections in Native for one player. We are looking for the causes.\r\n\r\n## Install\r\n\r\n1. Back up your saves.\r\n2. Extract the package into a **new, empty folder**, not over your normal installation or an earlier beta, and start `vodka-continued-launcher.exe`.\r\n3. Give the first start time. Both renderers prepare their shaders again for a new version.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X, 4K with DLSS Quality, ray tracing on, no frame generation. City, one minute, one drive each:\r\n\r\n| | FPS | 1% low | Video memory |\r\n|---|---|---|---|\r\n| Native, Beta 2 | 33.9 | 25.9 | 8.9 GB |\r\n| Native, this beta | 38.6 | 30.8 | 8.4 GB |\r\n| Legacy, before | 36.6 | not compared | 8.0 GB |\r\n\r\nNative ran with NVIDIA Reflex off, its new default, and Legacy with Reflex on. These drives were made with test builds shortly before this package. Two changes came after them and are checked by automatic tests only: FasterMP loading just with **Play online**, and the stuck USB or Bluetooth device.\r\n\r\n[#737](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/737) in Legacy, on and off in the same build: 34.8 and 35.1 FPS, 7.67 and 7.93 GB of video memory. Pictures inside a house look the same.\r\n\r\nAMD and Intel cards, 8 GB cards, Windows 10 and Linux were not tested by us.\r\n\r\n</details>\r\n\r\n## Community\r\n\r\nReport problems in the beta channels on our **[Fluxer server](https://fluxer.gg/YJWuNBDf)** or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues), with \"1.1.4 Beta 3\" in the title.\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
+          "assets": [
+            "SHA256SUMS.txt",
+            "vodka-continued-linux-x86_64.tar.gz",
+            "vodka-continued-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 196,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.3/SHA256SUMS.txt",
+              "id": 25746,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-linux-x86_64.tar.gz",
+              "size": 31957581,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.3/vodka-continued-linux-x86_64.tar.gz",
+              "id": 25748,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "vodka-continued-win64.zip",
+              "size": 38601058,
+              "url": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4-beta.3/vodka-continued-win64.zip",
+              "id": 25749,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-29T00:09:07Z"
+        },
         {
           "tag": "vodka-continued-1.1.4-beta.2",
           "notes": "> **This is a test version.** It can crash or behave differently from 1.1.3. If you just want to play, stay on [1.1.3](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3). The launcher does not offer betas, and it will offer you the finished version once it is out.\r\n\r\nThis beta is about the **native renderer**. It is still an experimental option, and **Normal stays the default**. The plan is that native replaces it one day, so please try it and tell us what breaks.\r\n\r\n**Turn it on:** Settings \u2192 Graphics \u2192 Experimental \u2192 **Renderer** \u2192 Native. The first start prepares its shaders again, which takes several minutes.\r\n\r\n## What native can do now\r\n\r\n- **HDR, DLSS Ray Reconstruction, FSR and XeSS with their frame generation, Neural Rendering, sharpening, full-detail reflections, Reflex 2 Frame Warp and Anti-Lag 2.** By **Sinkleberg**, brought together by **Ibn_razzi** ([#340](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/340)).\r\n- **Mods, VISE packages and ultrawide**, up to 32:9. By **Sinkleberg** ([#446](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/446)).\r\n- **The same F9 display as the normal renderer**, with **Native** on it.\r\n\r\n**We tried in the game:** Ray Reconstruction, FSR, FSR and DLSS frame generation, 21:9 and 32:9. **Not tried by us yet:** HDR, XeSS, Neural Rendering, Frame Warp and mods in native. Please tell us how they work for you.\r\n\r\n## Native on more PCs\r\n\r\n- **Radeon RX 9000 is open again.** The graphics card stopped responding soon after the start. **ChefKoch** found the cause ([#444](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/444)). They ran the fix on an RX 9070 XT, and **akswfwq** on an RX 9060 XT, without a hang.\r\n- **Radeon RX 6000 and RX 7000 stay on Normal.** Nobody has tried the fix on an RX 7000 yet. If you have one and want to help, set `LARP_NATIVE_RADEON=1` under custom environment variables. Your graphics card may stop responding, so save your work first.\r\n- **Windows 10 22H2** works, by **ChefKoch** ([#443](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/443)), who tried it there. Windows 11 before 24H2 is open too, but nobody has tested it.\r\n\r\n## Fixes in native\r\n\r\n- **Freezes from shaders:** shaders the game needs during play are compiled right away and several at once. In the author's sessions with shootouts, the waiting fell from 5.4 seconds to under half a second. By **akswfwq** ([#630](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/630)).\r\n- **8 GB cards:** textures are no longer moved over and over when video memory is full. By **awwab12** ([#634](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/634)), **Shorty** and **Sinkleberg**.\r\n- **Three crashes**, two of them adapted from **Darner** by **TrustNo1**, and fixes for far windows, reflections, shadows, lamps and broken triangles. By **Sinkleberg**, **akswfwq** and **Shorty**. The [changelog](https://git.gtahub.st/ClemEsBot1/vodka-continued/src/branch/next-release/CHANGELOG.md) names every pull request.\r\n\r\n## What to know before you choose native\r\n\r\n- **It is not faster than Normal yet.** The table below shows our drives.\r\n- **It needs about 1 GB more video memory** in our test.\r\n- **If F9 says \"Windows memory limit nearly reached\"**, with either renderer, close other programs or make the page file larger: see **System \u2192 Health \u2192 PC recommendations**.\r\n- **Path tracing and Linux** need the normal renderer.\r\n- **Known problems:** lights can flicker for some players ([#633](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues/633), [#569](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues/569)), broken shapes stick out of the ground now and then, and at night there is a yellow-green strip of light in pool water. If they bother you, choose **Normal** again.\r\n\r\n## Normal renderer\r\n\r\n- One fix for a crash in dense crowds and traffic ([#465](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/465)).\r\n- Two buffers that stayed in video memory after a change of picture size or sharpening filter are given back ([#656](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/656), [#657](https://git.gtahub.st/ClemEsBot1/vodka-continued/pulls/657)).\r\n\r\nAll by **Sinkleberg**. Everything from Beta 1 is in as well.\r\n\r\n## Before you start\r\n\r\n1. Back up your saves. The beta uses the same ones as your normal installation.\r\n2. Extract the package into a **new, empty folder**, not over your normal installation or an earlier beta.\r\n3. Give the first start time. The graphics driver builds its shaders again for every new version.\r\n\r\n<details>\r\n<summary>How we tested</summary>\r\n\r\nRTX 4070 SUPER, Ryzen 9 7900X3D, 32 GB RAM, Windows 11, driver 621.47, Series X, 4K from 1440p with DLSS Quality, ray tracing on, no frame generation. City, one minute, two drives each in turn:\r\n\r\n| | FPS | Highest video memory |\r\n|---|---|---|\r\n| Normal (Beta 1) | 36.0 | 8.0 GB |\r\n| Native, Beta 1 | 34.4 | 8.9 GB |\r\n| Native, Beta 2 | 33.6 | 9.1 GB |\r\n\r\nIn the city, single slow frames were a little more frequent in some of our drives than with Beta 1's native. The new way to compile shaders during play may be the reason, but that is not proven. `LARP_PC_PIPELINES_SOON=0` turns it off. If native stutters more for you than before, please try that and tell us.\r\n\r\n**Memory:** we also drove back and forth through the city for ten minutes with each renderer. RAM and video memory stayed level. In native, changing the upscaling mode again and again added up to 0.8 GB of shared memory, then it stopped growing.\r\n\r\nNo crash in our drives. AMD and Intel cards, 8 GB cards, Windows 10 and Linux were not tested by us.\r\n\r\n</details>\r\n\r\n## Community\r\n\r\nReport problems in the beta channels on our **[Fluxer server](https://fluxer.gg/YJWuNBDf)** or as an [issue](https://git.gtahub.st/ClemEsBot1/vodka-continued/issues), with \"1.1.4 Beta 2\" in the title.\r\n\r\n## Download only from here\r\n\r\nThere is a **fake website**, `vodkacontinued[.]com`, that spreads malware under our name. The only official websites are [GTA Hub](https://git.gtahub.st/ClemEsBot1/vodka-continued) and [CodeFloe](https://codefloe.com/ClemEsBot1/vodka-continued). New files are unknown to virus scanners, so some may warn about ours too. Check your download with `SHA256SUMS.txt`.",
@@ -4098,6 +4161,16 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v0.8.2",
+      "time": "2026-12-29T01:44:48.357048+00:00"
+    },
+    {
+      "port": "Vodka Continued",
+      "text": "New release vodka-continued-1.1.4-beta.3",
+      "time": "2026-12-29T01:44:48.357048+00:00"
+    },
     {
       "port": "Suspect",
       "text": "New release v3.1.0",
