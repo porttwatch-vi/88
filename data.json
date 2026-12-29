@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-29T22:03:05.365293+00:00",
+  "checked": "2026-12-29T22:41:05.911346+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 283,
-        "fps": 38.7,
+        "testers": 284,
+        "fps": 39,
         "rt": "on",
         "render": 0.95,
         "vramGb": 12.5,
@@ -18,9 +18,9 @@
       },
       {
         "name": "Suspect",
-        "score": 97.1,
-        "testers": 118,
-        "fps": 29.6,
+        "score": 96.7,
+        "testers": 119,
+        "fps": 29.3,
         "rt": "on",
         "render": 0.93,
         "vramGb": 9.9,
@@ -75,8 +75,8 @@
       {
         "name": "victory-bogdy",
         "score": 95.5,
-        "testers": 163,
-        "fps": 32.2,
+        "testers": 159,
+        "fps": 32,
         "rt": "on",
         "render": 0.87,
         "vramGb": 12,
@@ -88,11 +88,11 @@
       },
       {
         "name": "coroq",
-        "score": 94.3,
-        "testers": 84,
-        "fps": 28.4,
+        "score": 93,
+        "testers": 83,
+        "fps": 28.2,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.86,
         "vramGb": 12,
         "ramGb": 11,
         "playable": true,
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T21:52:31.342Z",
-    "checked": "2026-12-29T22:03:05.365293+00:00",
+    "updated": "2026-12-29T22:37:31.356Z",
+    "checked": "2026-12-29T22:41:05.911346+00:00",
     "status": "ok"
   },
   "ports": {
