@@ -1,26 +1,12 @@
 {
-  "checked": "2026-12-29T01:44:48.357048+00:00",
+  "checked": "2026-12-29T03:31:04.871589+00:00",
   "ranking": {
     "rows": [
       {
-        "name": "tequila",
-        "score": 96.4,
-        "testers": 102,
-        "fps": 30.2,
-        "rt": "on",
-        "render": 0.94,
-        "vramGb": 10.3,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "PengVIn",
         "score": 96,
-        "testers": 281,
-        "fps": 37.9,
+        "testers": 283,
+        "fps": 37.7,
         "rt": "on",
         "render": 0.98,
         "vramGb": 12.1,
@@ -33,7 +19,7 @@
       {
         "name": "vodka-continued",
         "score": 95.8,
-        "testers": 190,
+        "testers": 191,
         "fps": 30.1,
         "rt": "on",
         "render": 0.93,
@@ -46,9 +32,9 @@
       },
       {
         "name": "Suspect",
-        "score": 95.7,
-        "testers": 118,
-        "fps": 28.6,
+        "score": 95.8,
+        "testers": 120,
+        "fps": 28.7,
         "rt": "on",
         "render": 0.95,
         "vramGb": 9.9,
@@ -74,11 +60,11 @@
       },
       {
         "name": "mandy",
-        "score": 94.5,
-        "testers": 35,
-        "fps": 30.8,
+        "score": 94.8,
+        "testers": 36,
+        "fps": 31,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 10.5,
         "ramGb": 12,
         "playable": true,
@@ -90,7 +76,7 @@
         "name": "Darner",
         "score": 93.5,
         "testers": 73,
-        "fps": 30.4,
+        "fps": 30.3,
         "rt": "on",
         "render": 0.91,
         "vramGb": 13,
@@ -103,8 +89,8 @@
       {
         "name": "victory-bogdy",
         "score": 93.4,
-        "testers": 180,
-        "fps": 32,
+        "testers": 181,
+        "fps": 31.8,
         "rt": "on",
         "render": 0.91,
         "vramGb": 13.2,
@@ -130,12 +116,12 @@
       },
       {
         "name": "vcrr",
-        "score": 90.4,
+        "score": 90.2,
         "testers": 25,
-        "fps": 27.7,
+        "fps": 27.6,
         "rt": "on",
         "render": 0.81,
-        "vramGb": 10.5,
+        "vramGb": 10.7,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -145,7 +131,7 @@
       {
         "name": "vodka-rdna",
         "score": 89.4,
-        "testers": 84,
+        "testers": 83,
         "fps": 31.9,
         "rt": "on",
         "render": 0.77,
@@ -158,9 +144,9 @@
       },
       {
         "name": "Palmline",
-        "score": 87.8,
+        "score": 87.7,
         "testers": 27,
-        "fps": 23.9,
+        "fps": 23.8,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12.1,
@@ -172,9 +158,9 @@
       },
       {
         "name": "larpcity",
-        "score": 86.4,
+        "score": 86.6,
         "testers": 34,
-        "fps": 21.7,
+        "fps": 21.9,
         "rt": "on",
         "render": 0.87,
         "vramGb": 10.6,
@@ -204,11 +190,11 @@
       "vodkacontinued": 2,
       "suspect": 3,
       "larpmorebetter": 4,
-      "darner": 5,
-      "mandy": 6
+      "mandy": 5,
+      "darner": 6
     },
-    "updated": "2026-12-29T01:37:13.465Z",
-    "checked": "2026-12-29T01:44:48.357048+00:00",
+    "updated": "2026-12-29T03:22:32.363Z",
+    "checked": "2026-12-29T03:31:04.871589+00:00",
     "status": "ok"
   },
   "ports": {
@@ -713,6 +699,51 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.2.4",
+          "notes": "**The first start after the update prepares the shaders again, once.** Both engines have better ones. With Stable that is a few minutes: the shaders are translated again, and what 2.2.3 compiled should be used again. With Native it is longer, as most of it is compiled again. Let it finish before you play\n\n**Less delay with a frame rate limit (NVIDIA cards, both engines)**\n- With a limit that your PC holds, finished frames waited and grew old. The limit now waits before the game reads your input: 69 ms in Native, not 121, and 109 ms in Stable, not 122 (limit of 24 FPS on our laptop)\n\n**Dark specks at night (both engines)**\n- Fewer dark specks on roads and clothes under lamps and headlights with DLSS model K. Mandy now tells DLSS how bright the scene really is, and pictures by day stay as they were\n\n**Native engine: memory of the graphics card (cards of 8 GB most of all)**\n- On our 8 GB laptop card, the same drive was over the card's memory 32% of the time in 2.2.3, and 2% now. On average the game holds 6.3 GB of the card, not 6.7\n- Much less is held in reserve: ray tracing builds, empty room between buffers, and pictures nobody uses\n- When the card is far too full, the game shows a little less detail far away instead of running from the PC's memory\n- What other programs and frame generation hold of the card is counted\n- Cards without Resizable BAR: what the card reads in every frame now lies in its own memory, and far less is copied back and forth\n- Graphics built into the processor are no longer taken for a card with 128 MB or 1 GB\n\n**Native engine: speed**\n- Preparing what is drawn takes about a third less processor time (our bench)\n- Fewer long frames while you drive: a long job now starts early wherever it stands in the frame. Over our route, 4 frames took more than 0.05 s, not 22 (our laptop, one run each)\n- Longest jobs first, and every job counts for a whole thread. On processors with 12 threads or fewer, idle threads leave the others alone\n- Processors with 12 threads and more: part of the lighting's work has a thread of its own, as in Stable. Recording a frame took 14.7 ms and not 16.2 on our laptop\n- NVIDIA cards: shaders hand less on from one step to the next, as in Stable. This takes about 500 MB more on the disk\n- The game's own busiest functions run in shorter versions, in both engines\n- Fewer stutters: a check that took up to 0.1 s every five seconds is gone, and what earlier games drew with is made first\n- Freezes when the PC's memory ran short: all the textures kept there were thrown away at once, then read again. They now go little by little. The longest frame on our test route went from 0.37 s in 2.2.3 to 0.06 s\n- Entering the world: the hundreds of pictures it needs at once are made while the game loads, from the second start on\n- Intel processors: an instruction they do not have ran as an error each time. It now runs a thousand times faster\n\n**Native engine: fixes**\n- At night the light of street lamps no longer goes out by halves, and no more black pieces on the road (seen and checked on an RTX 3090)\n- \"PS5 Pro\" in the launcher now does something here, and Stable's advanced options count too\n- At night without ray tracing: lamps stay on, and the phone's screen is no longer black\n- 4K with frame generation: the interface no longer bends\n- Double glass no longer jumps, and no more dotted dark lines on glass\n- An ultrawide screen has the counter in its corner\n- Leaving the pause menu no longer ends the game\n- A search that never ended froze the game for 30 seconds and then closed it. It ends now\n\n**Keys (both engines)**\n- The ready-made keys follow your keyboard: you move with Z Q S D on an AZERTY keyboard, and QWERTZ and others get the same places under the fingers. Keys you set yourself stay as they are\n- F1 > Keys takes the left and right click like any other key: give them to another control, or swap shooting and aiming\n\n**AMD and Intel**\n- Many of Stable's protections for these cards now exist in Native\n- Arc B570 and B580: shadow maps in Native are made the way Stable does it, and a shader that ended the game no longer does\n- Arc: the driver's compiles in the background leave the game's processors alone\n- RX 6000: a lighting program that could lose the card is fixed. Radeons built into recent processors get the RX 7000 protections\n- Intel Arc: some games still end with a lost card. We are on it, and the reports now say more\n\n**Shader preparation**\n- \"Compile only\" prepares the engine you chose. Before, it always prepared Stable\n- If a tool such as OptiScaler is installed as `d3d12.dll`, it no longer loads into every process that prepares shaders. It had filled the memory of a player's PC with 32 GB\n- A shader compile that takes more and more memory is ended, and the rest goes on\n\n**Stable**\n- Ray tracing off: the phone's screen is no longer black\n- Cards without ray tracing: no more stop as the world comes in\n- Frame generation (MVFG) at a low frame rate: posts and thin things no longer vanish\n- A game that ended on some deadly hits goes on\n\n**Launcher**\n- F1 > Recommended: \"Measure\" tries settings in your own game and can be undone\n- A processor that cannot run the game is told so, and Intel's 13th and 14th generation with old microcode too\n- PC Setup warns when Windows was started with `useplatformtick`, a \"tweak\" that leaves gaps in the sound. A player found this one, thank you\n- A report written by hand carries the log of what you did last\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.4.\n",
+          "assets": [
+            "Mandy.exe",
+            "SHA256SUMS.txt",
+            "mandy-linux64.tar.gz",
+            "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 25705472,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.4/Mandy.exe",
+              "id": 27,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 169,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.4/SHA256SUMS.txt",
+              "id": 30,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-linux64.tar.gz",
+              "size": 62765094,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.4/mandy-linux64.tar.gz",
+              "id": 29,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 85628229,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.4/mandy-win64.zip",
+              "id": 28,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-29T01:45:38Z"
+        },
         {
           "tag": "v2.2.3",
           "notes": "**The first start after the update may prepare part of the shaders again, once.** The native engine prepares itself once more for this version, before you play\n\n**The Classic engine is now called \u201cStable\u201d.** Only the name changes\n\n**Native engine (still experimental)**\n- Frame generation: DLSS, FSR and XeSS. XeSS made no pictures while Frame Warp was on\n- A lot of work against stutters: more shaders are ready before you play, the one a picture waits for goes first, and the engine does less work at a time\n- Built with a profile of the game being played (PGO), as Stable is\n- Memory: given back after a peak, and handed to the card in larger pieces\n- The game closed after some weather was chosen, the hurricane for one player. Likely cause fixed, the crash itself was not made to happen here\n- It could stop at its start with the error 0xCFFFFFFF, mostly on AMD cards\n- The \u201cUltimate Edition\u201d option counts here too, for owners of the edition or its upgrade. With this engine it also stands for the Vintage Vice City Pack. Off by default\n- The Benchmark page can measure it, and says which engine was measured\n- Measured on our laptop RTX 4070, against the Classic 2.2.2, on the same VIrage route: +9% FPS around Jason's house, +7% in the city, +17% driving fast. While driving fast, frames over 50 ms went from 49 to 8. One run against two, so take a few points either way. Other cards may differ\n\n**Antivirus**\n- Bitdefender took `make-pack.exe`, a file of the native engine, by mistake. It is made another way now: 0 of 68 antivirus programs on VirusTotal flag it, against 8 before\n- If a file is taken anyway, the update goes on without the native engine, and the launcher says what is wrong. Before, the choice of engine just went away\n\n**Crashes and freezes (Stable)**\n- In the city, in scripts and missions, at the start, and long waits that never ended\n- An RTX 20 or 30 with MFG Unlocker made its shaders for the wrong card, and stuttered or froze\n- AMD: what waits for the card no longer grows without end\n\n**Picture (Stable)**\n- No more dark boxes that come and go under street lamps at night\n- Full reflections at 4K on NVIDIA: no more stripes in the lower third\n- Indirect light at Low: the grain no longer crawls\n- Far textures that turned black\n\n**Online (beta)**\n- As a guest: people no longer fall over for nothing, cars stop without jerks, and shops work\n- Not tried by us with two real players\n\n**Launcher and options**\n- One time left for the whole preparation. At a PC's very first start it comes late and is too long at first, then corrects itself\n- You can write back to our answer to your report, for reports sent from this version on\n- VSync, and an option to hide the low memory warning\n- Two advanced options written on one line are both used\n- Go back to 2.2.2 from the arrow beside the version number\n- A crash names the mod it stopped in, and a launcher left open finds updates\n\n**Linux**\n- The native engine runs, and the launcher's Stop, display and drives are mended\n- DLSS frame generation makes frames on an RTX 30 with MFG Unlocker\n\n**Not fixed yet**\n- RTX 50: the graphics card can stop in some places. We are looking for the cause with players\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.3.\n",
@@ -2933,6 +2964,123 @@
       "archive": [],
       "releases": [
         {
+          "tag": "v3.1.1",
+          "notes": "## v3.1.1 \u00b7 No more striped shadows, and ultrawide screens in Suspect Native\n\nA small update of the launcher and of Suspect Native. **Suspect Classic does not change**: it stays at 3.1.0, and you do not download it again.\n\n### What was wrong\n\nIn Suspect Native 3.1.0, with **Ray-traced sun shadows** above low, rows of squares without sunlight showed on the ground, walls and trees. With **Ray-traced local shadows** above low, lamps cast no shadow and shone through walls. Players told us of both. Also, with 3.1.0 installed, the launcher could offer to \"update\" Suspect Native to 3.0.1.\n\n### What changes in Suspect Native\n\n- **Sun shadows** \u2014 Fixed: those rows of squares are gone. F1 now says that this setting needs a restart of the game; it used to say that it changed at once.\n- **Lamps' shadows** \u2014 Fixed: with **Ray-traced local shadows** above low, lamps and street lights cast their shadow again. This option costs frame rate and needs a restart of the game.\n- **Ultrawide screens** \u2014 The HUD, the menus, the map and the marks in the world use the whole width of the picture on 21:9 and 32:9, and take the picture's shape on 16:10 and 4:3 too. The map's cursor and the menus' pointer are where your mouse is.\n- **A picture of your screen's shape** \u2014 If you have not chosen a resolution and your screen is 21:9, 32:9 or 16:10, the picture takes that shape by itself. It does not with Series S settings, which every card with 8 GB or less starts with: there, choose the resolution yourself. If you played 3.1.0 or earlier, you may have a 16:9 one saved: look in **F1 > Picture > Resolution**, and choose yours once. The 4:3 shape is chosen in **Aspect ratio**, with Series X at 2560x1440 only.\n- **Two options in F1 > Picture** \u2014 **Ultrawide compatibility** lets you turn it off, and **Ultrawide UI scale** changes the size of the HUD and menus. Both need the game to be restarted.\n- **New resolutions** \u2014 3840x1200 and 3840x1080 in F1 and in the launcher, and 5120x2160 in the launcher. If you apply one of F1's **Presets**, choose your resolution again afterwards: they set a 16:9 one.\n- **Blue dots on Radeon RX 9000** \u2014 The grid of dots over fog, sky and dark places is hidden by itself on those cards. We do not know the cause, and we have not been able to check it on one of them.\n- **Textures** \u2014 3.1.0 could move all the textures at once by itself after Windows had taken memory from the card, and that could cause a pause. 3.1.1 no longer does so by itself.\n- **Error at the start** \u2014 If you got \"no low addresses are to be had\": the game now takes those addresses before anything else, which should avoid it. It is not confirmed on a PC that had it.\n\n### What changes in the launcher\n\n- **Updates** \u2014 It no longer offers a version of Suspect Native earlier than the one you have.\n- **Reports** \u2014 The ZIP of **Diagnostics** has Suspect Native's log and settings too, and **Problems in the last log** reads its log as well. Before, only Classic's. What online play writes in the log (chat, names, room codes and addresses) is left out, also of the ZIP made from F1.\n- **The notice that the output exceeds your desktop** \u2014 It now goes by the monitor you chose for the game.\n- **Ray tracing on the card, in Suspect Classic** \u2014 Its explanation now says that, with it off, interiors can look washed out.\n\nYour saved games, settings and mods stay where they are.\n\n### How to update\n\n1. Update the launcher. It offers the update by itself, as before.\n2. In **Library \u2192 Versions**, update Suspect Native to 3.1.1. With Suspect Classic there is nothing to do.\n3. The first time you open Suspect Native 3.1.1, it prepares a few programs again. In doing so it makes its own program on your PC, `suspect-native.exe` (`suspect-native.new` while it is written). It is ours, but it is not signed: your antivirus may warn about it.\n\n### Tested\n\nOn a PC with Windows 11, a Ryzen 5 5600X and an RTX 3070 with 8 GB, with Suspect Native 3.1.1:\n\n- Updating from 3.1.0 and from 3.0.1: it starts and ends with no errors, and saved games and settings stay the same.\n- The shadows of the sun and of lamps with ray tracing above low: they look right.\n- The pause menu and the map at 2560x1080 and 3840x1080, and the HUD's money at 3840x1080, on a 16:9 screen with black bars: they reach both sides.\n- Frame rate at 4K with DLSS Quality in VIrage: not lower than in 3.1.0.\n\n### Not confirmed\n\n- Ultrawide on a screen of that kind: we only have a 16:9 one here. The interface and the map's cursor come from Darner, where they are in use. The picture taking the screen's shape by itself is ours, and we have not seen it on one. With a wide picture we have not seen the minimap or the marks in the world yet, nor moved the cursor with a mouse.\n- The blue dots on a Radeon RX 9000, and the error at the start on a PC that had it.\n- Everything that was already not confirmed in [3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0): DLSS frame generation on RTX 40 and 50, Radeon and Intel cards, and Linux, among others.\n- We promise no performance gain.\n\n### Known problems\n\n- In Suspect Native with a 21:9 or 32:9 picture, the dark strip behind the map's tabs does not reach the sides. It is only how it looks.\n- In Suspect Native, with FSR frame generation, the shadow of cars can look broken up in motion.\n- On Intel Arc cards, Suspect Native may close when the world loads. There is no fix yet.\n- In Suspect Native at 3840x2160, the HUD can flicker or show double with frame generation. To avoid it, choose another resolution.\n- In Suspect Native, FSR frame generation at 4K on a card with 8 GB lowers the frame rate a lot, and the game takes a while to recover once it is off. At 1080p it works well.\n- In Suspect Native, with the built-in MFG Unlocker and Streamline, an RTX 40 stays at 2x; F1 says what to pick for more.\n- In Suspect Native, VIrage with its own settings can give figures well below what you see while playing. It comes from how the benchmark measures; it does not happen while playing. We have not seen it in Classic.\n- Suspect Classic stutters when driving very fast. 3.0.0 does the same.\n- VIrage with Suspect Classic does not start if Suspect's data folder is inside a folder named mods, plugins or mfg.\n- Series X takes a lot of memory. On our PC with 16 GB, the seven-pass test with Classic left Windows with almost no free memory: close other programs.\n- Series X is not validated without a 4K screen.\n\n### Credits\n\nThe ultrawide interface, the map's cursor, the changes for the blue dots and the textures, and the fix for the start come from [Darner](https://git.gtahub.st/TrustNo1/Darner) (GPL-3.0-or-later), by TrustNo1, with the work of LooN, LazyRedCat and sher1y. The wide interface and the map follow VI-Ultrawide, by outcome (MIT).\n\n### Files\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `9c4c07d0c2cb47574168085b9b388922b6c62122b980c21102d109ed7afe662e` |\n| `Suspect-Classic-3.1.0.zip` (the same as in 3.1.0) | `d73799c38733a78cdb1904029cbab50679db32313f56635da717a8e3b1265e13` |\n| `Suspect-Native-3.1.1.exe` | `567266d51c7840f20e7dafb0093efcb6652e431d76184525f90258ef6a2e53bd` |\n\nThe others are in `SHA256SUMS.txt`.\n\nEverything else is as in the notes of [3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0) and [3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), with their credits.\n\n---\n\n## v3.1.1 \u00b7 Sombras sin rayas y pantallas ultrapanor\u00e1micas en Suspect Native\n\nUna actualizaci\u00f3n peque\u00f1a del launcher y de Suspect Native. **Suspect Classic no cambia**: sigue en la 3.1.0 y no tienes que volver a descargarlo.\n\n### Qu\u00e9 fallaba\n\nEn Suspect Native 3.1.0, con **Sombras del sol con trazado** por encima de bajo, sal\u00edan filas de cuadros sin luz del sol en el suelo, las paredes y los \u00e1rboles. Con **Sombras locales con trazado** por encima de bajo, las l\u00e1mparas no hac\u00edan sombra y su luz atravesaba las paredes. Nos avisaron jugadores de las dos cosas. Adem\u00e1s, con la 3.1.0 instalada, el launcher pod\u00eda ofrecerte \u00abactualizar\u00bb Suspect Native a la 3.0.1.\n\n### Qu\u00e9 cambia en Suspect Native\n\n- **Sombras del sol** \u2014 Corregidas: ya no salen esas filas de cuadros. F1 avisa ahora de que ese ajuste pide reiniciar el juego; antes dec\u00eda que cambiaba al momento.\n- **Sombras de las l\u00e1mparas** \u2014 Corregidas: con **Sombras locales con trazado** por encima de bajo, l\u00e1mparas y farolas vuelven a hacer sombra. Este ajuste baja los FPS y pide reiniciar el juego.\n- **Pantallas ultrapanor\u00e1micas** \u2014 El HUD, los men\u00fas, el mapa y las marcas del mundo usan todo el ancho de la imagen en 21:9 y 32:9, y tambi\u00e9n toman la forma de la imagen en 16:10 y 4:3. El cursor del mapa y el puntero de los men\u00fas est\u00e1n donde tienes el rat\u00f3n.\n- **La imagen, con la forma de tu pantalla** \u2014 Si no has elegido una resoluci\u00f3n y tu pantalla es 21:9, 32:9 o 16:10, la imagen toma esa forma sola. Con los ajustes de Series S no lo hace, y con ellos empiezan todas las tarjetas de 8 GB o menos: ah\u00ed elige t\u00fa la resoluci\u00f3n. Si ya jugabas con la 3.1.0 o antes, puede que tengas guardada una de 16:9: m\u00edralo en **F1 > Imagen > Resoluci\u00f3n** y elige la tuya una vez. La forma 4:3 se elige en **Relaci\u00f3n de aspecto**, solo con Series X a 2560x1440.\n- **Dos opciones en F1 > Imagen** \u2014 **Compatibilidad ultrapanor\u00e1mica** permite apagarlo, y **Escala de interfaz ultrapanor\u00e1mica** cambia el tama\u00f1o del HUD y los men\u00fas. Las dos piden reiniciar el juego.\n- **Resoluciones nuevas** \u2014 3840x1200 y 3840x1080 en F1 y en el launcher, y 5120x2160 en el launcher. Si aplicas uno de los **Preajustes** de F1, vuelve a elegir despu\u00e9s tu resoluci\u00f3n: ponen una de 16:9.\n- **Puntos azules en las Radeon RX 9000** \u2014 La rejilla de puntos sobre la niebla, el cielo y las zonas oscuras se oculta sola en esas tarjetas. No sabemos la causa, y no hemos podido comprobarlo en una de ellas.\n- **Texturas** \u2014 La 3.1.0 pod\u00eda mover por su cuenta todas las texturas de una vez cuando Windows le quitaba memoria a la tarjeta, y eso pod\u00eda causar un par\u00f3n. La 3.1.1 ya no lo hace sola.\n- **Error al arrancar** \u2014 Si te sal\u00eda \u00abno low addresses are to be had\u00bb: el juego reserva ahora esas direcciones antes que nada, y eso deber\u00eda evitarlo. No est\u00e1 confirmado en un PC que lo tuviera.\n\n### Qu\u00e9 cambia en el launcher\n\n- **Actualizaciones** \u2014 Ya no ofrece una versi\u00f3n de Suspect Native anterior a la que tienes.\n- **Informes** \u2014 El ZIP de **Diagn\u00f3stico** lleva tambi\u00e9n el registro y los ajustes de Suspect Native, y **Problemas del \u00faltimo registro** tambi\u00e9n lee el suyo. Antes, solo los de Classic. Lo que el modo online escribe en el registro (chat, nombres, c\u00f3digos de sala y direcciones) no se incluye, tampoco en el ZIP que se hace desde F1.\n- **Aviso de que la salida supera el escritorio** \u2014 Ahora va por el monitor que elegiste para el juego.\n- **Trazado de rayos en la tarjeta, en Suspect Classic** \u2014 La explicaci\u00f3n dice ahora que, si lo desactivas, los interiores pueden verse lavados.\n\nTus partidas, ajustes y mods siguen donde est\u00e1n.\n\n### C\u00f3mo actualizar\n\n1. Actualiza el launcher. Te ofrece la actualizaci\u00f3n \u00e9l solo, como antes.\n2. En **Biblioteca \u2192 Versiones**, actualiza Suspect Native a la 3.1.1. Con Suspect Classic no tienes que hacer nada.\n3. La primera vez que abras Suspect Native 3.1.1, prepara otra vez unos pocos programas. Al hacerlo crea en tu PC su propio programa, `suspect-native.exe` (`suspect-native.new` mientras se escribe). Es nuestro, pero no est\u00e1 firmado: tu antivirus puede avisar.\n\n### Probado\n\nEn un PC con Windows 11, un Ryzen 5 5600X y una RTX 3070 de 8 GB, con Suspect Native 3.1.1:\n\n- Actualizar desde la 3.1.0 y desde la 3.0.1: arranca y termina sin errores, y las partidas y los ajustes siguen igual.\n- Las sombras del sol y de las l\u00e1mparas con trazado por encima de bajo: se ven bien.\n- El men\u00fa de pausa y el mapa a 2560x1080 y 3840x1080, y el dinero del HUD a 3840x1080, en una pantalla 16:9 con franjas negras: llegan a los dos lados.\n- FPS a 4K con DLSS Calidad en VIrage: no bajan respecto a la 3.1.0.\n\n### Sin confirmar\n\n- El modo ultrapanor\u00e1mico en una pantalla de ese tipo: aqu\u00ed solo tenemos una 16:9. La interfaz y el cursor del mapa vienen de Darner, donde ya se usan. Que la imagen tome sola la forma de la pantalla es nuestro, y no lo hemos visto en una. A lo ancho no hemos visto a\u00fan el minimapa ni las marcas del mundo, ni hemos movido el cursor con el rat\u00f3n.\n- Los puntos azules en una Radeon RX 9000, y el error al arrancar en un PC que lo tuviera.\n- Todo lo que ya estaba sin confirmar en la [3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0): la generaci\u00f3n de fotogramas de DLSS en RTX 40 y 50, las tarjetas Radeon e Intel, y Linux, entre otras cosas.\n- No prometemos ninguna mejora de rendimiento.\n\n### Fallos conocidos\n\n- En Suspect Native con una imagen de 21:9 o 32:9, la franja oscura detr\u00e1s de las pesta\u00f1as del mapa no llega a los lados. Solo es est\u00e9tico.\n- En Suspect Native, con la generaci\u00f3n de fotogramas de FSR, la sombra de los coches puede verse a trozos en movimiento.\n- En tarjetas Intel Arc, Suspect Native puede cerrarse al cargar el mundo. Todav\u00eda no tiene arreglo.\n- En Suspect Native a 3840x2160, el HUD puede parpadear o verse doble con la generaci\u00f3n de fotogramas. Para evitarlo, elige otra resoluci\u00f3n.\n- En Suspect Native, la generaci\u00f3n de fotogramas con FSR a 4K en una tarjeta de 8 GB baja mucho los FPS, y el juego tarda en recuperarse al apagarla. A 1080p va bien.\n- En Suspect Native, con el MFG Unlocker incluido y Streamline, una RTX 40 se queda en 2x; F1 dice qu\u00e9 elegir para m\u00e1s.\n- En Suspect Native, VIrage con sus ajustes de serie puede dar cifras bastante m\u00e1s bajas de lo que ves al jugar. Viene de c\u00f3mo mide el benchmark; no pasa jugando. En Classic no lo hemos notado.\n- En Suspect Classic hay tirones conduciendo muy r\u00e1pido. Pasa igual en la 3.0.0.\n- VIrage con Suspect Classic no arranca si la carpeta de datos de Suspect est\u00e1 dentro de una carpeta llamada mods, plugins o mfg.\n- Series X gasta mucha memoria. En nuestro PC de 16 GB, la prueba de siete pasadas con Classic dej\u00f3 Windows casi sin memoria libre: cierra otros programas.\n- Series X no queda validada sin una pantalla 4K.\n\n### Cr\u00e9ditos\n\nLa interfaz ultrapanor\u00e1mica, el cursor del mapa, lo de los puntos azules y las texturas, y el arreglo del arranque vienen de [Darner](https://git.gtahub.st/TrustNo1/Darner) (GPL-3.0-or-later), de TrustNo1, con el trabajo de LooN, LazyRedCat y sher1y. La interfaz ancha y el mapa siguen a VI-Ultrawide, de outcome (MIT).\n\n### Archivos\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `9c4c07d0c2cb47574168085b9b388922b6c62122b980c21102d109ed7afe662e` |\n| `Suspect-Classic-3.1.0.zip` (el mismo de la 3.1.0) | `d73799c38733a78cdb1904029cbab50679db32313f56635da717a8e3b1265e13` |\n| `Suspect-Native-3.1.1.exe` | `567266d51c7840f20e7dafb0093efcb6652e431d76184525f90258ef6a2e53bd` |\n\nLos dem\u00e1s est\u00e1n en `SHA256SUMS.txt`.\n\nTodo lo dem\u00e1s es como en las [notas de la 3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0) y de la [3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), con sus cr\u00e9ditos.\n",
+          "assets": [
+            "LEEME.txt",
+            "README.txt",
+            "SHA256SUMS.txt",
+            "stable.json",
+            "stable.json.sig",
+            "Suspect-Classic-3.1.0.zip",
+            "Suspect-Launcher.exe",
+            "Suspect-Native-3.1.1-source.zip",
+            "Suspect-Native-3.1.1.exe",
+            "Suspect-v3.1.1-licenses.zip",
+            "Suspect-v3.1.1-source.zip",
+            "VIctory-Suspect-Launcher.exe"
+          ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 49469,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/LEEME.txt",
+              "id": 962369672,
+              "digest": "sha256:13e1343618c057bf0cd5cf237e5e8ba48ce357351cce354681dc6d4ca265d8bf",
+              "updated": "2026-12-29T02:51:50Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 47395,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/README.txt",
+              "id": 962369679,
+              "digest": "sha256:4c22613493bc6a0db349320fa10789427891214676344b9b70063d7b3f08f897",
+              "updated": "2026-12-29T02:51:50Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 962,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/SHA256SUMS.txt",
+              "id": 962369671,
+              "digest": "sha256:25db3bd924489e61800f151fb5e908bf9729292c082458d15d8998bdb0a2f99d",
+              "updated": "2026-12-29T02:51:50Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 5773,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/stable.json",
+              "id": 962369675,
+              "digest": "sha256:8edb014826bf4c254a99b8ccac1e94cc9d95b841ccf513540437105bb3b9dd9a",
+              "updated": "2026-12-29T02:51:50Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/stable.json.sig",
+              "id": 962369673,
+              "digest": "sha256:334c040f0744ab77545e810a31b76d213aa55ecc79a0e0a819596c64316568ae",
+              "updated": "2026-12-29T02:51:50Z"
+            },
+            {
+              "name": "Suspect-Classic-3.1.0.zip",
+              "size": 398858693,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-Classic-3.1.0.zip",
+              "id": 962369727,
+              "digest": "sha256:d73799c38733a78cdb1904029cbab50679db32313f56635da717a8e3b1265e13",
+              "updated": "2026-12-29T02:52:14Z"
+            },
+            {
+              "name": "Suspect-Launcher.exe",
+              "size": 22123520,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-Launcher.exe",
+              "id": 962369736,
+              "digest": "sha256:9c4c07d0c2cb47574168085b9b388922b6c62122b980c21102d109ed7afe662e",
+              "updated": "2026-12-29T02:51:53Z"
+            },
+            {
+              "name": "Suspect-Native-3.1.1-source.zip",
+              "size": 23289507,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-Native-3.1.1-source.zip",
+              "id": 962369733,
+              "digest": "sha256:c04f1baecb13b434520edd7b01aa82ce4f87fc7bf548f980b1f8501468d7287f",
+              "updated": "2026-12-29T02:51:54Z"
+            },
+            {
+              "name": "Suspect-Native-3.1.1.exe",
+              "size": 38525440,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-Native-3.1.1.exe",
+              "id": 962369737,
+              "digest": "sha256:567266d51c7840f20e7dafb0093efcb6652e431d76184525f90258ef6a2e53bd",
+              "updated": "2026-12-29T02:52:10Z"
+            },
+            {
+              "name": "Suspect-v3.1.1-licenses.zip",
+              "size": 587728,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-v3.1.1-licenses.zip",
+              "id": 962369738,
+              "digest": "sha256:41687584d0f219c9b9c707ef2456b50eb17ea7463e06f1c2c5602f38de10ff4b",
+              "updated": "2026-12-29T02:51:51Z"
+            },
+            {
+              "name": "Suspect-v3.1.1-source.zip",
+              "size": 64409875,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/Suspect-v3.1.1-source.zip",
+              "id": 962369813,
+              "digest": "sha256:60918910fe8b271ad4d0fba18ed377d46741bfcde329d4cff80e208d000d673d",
+              "updated": "2026-12-29T02:54:11Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 22123520,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.1.1/VIctory-Suspect-Launcher.exe",
+              "id": 962369970,
+              "digest": "sha256:9c4c07d0c2cb47574168085b9b388922b6c62122b980c21102d109ed7afe662e",
+              "updated": "2026-12-29T02:52:12Z"
+            }
+          ],
+          "date": "2026-12-29T02:54:27Z"
+        },
+        {
           "tag": "v3.1.0",
           "notes": "## v3.1.0 \u00b7 More settings for Suspect Native, VIrage and Suspect Boost\n\nThe launcher, Suspect Classic and Suspect Native, all three at 3.1.0.\n\n### Launcher\n\n- **Suspect Native's options in the launcher** \u2014 With Suspect Native chosen, the Graphics, Display, NVIDIA and Performance pages show and change its options, in the launcher's thirteen languages. Nothing changes by itself.\n- **PS5 Pro profile for Suspect Native** \u2014 One button: DLSS Balanced (FSR without DLSS), 2x frame generation, ray tracing, high shadows and reflections, and the Series X picture. It has no RT Ultra and no hair shadows. It asks first and keeps a copy of your options. With 8 GB and a 4K output, turn frame generation off afterwards (see Known problems).\n- **VIrage in Benchmarks** \u2014 [VIrage](https://github.com/VIrage-bench/VIrage), an open benchmark made by another project (GPL-3.0-or-later), the same for both engines.\n- **Suspect Boost** \u2014 Off by default. Before the game it closes the programs you tick, to free RAM and graphics memory, and can open them again afterwards. **Smart** acts only when memory is short; **Custom** always closes what you tick. It closes them as their X does: a program that asks whether to save stays open, but one that does not ask loses what was unsaved. It never closes Windows, the antivirus or other protected programs.\n- **First page** \u2014 It says Suspect, not the game's name.\n\n### Suspect Native\n\n- **More settings** \u2014 In F1: your own key to open the menu, a frame limit while another window is in front, and the monitor the game opens on. Fog and smoke filter and Water reflections filter, both off until you turn them on.\n- **DLSS model on RTX 20 and 30** \u2014 Model K in Quality and Balanced, if you have not chosen one.\n- **Textures** \u2014 With DLSS or FSR they are read at the detail the game asks for: leaves, buildings and the ground come out sharper than in 3.0.1. Gratings and cloth may shimmer a little in motion. On cards with 8 GB at 3840x2160 surfaces are read one level less fine, to spare memory. For the full detail, choose Auto (DLSS) in F1 > Picture > Texture LOD bias and restart the game.\n- **Card memory** \u2014 Textures that are no longer seen have a limit and do not fill the card.\n- **Pauses** \u2014 Fewer pauses when you go back to places you have already been; new places may still have them. Trees and other things that begin to fade no longer vanish for a few frames. On auto, frame pacing gets to your PC's rate within seconds.\n- **Shadows and light** \u2014 With ray-traced sun shadows above low, trees cast the shadow of their leaves and not of whole squares. Fixes for lamps' ray-traced shadows, dark squares in sunlight, leaves at night and pictures more than 4096 pixels wide.\n- **Frame generation** \u2014 F1 says how it stands and why there is none. With FSR, the car's shadow is no longer drawn twice on the road. Checked with FSR 2x at 1080p on an RTX 3070.\n- **Crashes** \u2014 Fixed: shortly after a teleport, with some shadow options raised, and several that Suspect Classic already guarded against (add-on cars, very full scenes, interiors, menus and more). The mouse works again after you come back to the game, and Windows' Sticky Keys question no longer opens over it.\n\n### Suspect Classic\n\n- **Frame generation** \u2014 With Auto (VRR) it no longer stays at 1x. A generation that is refused no longer holds the frame rate at half. MVFG no longer stops the game for about two seconds the first time it is turned on. The menu says when no generated frame is being shown, when the card gives less than asked, and why your MFG Unlocker was not loaded. Only MVFG and FSR have been checked, in Classic on an RTX 3070.\n- **Weather** \u2014 A fix for the game's clock being taken for stopped (reported by a player; not yet seen working in the game).\n\n### VIrage in Benchmarks\n\n- **Two tests** \u2014 A quick one, a 60-second route (about 1 min 30 s), and the reference one, with VIrage's seven passes, each after a warm-up flight (about 24 min). The PortWatch choice is those same seven passes without the warm-up (about 12 min).\n- **Downloaded when you ask for it** \u2014 It is not inside the launcher. It is 3.5 MB.\n- **The first test is long** \u2014 The cache your engine already has is copied for VIrage (about 5 GB per engine, or as much as yours takes). If you have not played with that engine before, the engine has to get ready first and it takes much longer. **Storage** lets you delete those copies.\n- **Series X is validated only on a 4K screen** \u2014 On a smaller one the test ends, but it is not validated.\n- **Results are not uploaded by themselves** \u2014 **Export to PortWatch** copies the files to a folder; you send them yourself, and PortWatch decides whether it accepts them.\n- It needs DLSS or FSR. The test uses no frame generation and no motion blur, and does not change your settings, mods or saved games.\n\n### How to update\n\n1. Update the launcher. It offers the update by itself, as before.\n2. In **Library \u2192 Versions**, install Suspect Classic 3.1.0 and update Suspect Native to 3.1.0, whichever you use. VIrage needs the engine at 3.1.0.\n3. The first time you open Suspect Native 3.1.0, it prepares part of its programs again. It can take several minutes: leave it open.\n\n### Tested\n\nOn one PC with Windows 11 and an RTX 3070 with 8 GB:\n\n- The quick Series S test from the window, with both engines: completed and validated.\n- The first test of Classic with no VIrage cache: it copied the player's, ended and was validated.\n- The seven passes (PortWatch) from the window, Series S, with both engines: completed and validated. Series X: they end, not validated on a 1080p screen.\n- Reference test (seven passes), Series S, with Suspect Classic: completed, with the profile validated. VIrage's seal shows NON-COMPLIANT only because it could not check frame generation. The Reference test has not been tried with Suspect Native.\n- Options set in the launcher: the 46 settings of the PS5 Pro profile and three others reach Suspect Native when it starts.\n- Installing from nothing, updating from 3.0.1 and going back, with test data: saved games, settings, mods and screenshots stay the same. The download from GitHub can only be checked once it is published.\n\n### Known problems\n\n- Suspect Classic stutters when driving very fast. 3.0.0 does the same.\n- In Suspect Native, some Radeon RX 9000 cards can show a grid of blue dots over sky, fog and dark places. It happens in 3.0.1 and is not fixed. For one player, starting the game again takes them away for a while.\n- Series X takes a lot of memory. On our PC with 16 GB, the seven-pass test with Classic left Windows with almost no free memory: close other programs.\n- Series X is not validated without a 4K screen.\n- In Suspect Native, with the built-in MFG Unlocker and Streamline, an RTX 40 stays at 2x; F1 says what to pick for more.\n- VIrage with Suspect Classic does not start if Suspect's data folder is inside a folder named mods, plugins or mfg.\n- In Suspect Native, FSR frame generation at 4K on a card with 8 GB lowers the frame rate a lot, and the game takes a while to recover once it is off. At 1080p it works well.\n- In Suspect Native, VIrage with its own settings can give figures well below what you see while playing. It comes from how the benchmark measures; it does not happen while playing. We have not seen it in Classic.\n\n### Not confirmed\n\n- DLSS frame generation (RTX 40 and 50), with either engine.\n- Radeon (and Intel) cards.\n- Suspect Boost in a real game session and with everyday programs. With test programs it closed and opened again only what was ticked; if one does not close, the game waits a few seconds (8 at most) and starts anyway. We do not know how much it helps while playing.\n- VIrage on AMD, Intel, RTX 40 and RTX 50 cards. Series X on a 4K screen.\n- The new filters in motion, with smoke or rain.\n- Nothing was tried on Linux.\n- We promise no performance gain.\n\n### Files\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `0a2e3d3b6ce81a790b719a1317ad1b19ab6b88e144b3e3aa94adc921c7050ce3` |\n| `Suspect-Classic-3.1.0.zip` | `d73799c38733a78cdb1904029cbab50679db32313f56635da717a8e3b1265e13` |\n| `Suspect-Native-3.1.0.exe` | `2b36eb771b47fa498ed99799674bdde06953fbe156755de94eacb00a67f106b0` |\n\nThe others are in `SHA256SUMS.txt`.\n\nEverything else is as in the [notes of 3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), with its credits.\n\n---\n\n## v3.1.0 \u00b7 M\u00e1s ajustes para Suspect Native, VIrage y Suspect Boost\n\nEl launcher, Suspect Classic y Suspect Native, los tres en la 3.1.0.\n\n### Launcher\n\n- **Las opciones de Suspect Native, en el launcher** \u2014 Con Suspect Native elegido, las p\u00e1ginas Gr\u00e1ficos, Pantalla, NVIDIA y Rendimiento muestran y cambian sus opciones, en los trece idiomas del launcher. Nada cambia solo.\n- **Perfil PS5 Pro para Suspect Native** \u2014 Un solo bot\u00f3n: DLSS Equilibrado (FSR sin DLSS), generaci\u00f3n de fotogramas 2x, trazado de rayos, sombras y reflejos altos, y la imagen de Series X. No lleva RT Ultra ni sombras del pelo. Pregunta antes y guarda una copia de tus opciones. Con 8 GB y salida 4K, apaga despu\u00e9s la generaci\u00f3n de fotogramas (mira Fallos conocidos).\n- **VIrage en Benchmarks** \u2014 [VIrage](https://github.com/VIrage-bench/VIrage), un benchmark abierto hecho por otro proyecto (GPL-3.0-or-later), el mismo para los dos motores.\n- **Suspect Boost** \u2014 Apagado de serie. Antes del juego cierra los programas que marques, para liberar RAM y memoria gr\u00e1fica, y puede abrirlos otra vez al terminar. **Inteligente** solo act\u00faa si falta memoria; **Personalizado** cierra siempre lo que marques. Cierra como su bot\u00f3n X: un programa que pregunta si guardar se queda abierto, pero uno que no pregunta pierde lo que no hubieras guardado. Nunca cierra Windows, el antivirus ni otros programas protegidos.\n- **Portada** \u2014 Dice Suspect, no el nombre del juego.\n\n### Suspect Native\n\n- **M\u00e1s ajustes** \u2014 En F1: una tecla tuya para abrir el men\u00fa, un l\u00edmite de fotogramas mientras otra ventana est\u00e1 delante y el monitor en el que se abre el juego. Filtro de niebla y humo y Filtro de reflejos del agua, apagados hasta que los actives.\n- **Modelo de DLSS en RTX 20 y 30** \u2014 El modelo K en Calidad y Equilibrado, si no has elegido otro.\n- **Texturas** \u2014 Con DLSS o FSR se leen con el detalle que pide el juego: hojas, edificios y suelo salen m\u00e1s definidos que en la 3.0.1. Las rejas y las telas pueden brillar un poco al moverse. En tarjetas de 8 GB a 3840x2160 las superficies se leen un nivel menos finas, para ahorrar memoria. Si quieres el detalle completo, elige Auto (DLSS) en F1 > Imagen > Sesgo LOD de texturas y reinicia el juego.\n- **Memoria de la tarjeta** \u2014 Las texturas que ya no se ven tienen un l\u00edmite y no llenan la tarjeta.\n- **Parones** \u2014 Menos parones al volver a zonas por las que ya has pasado; en zonas nuevas puede haberlos. Los \u00e1rboles y otras cosas que empiezan a desvanecerse ya no desaparecen unos fotogramas. En autom\u00e1tico, el ritmo de fotogramas llega en segundos a la cadencia de tu PC.\n- **Sombras y luz** \u2014 Con las sombras del sol por trazado de rayos por encima de bajo, los \u00e1rboles dan la sombra de sus hojas y no de cuadrados enteros. Arreglos en las sombras por rayos de las farolas, cuadros oscuros al sol, hojas de noche e im\u00e1genes de m\u00e1s de 4096 p\u00edxeles de ancho.\n- **Generaci\u00f3n de fotogramas** \u2014 F1 dice c\u00f3mo est\u00e1 y por qu\u00e9 no hay. Con FSR, la sombra del coche ya no se dibuja dos veces en la calzada. Comprobada con FSR 2x a 1080p en una RTX 3070.\n- **Cierres** \u2014 Corregidos: poco despu\u00e9s de un teletransporte, con algunas opciones de sombras subidas y varios que Suspect Classic ya evitaba (coches a\u00f1adidos, escenas muy llenas, interiores, men\u00fas y otros). El rat\u00f3n vuelve a funcionar al regresar al juego y la pregunta de las teclas especiales de Windows ya no se abre encima.\n\n### Suspect Classic\n\n- **Generaci\u00f3n de fotogramas** \u2014 Con Auto (VRR) ya no se queda en 1x. Una generaci\u00f3n rechazada ya no deja los fotogramas a la mitad. MVFG ya no para el juego unos dos segundos al encenderla por primera vez. El men\u00fa dice cu\u00e1ndo no se muestra ning\u00fan fotograma generado, cu\u00e1ndo la tarjeta da menos de lo pedido y por qu\u00e9 no se carg\u00f3 tu MFG Unlocker. Solo MVFG y FSR comprobados en Classic en una RTX 3070.\n- **Clima** \u2014 Arreglo para cuando se tomaba por parado el reloj del juego (avisado por un jugador; a\u00fan sin verlo funcionar en el juego).\n\n### VIrage en Benchmarks\n\n- **Dos pruebas** \u2014 Una r\u00e1pida, de una ruta de 60 segundos (cerca de 1 min 30 s), y la de referencia, con las siete pasadas de VIrage, cada una tras un vuelo de calentamiento (unos 24 min). La opci\u00f3n de PortWatch son esas mismas siete pasadas sin calentamiento (unos 12 min).\n- **Se descarga al pedirlo** \u2014 No va dentro del launcher. Son 3,5 MB.\n- **La primera prueba es larga** \u2014 Se copia para VIrage la cach\u00e9 que ya tiene tu motor (unos 5 GB por motor, o lo que ocupe la tuya). Si no has jugado antes con ese motor, el motor tiene que prepararse antes y tarda mucho m\u00e1s. **Almacenamiento** permite borrar esas copias.\n- **Series X solo se valida en una pantalla 4K** \u2014 En una pantalla menor la prueba termina, pero no queda validada.\n- **Los resultados no se suben solos** \u2014 **Exportar a PortWatch** copia los archivos a una carpeta; los env\u00edas t\u00fa, y PortWatch decide si los acepta.\n- Necesita DLSS o FSR. La prueba no usa generaci\u00f3n de fotogramas ni desenfoque de movimiento, y no cambia tus ajustes, mods ni partidas.\n\n### C\u00f3mo actualizar\n\n1. Actualiza el launcher. Te ofrece la actualizaci\u00f3n \u00e9l solo, como antes.\n2. En **Biblioteca \u2192 Versiones**, instala Suspect Classic 3.1.0 y actualiza Suspect Native a la 3.1.0, los que uses. VIrage necesita el motor en la 3.1.0.\n3. La primera vez que abras Suspect Native 3.1.0, prepara otra vez parte de sus programas. Puede tardar varios minutos: d\u00e9jalo abierto.\n\n### Probado\n\nEn un PC con Windows 11 y una RTX 3070 de 8 GB:\n\n- La prueba r\u00e1pida Series S desde la ventana, con los dos motores: completada y validada.\n- La primera prueba de Classic sin cach\u00e9 de VIrage: copi\u00f3 la del jugador, termin\u00f3 y qued\u00f3 validada.\n- Las siete pasadas (PortWatch) desde la ventana, Series S, con los dos motores: completadas y validadas. Series X: terminan, sin validar en una pantalla 1080p.\n- Prueba de Referencia (siete pasadas), Series S, con Suspect Classic: completada y con el perfil validado. El sello de VIrage sale NON-COMPLIANT solo porque no pudo comprobar la generaci\u00f3n de fotogramas. Con Suspect Native no se ha probado la Referencia.\n- Las opciones puestas desde el launcher: los 46 ajustes del perfil PS5 Pro y otros tres sueltos llegan a Suspect Native al arrancar.\n- Instalar de cero, actualizar desde la 3.0.1 y volver atr\u00e1s, con datos de prueba: las partidas, los ajustes, los mods y las capturas siguen igual. La descarga desde GitHub solo se puede comprobar despu\u00e9s de publicar.\n\n### Fallos conocidos\n\n- En Suspect Classic hay tirones conduciendo muy r\u00e1pido. Pasa igual en la 3.0.0.\n- En Suspect Native, con algunas Radeon RX 9000 pueden salir puntos azules en rejilla sobre el cielo, la niebla y las zonas oscuras. Pasa en la 3.0.1 y no est\u00e1 arreglado. A un jugador se le quitan un rato al reiniciar el juego.\n- Series X gasta mucha memoria. En nuestro PC de 16 GB, la prueba de siete pasadas con Classic dej\u00f3 Windows casi sin memoria libre: cierra otros programas.\n- Series X no queda validada sin una pantalla 4K.\n- En Suspect Native, con el MFG Unlocker incluido y Streamline, una RTX 40 se queda en 2x; F1 dice qu\u00e9 elegir para m\u00e1s.\n- VIrage con Suspect Classic no arranca si la carpeta de datos de Suspect est\u00e1 dentro de una carpeta llamada mods, plugins o mfg.\n- En Suspect Native, la generaci\u00f3n de fotogramas con FSR a 4K en una tarjeta de 8 GB baja mucho los FPS, y el juego tarda en recuperarse al apagarla. A 1080p va bien.\n- En Suspect Native, VIrage con sus ajustes de serie puede dar cifras bastante m\u00e1s bajas de lo que ves al jugar. Viene de c\u00f3mo mide el benchmark; no pasa jugando. En Classic no lo hemos notado.\n\n### Sin confirmar\n\n- Generaci\u00f3n de fotogramas de DLSS (RTX 40 y 50), con los dos motores.\n- Tarjetas Radeon (e Intel).\n- Suspect Boost en una partida real y con programas corrientes. Con programas de prueba cerr\u00f3 y volvi\u00f3 a abrir solo lo marcado; si uno no se cierra, el juego espera unos segundos (8 como mucho) y arranca igual. No sabemos cu\u00e1nto ayuda al jugar.\n- VIrage en tarjetas AMD, Intel, RTX 40 y RTX 50. Series X en una pantalla 4K.\n- Los filtros nuevos en movimiento, con humo o lluvia.\n- Nada se ha probado en Linux.\n- No prometemos ninguna mejora de rendimiento.\n\n### Archivos\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `0a2e3d3b6ce81a790b719a1317ad1b19ab6b88e144b3e3aa94adc921c7050ce3` |\n| `Suspect-Classic-3.1.0.zip` | `d73799c38733a78cdb1904029cbab50679db32313f56635da717a8e3b1265e13` |\n| `Suspect-Native-3.1.0.exe` | `2b36eb771b47fa498ed99799674bdde06953fbe156755de94eacb00a67f106b0` |\n\nLos dem\u00e1s est\u00e1n en `SHA256SUMS.txt`.\n\nTodo lo dem\u00e1s es como en las [notas de la 3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), con sus cr\u00e9ditos.\n\n---\n\n## Credits\n\nThis version has work and ideas of other free projects. Thank you to everybody in them.\n\n**New in this version**:\n\n- **[VIrage](https://github.com/VIrage-bench/VIrage)**, by the VIrage & BenchFlight contributors (GPL-3.0-or-later) \u2014 The benchmark. The launcher downloads it when you ask, as its authors publish it.\n- **Darner, after the version Suspect Native is made from** (GPL-3.0-or-later) \u2014 trustno1-coder (room for more objects, scripts that go on, the settings for the monitor), CarpetHead (tree shadows made of leaves), Zenka (texture detail with an upscaler), HungrySharkNet (faster drawing), dude-VIctory-lmao and tikD1337 (memory), and ntsthay (Ray Reconstruction).\n- **[PengVIn](https://seed.radicle.garden/z2K8fticzSEZb5PF9YDFk2GHY3V3b)** (GPL-3.0-or-later) \u2014 Most of the crash guards that are new in Suspect Native; it credits mythical-larp and VIne-xmem. Others are from **Kelvaroq-Resurrectum**, **Polka** by tomk134 and **[Clancy](https://github.com/ka1qux/clancy-larp)** by ka1qux (GPL-3.0-or-later). The pace of the game's scripts with no frame limit is from **Coroq**.\n- **Tequila**, by recompdev, with Ememas07, and **Fidelity**, by 808squigg (GPL-3.0-or-later) \u2014 The limit on textures out of sight, and the lamps' ray-traced shadows.\n- **larp-more-better 0.9.1** and its contributors (GPL-3.0-or-later) \u2014 The sun's shadows by distance and bright reflections; manupa14 (far trees) and LooN (leaves at night).\n- **Whiskey**, by frizzynero, and **NEAT**, by clemthohere (GPL-3.0-or-later) \u2014 The dark squares in sunlight.\n- **Smiiiles** \u2014 The cause of the blur that came and went in VIrage, in our issue 60.\n- **For Radeon cards, off until somebody with one tries them** (GPL-3.0-or-later) \u2014 Hustler-AMD by pyrodonkey, notpyrodonkey and LFreitag; larp-amd by BoogieWoogie23, iceboerg00, Triv89, Lgrme and xSimple-Jack; vodka-rdna by Jason Wong; silverspell03, Sauce, RYUKI and Victory Bogdy. AMD's Anti-Lag 2 SDK (MIT).\n- **Suspect Boost** \u2014 Opening programs again after the game follows OSPDavid's modo-vram (MIT) and Codectory's AutoActions (GPL-3.0).\n\n**Suspect Native** is a modified version of Darner, with our name, icon, look and texts. Everything else in it is theirs:\n\n- **[Darner](https://git.gtahub.st/TrustNo1/Darner)**, by TrustNo1 and its contributors (GPL-3.0-or-later) \u2014 Suspect Native 3.1.0 is a modified version of Darner Native v2026.12.25.01 (commit `b71ed859`). We changed the names and texts that it shows, the look of its windows and menus, its icon, and how it starts from our launcher. We also took the vibration fix of its v2026.12.26.01. It is not a release of Darner's: its authors did not make it and do not answer for it. Its `CREDITS.md` names everybody who wrote it, and credits the fps increase of its native version to mitto#8477.\n- **Hustler**, by CoinTosser (GPL-3.0-or-later) \u2014 The game as a Windows program of its own, which Darner's native version is built on. Below it, **larp** by CNF and **LarpCity** (GPL-3.0-or-later).\n- **VIctory**, by Marvisak and contributors, and its forks (GPL-3.0-or-later), and **VI-Patch**, by ZiZc3.\n- **TrueKeys**, by FiveNine (GPL-3.0-only) \u2014 Keyboard and mouse controls. With it, Kenney's Input Prompts (CC0), ClearW0lf's bindings editor (GPL-3.0-or-later) and letters after DejaVu Sans Bold (Bitstream Vera licence).\n- **Vodka**, by skuza (GPL-3.0-or-later) \u2014 Many parts, among them Frame Warp, adapted there from **tomk134's vodka-fw** (GPL-3.0-or-later), with what **chasmlol**'s reflex2-framewarp-reshade (MIT) showed.\n- **The rain fix of Enlil** (GPL-3.0-or-later), based on **KetcappDev's Universal Rain Fix** (MIT).\n- **DropItLikeItsHot** (GPL-3.0-or-later) \u2014 Shader translator speedups.\n- **SAS CNF LARP LAUNCHER**, by SASKOMANDO (GPL-3.0) \u2014 The camera's turn limit.\n- **ImpulseTriggersVI**, by okone1995 (GPL-3.0) \u2014 Xbox impulse triggers.\n- **worldsmith by worldsmithh** and the worldsmith contributors (WorldSmithTrainerVI, GPL-3.0-or-later) \u2014 The trainer.\n- **Menyoo DX12**, by joeplenty (MIT) \u2014 Online, and the trainer's weapon list.\n- **Meritline**, by SumoNoir (MIT) \u2014 Achievements.\n- BCPack BC2 constants by the Xbox2Windows contributors (MIT), NVIDIA Image Scaling SDK (MIT), AMD D3D12 Memory Allocator (MIT), libdeflate by Eric Biggers (MIT) and Opus by Xiph.Org and others (BSD).\n\nDarner's own `NOTICE.md` has many more names. It is the complete list, and it comes with Suspect Native.\n\n**The launcher and Suspect Classic**:\n\n- **[Polka](https://github.com/polka-port/polka)** (GPL-3.0-or-later) \u2014 How a launcher hands a start to this engine and tells how far it is, which we studied. Its own credits name LarpSandwich Native (MochaMishu) and Clyxly Native (tikD1337).\n- **[Larp More Better v0.9.0 \"Moonshot\"](https://github.com/larp-more-better/larp-more-better)** and its contributors (GPL-3.0-or-later) \u2014 How the launcher tells a card's maker, family and driver, and the two memory fixes of Classic.\n- **[Tequila](https://github.com/recompdev/tequila)**, by recompdev (GPL-3.0-or-later) \u2014 The split lighting, the start that stands still, the texture sharpness, the parachute guard and part of frame generation above 2x.\n- **[Coroq 1.5.1](https://git.gtahub.st/InternalEXE/coroq)**, by the Coroq contributors, a fork of Kelvaroq by the Kelvaroq contributors (GPL-3.0-or-later) \u2014 The motion for frame generation on RTX 40 and 50, the lights under DLSS 5, the late frame data, Sticky Keys, the memory that is asked for again and three fixes of the launcher.\n- **[Polka](https://github.com/tomk134/polka)**, by tomk134 (GPL-3.0-or-later) \u2014 The guard for the crash on the title screen and the progress bar that goes by the work.\n- **[larp-more-better](https://github.com/larp-more-better/larp-more-better)** and its contributors (GPL-3.0-or-later) \u2014 The engine Classic is based on. From its pull requests: voiceovarian1-max and mattebad (779), brunofgmag (766 and 769), duykamke (822), davemathews12 (791, 792 and 796) and Amelo32, who found the cause of the frame pacing fault.\n- **VODKA**, by skuzadev and its contributors (GPL-3.0-or-later) \u2014 The split lighting, with the work of @uttogg and recompdev, and the rule for the Reflex sleep.\n\nThe work of earlier versions keeps its credits: Kelvaroq-Resurrectum, Fidelity by 808squigg, PengVIn, larp-frontier by CuddlyBlanket, LarpCity, Darner, Jaxe, larp-huang, RenoDX and openNR by clshortfuse, and VI-Ultrawide by outcome.\n\nGPL-3.0-or-later \u00b7 Suspect Native is a modified version of Darner Native v2026.12.25.01 by TrustNo1 and its contributors, and its source is in this release as `Suspect-Native-3.1.0-source.zip` \u00b7 All the credits are in [the engine's NOTICE.md](https://github.com/DKSus17/Suspect/blob/v3.1.0/engine/NOTICE.md) and [the launcher's](https://github.com/DKSus17/Suspect/blob/v3.1.0/launcher/NOTICE.md)\n\nNVIDIA's files in the engine are not under the GPL: they are under NVIDIA's own licences, which come with them. The licences of everything are in the licences ZIP of this release.\n\nSuspect is not affiliated with, sponsored or endorsed by NVIDIA, AMD, Intel, Microsoft, Rockstar Games or Take-Two, nor by these projects.\n\n[Release notes](https://github.com/DKSus17/Suspect/blob/v3.1.0/docs/v3.1.0/release/notes.md) \u00b7 [Notas de la versi\u00f3n](https://github.com/DKSus17/Suspect/blob/v3.1.0/docs/v3.1.0/release/notas.md)\n",
           "assets": [
@@ -4161,6 +4309,16 @@
     }
   },
   "events": [
+    {
+      "port": "Mandy",
+      "text": "New release v2.2.4",
+      "time": "2026-12-29T03:31:04.871589+00:00"
+    },
+    {
+      "port": "Suspect",
+      "text": "New release v3.1.1",
+      "time": "2026-12-29T03:31:04.871589+00:00"
+    },
     {
       "port": "Tequila",
       "text": "New release v0.8.2",
