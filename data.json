@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T20:32:40.534398+00:00",
+  "checked": "2026-12-29T21:20:24.597841+00:00",
   "ranking": {
     "rows": [
       {
@@ -11,6 +11,20 @@
         "render": 0.95,
         "vramGb": 12.5,
         "ramGb": 9,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "Suspect",
+        "score": 97,
+        "testers": 115,
+        "fps": 29.8,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -31,23 +45,9 @@
         }
       },
       {
-        "name": "Suspect",
-        "score": 96.7,
-        "testers": 112,
-        "fps": 29.6,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 10,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 193,
+        "testers": 196,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -102,9 +102,9 @@
       },
       {
         "name": "mandy",
-        "score": 93.4,
-        "testers": 30,
-        "fps": 28.5,
+        "score": 92.8,
+        "testers": 31,
+        "fps": 28,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11.6,
@@ -116,11 +116,11 @@
       },
       {
         "name": "clancy-larp",
-        "score": 92.1,
-        "testers": 60,
-        "fps": 26.5,
+        "score": 91.8,
+        "testers": 61,
+        "fps": 26,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.9,
         "vramGb": 10,
         "ramGb": 10,
         "playable": true,
@@ -131,13 +131,13 @@
     ],
     "previousRanks": {
       "larpmorebetter": 1,
-      "vodkacontinued": 2,
-      "suspect": 3,
+      "suspect": 2,
+      "vodkacontinued": 3,
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T20:22:31.332Z",
-    "checked": "2026-12-29T20:32:40.534398+00:00",
+    "updated": "2026-12-29T21:07:21.369Z",
+    "checked": "2026-12-29T21:20:24.597841+00:00",
     "status": "ok"
   },
   "ports": {
