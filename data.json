@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-29T18:55:58.978460+00:00",
+  "checked": "2026-12-29T19:49:56.416080+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 282,
+        "testers": 283,
         "fps": 39,
         "rt": "on",
         "render": 0.95,
@@ -19,8 +19,8 @@
       {
         "name": "larp-more-better",
         "score": 96.9,
-        "testers": 239,
-        "fps": 30.7,
+        "testers": 240,
+        "fps": 30.5,
         "rt": "on",
         "render": 0.91,
         "vramGb": 10.1,
@@ -47,7 +47,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 190,
+        "testers": 191,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -75,7 +75,7 @@
       {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 165,
+        "testers": 163,
         "fps": 32.2,
         "rt": "on",
         "render": 0.88,
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T18:52:31.143Z",
-    "checked": "2026-12-29T18:55:58.978460+00:00",
+    "updated": "2026-12-29T19:37:31.957Z",
+    "checked": "2026-12-29T19:49:56.416080+00:00",
     "status": "ok"
   },
   "ports": {
