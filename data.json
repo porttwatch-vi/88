@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T23:56:40.228047+00:00",
+  "checked": "2026-12-30T00:56:21.308542+00:00",
   "ranking": {
     "rows": [
       {
@@ -17,14 +17,14 @@
         }
       },
       {
-        "name": "larp-more-better",
-        "score": 96.9,
-        "testers": 243,
-        "fps": 30.3,
+        "name": "Suspect",
+        "score": 97.1,
+        "testers": 120,
+        "fps": 29.6,
         "rt": "on",
-        "render": 0.91,
-        "vramGb": 10.1,
-        "ramGb": 10,
+        "render": 0.93,
+        "vramGb": 9.6,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -37,8 +37,22 @@
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 11,
+        "vramGb": 10.5,
         "ramGb": 13,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "larp-more-better",
+        "score": 96.5,
+        "testers": 244,
+        "fps": 30.9,
+        "rt": "on",
+        "render": 0.9,
+        "vramGb": 10.1,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -47,7 +61,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 201,
+        "testers": 200,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -59,24 +73,10 @@
         }
       },
       {
-        "name": "Suspect",
-        "score": 96,
-        "testers": 118,
-        "fps": 29,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 9.7,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 152,
-        "fps": 31.5,
+        "testers": 147,
+        "fps": 30.6,
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
@@ -88,13 +88,27 @@
       },
       {
         "name": "coroq",
-        "score": 94.3,
+        "score": 94.6,
         "testers": 85,
         "fps": 28.7,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 12,
-        "ramGb": 10,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "clancy-larp",
+        "score": 91,
+        "testers": 64,
+        "fps": 26.5,
+        "rt": "on",
+        "render": 0.86,
+        "vramGb": 10.2,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -107,22 +121,8 @@
         "fps": 26.5,
         "rt": "on",
         "render": 0.86,
-        "vramGb": 10.7,
+        "vramGb": 10.5,
         "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "clancy-larp",
-        "score": 90.8,
-        "testers": 63,
-        "fps": 26,
-        "rt": "on",
-        "render": 0.87,
-        "vramGb": 10,
-        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "darner": 1,
-      "larpmorebetter": 2,
+      "larpmorebetter": 1,
+      "darner": 2,
       "vodkacontinued": 3,
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-29T23:52:31.770Z",
-    "checked": "2026-12-29T23:56:40.228047+00:00",
+    "updated": "2026-12-30T00:52:31.611Z",
+    "checked": "2026-12-30T00:56:21.308542+00:00",
     "status": "ok"
   },
   "ports": {
@@ -642,6 +642,60 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.2.5",
+          "notes": "**The first start after the update prepares some shaders again, once.** It can take several minutes, more in Native. Let it finish before you play.\n\n**Crashes and starts**\n- Handhelds and PCs whose graphics are part of the processor: the game starts again\n- A loading screen that never ended when the PC was short of RAM now ends\n- A crash caused by one of the game's scripts is gone\n- Arc B570 and B580: work is handed to the card in shorter pieces, in both engines. This is meant for the games that ended with a lost card. We have not been able to try it on every Arc card, so please tell us how it goes\n- Radeon in Native: more guards against a lost card, most of them the ones Stable already had: in ray tracing, and in shaders that could crash AMD's driver on the way into the world on RX 7000 and 9000. We have no Radeon to try them on, so please tell us how it goes\n- PCs without Resizable BAR in Native: some data for the scenery could stay behind and never reach the card. It gets there now\n- Native: when the card is lost while shaders are prepared before play, the rest is prepared after all, instead of each one being a stutter in play\n- When a graphics card is lost, the first report now names the shader the card was at, on every card and in both engines. Please send it: it is what we need to fix the rest\n- Radeon in Native: textures and scenery data are copied to the card without the step that could stop AMD's driver, also on PCs without Resizable BAR\n- Stable: the game no longer ends when it has 40,000 named things at once. There is room for 60,000, as in Native\n- RTX 50 in Native: no more dark blocks in the sky\n- RX 7000: over 3,000 more shaders no longer ask the card the same question in a loop\n- Four places where the game could stop are fixed, in both engines: too many doors, a vehicle or an object whose model was gone, a full list, and too many sound effects\n\n**Picture**\n- Skin and beards keep their detail with Ray Reconstruction (Native)\n- Without ray tracing, the phone's screen can be read by day, in both engines. In Native the sun's shadows also reach 160 metres, not 40\n- Radeon RX 9000 in Native: the grid of blue dots in rain and fog is taken out. We have no RX 9000 to try it on, so please tell us how it goes\n- Trees stay in place at high and ultra\n- Far water and roads are finer, and cracks in car windows are drawn as they should be\n- With raw reflections on, floors and other dull surfaces no longer look grainy, in both engines\n- Native: props seen in windows and mirrors no longer turn black for a moment\n- Trees in windows and other sharp reflections look like trees, not blocks, in both engines\n- Two props are no longer seen through from far away\n- The lighting is worked out afresh after you change a graphics setting\n- **Ultrawide:** the HUD, menus, films, scopes and mini-games keep the place and shape they have at 16:9, in both engines. To have the HUD at the edges again, change \"HUD placement\" in F1\n- DLSS starts at Quality in both engines. Your own choice stays\n- Native: DLSS's model on Auto now follows the quality and the card, as in Stable: K, and on RTX 40 and 50 M at Performance and L at Ultra Performance\n- Textures near you are sharper, and reflections, far trees and hair are closer to the console's\n- Native can draw 3840x1080\n- A correction to our 2.2.4 notes: in Native, reflections in some double glass can still jump. That fix never took effect. It is planned for the next version\n\n**Mods**\n- Mods find the game's folder and their own files in both engines. Many that did nothing in Native should now work\n- The launcher's benchmark is VIrage 1.0.0. Older results stay in your history, but they are not compared with new ones, because VIrage now measures differently\n- A finished benchmark can be saved for a PortWatch test report: open its details, then \"Save for PortWatch\". PortWatch wants at least a minute, a 4K output and the upscaler on Quality\n- VISE is in the launcher's list of mods, and mods made for it are put where it looks for them\n\n**Speed and memory**\n- Radeon in Stable: 42 MB less of the card's memory\n- Stable, on a card of 12 GB or more: the game may sharpen more textures in one frame while the card has room, twice as many, four times from 16 GB. Their arrival is spread over frames\n- Native, on a full card: pictures nobody uses any more leave the card first\n- Large buffers: only what changed is copied to the card\n- The video memory limit now counts the whole card, and a large card held to a limit streams like a card of that size. At 4K as a Series X, a limit of 8 GB is still not kept: the picture alone needs more than that leaves. A lower resolution is what helps\n- Native: fewer stops, and less work for the card\n- On our laptop with an RTX 4070 of 8 GB, at 1440p with ray tracing: Native went from 28.7 to 35.4 FPS on the same route, after a warm-up run. Stable keeps its FPS, with 370 MB less of the card's memory and fewer long frames\n\n**Settings**\n- \"Texture detail\" lowered now also counts for the textures nearest to you, in both engines\n- A frame rate cap for all the frames shown, generated ones too\n- Mute in background: the game is silent while another window is in front\n- Stable: a pad and the keyboard and mouse can be used at the same time\n- Changing one aircraft key in F1 leaves the others as they are\n- Radeon RX 9000: AMD's FSR Ray Regeneration, experimental and off until you turn it on\n- Launcher: \"Ray tracing\" in Settings, Image. It is on by itself, and it is the same choice as in F1\n- Native: once everything is prepared, pipelines no version uses any more are removed. They used to pile up on the drive\n- F3 says more: the engine and its version, the longest frame of the last minute, what the video memory is used for, how many pipelines are ready, and \"PS5 Pro\" beside the Series X when that preset is on\n- Native: DLSS frame generation can be turned on in F1 without restarting, on an RTX 20 or 30 with MFG Unlocker, or where Streamline is chosen by hand\n- The guide has the right keys for flying, for each engine\n- Native: the `1` key opens the phone, as in Stable\n- Changing a key in Native no longer turns keyboard driving off in Stable\n- If the keyboard no longer drives in Stable after a key was changed in Native 2.2.2 to 2.2.4, turn Keyboard driving on again in F1\n- Native: a rare case where a save could wait forever is fixed\n- Native: a damaged sound can no longer stop the sound decoder for good\n- Native: leaving the performance mode no longer touches an option fixed from outside F1\n- After you change keys, the keys shown on the screen follow at the next start of the game\n- Native: the F1 rows that did nothing are gone, and the launcher says where this engine stands today\n- F3 shows the latency in Native, and in Stable without Streamline, on NVIDIA cards\n- F4: \"Refuel\" for the vehicle you are in, and your favourites are kept\n- One button resets every tab of F1\n- Native: Create on a PlayStation pad opens the map, and the pad Steam makes is recognised\n\n**Launcher**\n- A crash caused by files damaged in the PC's memory is told as that\n- Arc cards: a warning when Resizable BAR is off\n- A check of Windows' Game Mode, and a word on RivaTuner when it was running at a crash\n\n**Mac (first version, Apple silicon)**\n**24 GB of memory or more is recommended.** In our tests the game took about 18 GB. It has been tried on two Macs so far: an M4 Max with 36 GB, and a MacBook Air M3 with 16 GB, where the game starts but is too slow to play: 8 to 15 fps.\n- On a 16 GB Mac, turning ray tracing off frees memory: in the launcher, Settings, Image. It stays too slow on that M3\n- Download `Mandy.pkg` below and open it: it puts Mandy into the Applications folder of your home folder, no password needed\n- From then on the launcher updates itself, as on Windows\n- The first time, macOS blocks the installer, because Mandy is not signed by Apple. Open System Settings, Privacy & Security, then click \"Open Anyway\"\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.5.\n",
+          "assets": [
+            "Mandy.exe",
+            "Mandy.pkg",
+            "SHA256SUMS.txt",
+            "mandy-linux64.tar.gz",
+            "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 25907712,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.5/Mandy.exe",
+              "id": 37,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Mandy.pkg",
+              "size": 87085252,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.5/Mandy.pkg",
+              "id": 41,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 245,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.5/SHA256SUMS.txt",
+              "id": 40,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-linux64.tar.gz",
+              "size": 63102502,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.5/mandy-linux64.tar.gz",
+              "id": 39,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 99585885,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.5/mandy-win64.zip",
+              "id": 38,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-30T00:42:40Z"
+        },
         {
           "tag": "v2.2.4",
           "notes": "**The first start after the update prepares the shaders again, once.** Both engines have better ones. With Stable that is a few minutes: the shaders are translated again, and what 2.2.3 compiled should be used again. With Native it is longer, as most of it is compiled again. Let it finish before you play\n\n**Less delay with a frame rate limit (NVIDIA cards, both engines)**\n- With a limit that your PC holds, finished frames waited and grew old. The limit now waits before the game reads your input: 69 ms in Native, not 121, and 109 ms in Stable, not 122 (limit of 24 FPS on our laptop)\n\n**Dark specks at night (both engines)**\n- Fewer dark specks on roads and clothes under lamps and headlights with DLSS model K. Mandy now tells DLSS how bright the scene really is, and pictures by day stay as they were\n\n**Native engine: memory of the graphics card (cards of 8 GB most of all)**\n- On our 8 GB laptop card, the same drive was over the card's memory 32% of the time in 2.2.3, and 2% now. On average the game holds 6.3 GB of the card, not 6.7\n- Much less is held in reserve: ray tracing builds, empty room between buffers, and pictures nobody uses\n- When the card is far too full, the game shows a little less detail far away instead of running from the PC's memory\n- What other programs and frame generation hold of the card is counted\n- Cards without Resizable BAR: what the card reads in every frame now lies in its own memory, and far less is copied back and forth\n- Graphics built into the processor are no longer taken for a card with 128 MB or 1 GB\n\n**Native engine: speed**\n- Preparing what is drawn takes about a third less processor time (our bench)\n- Fewer long frames while you drive: a long job now starts early wherever it stands in the frame. Over our route, 4 frames took more than 0.05 s, not 22 (our laptop, one run each)\n- Longest jobs first, and every job counts for a whole thread. On processors with 12 threads or fewer, idle threads leave the others alone\n- Processors with 12 threads and more: part of the lighting's work has a thread of its own, as in Stable. Recording a frame took 14.7 ms and not 16.2 on our laptop\n- NVIDIA cards: shaders hand less on from one step to the next, as in Stable. This takes about 500 MB more on the disk\n- The game's own busiest functions run in shorter versions, in both engines\n- Fewer stutters: a check that took up to 0.1 s every five seconds is gone, and what earlier games drew with is made first\n- Freezes when the PC's memory ran short: all the textures kept there were thrown away at once, then read again. They now go little by little. The longest frame on our test route went from 0.37 s in 2.2.3 to 0.06 s\n- Entering the world: the hundreds of pictures it needs at once are made while the game loads, from the second start on\n- Intel processors: an instruction they do not have ran as an error each time. It now runs a thousand times faster\n\n**Native engine: fixes**\n- At night the light of street lamps no longer goes out by halves, and no more black pieces on the road (seen and checked on an RTX 3090)\n- \"PS5 Pro\" in the launcher now does something here, and Stable's advanced options count too\n- At night without ray tracing: lamps stay on, and the phone's screen is no longer black\n- 4K with frame generation: the interface no longer bends\n- Double glass no longer jumps, and no more dotted dark lines on glass\n- An ultrawide screen has the counter in its corner\n- Leaving the pause menu no longer ends the game\n- A search that never ended froze the game for 30 seconds and then closed it. It ends now\n\n**Keys (both engines)**\n- The ready-made keys follow your keyboard: you move with Z Q S D on an AZERTY keyboard, and QWERTZ and others get the same places under the fingers. Keys you set yourself stay as they are\n- F1 > Keys takes the left and right click like any other key: give them to another control, or swap shooting and aiming\n\n**AMD and Intel**\n- Many of Stable's protections for these cards now exist in Native\n- Arc B570 and B580: shadow maps in Native are made the way Stable does it, and a shader that ended the game no longer does\n- Arc: the driver's compiles in the background leave the game's processors alone\n- RX 6000: a lighting program that could lose the card is fixed. Radeons built into recent processors get the RX 7000 protections\n- Intel Arc: some games still end with a lost card. We are on it, and the reports now say more\n\n**Shader preparation**\n- \"Compile only\" prepares the engine you chose. Before, it always prepared Stable\n- If a tool such as OptiScaler is installed as `d3d12.dll`, it no longer loads into every process that prepares shaders. It had filled the memory of a player's PC with 32 GB\n- A shader compile that takes more and more memory is ended, and the rest goes on\n\n**Stable**\n- Ray tracing off: the phone's screen is no longer black\n- Cards without ray tracing: no more stop as the world comes in\n- Frame generation (MVFG) at a low frame rate: posts and thin things no longer vanish\n- A game that ended on some deadly hits goes on\n\n**Launcher**\n- F1 > Recommended: \"Measure\" tries settings in your own game and can be undone\n- A processor that cannot run the game is told so, and Intel's 13th and 14th generation with old microcode too\n- PC Setup warns when Windows was started with `useplatformtick`, a \"tweak\" that leaves gaps in the sound. A player found this one, thank you\n- A report written by hand carries the log of what you did last\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. To play online, everyone needs 2.2.4.\n",
@@ -1894,6 +1948,42 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v1.0.4",
+          "notes": "New since 1.0.3: fixes for broken clothes and missing shadows, HUD size for wide screens, new graphics options, and a refined launcher that updates itself.\r\n\r\nIt is for PCs with a GeForce RTX card. You need your own, legally obtained copy of the game: the Xbox Series version, build 1.0.2.1. Nothing of the game comes with this.\r\n\r\n**On this page:** [Fixed](#fixed) \u00b7 [New](#new) \u00b7 [Update](#update-from-1-0-1-1-0-2-or-1-0-3) \u00b7 [New install](#new-install) \u00b7 [Which file do I need?](#which-file-do-i-need) \u00b7 [Known problems](#known-problems)\r\n\r\n**After this update the shaders are made anew once.** Open **Get Ready** and press **Start**. That takes about 15 minutes, and the next start of the game prepares some more for your card.\r\n\r\n## Fixed\r\n\r\nWe no longer saw these faults after the fixes. If you still see one, please tell us.\r\n\r\n### Picture and motion\r\n\r\n- **Clothes stretched into large black shapes,** and clothes, car paint or lamps in wrong or changing colours.\r\n- **Shadows of lamps and headlights** that flicker or are missing for a whole session.\r\n- **Whole lamps going dark** for single frames.\r\n- **Uneven motion at high frame rates.** Up to four of ten frames could show the picture before once more.\r\n- **Slow pictures after opening the map or a menu** with frame generation on.\r\n- **White or coloured flashes on water** at night with Ray Reconstruction.\r\n- **Reflections in windows and glass doors** that had dotted lines, kept shimmering or jumped to the side.\r\n- **A second car and a second shadow** behind yours with AMD's frame generation.\r\n- **Blurry textures with an upscaler:** they are chosen for the size of the finished picture again.\r\n- **Crashes and hangs:** at 4096 points wide or more with the highest settings, with ray tracing, and with DLSS 5 on older cards together with 3x or 4x frame generation.\r\n- **Freezing or closing by itself** while the game writes textures to a slow drive.\r\n- **Lit windows of distant buildings** that were missing.\r\n- **Things that went missing after many hours** of play.\r\n- **Short stops while playing:** shaders the game needs are made earlier.\r\n- **Some starts that were 2 to 4 fps slower** than others until the next one.\r\n- **Path traced light** now really runs together with Ray Reconstruction, and no longer boils on fine things such as railings.\r\n\r\n### Calmer picture, on from the start\r\n\r\n- **Fog and smoke** without the fine grain in them.\r\n- **Weather** that changes by itself again and fits the season. This fix by sov87 is now on from the start.\r\n- **Water reflections** that do not shimmer. (With Ray Reconstruction on, that does the same.)\r\n- **Indirect light** that no longer comes and goes on shelves and other small things. It can leave a little light behind fast cars.\r\n- **No dark outline** on the road behind cars and people.\r\n\r\nEach has a switch under **Experimental / New** or in F10.\r\n\r\n### Card memory\r\n\r\n- The memory figure on the performance panel no longer counts the graphics card's memory too.\r\n- What Windows moved out of your card's memory comes back.\r\n- Textures nobody sees any more keep at most 4 GB by themselves. **Texture cache** has sizes from 1 to 16 GB.\r\n\r\n## New\r\n\r\n### Refined Launcher\r\n\r\n- **Automatic updates.** It tells you when a new version is out and installs it on one press. It can go back to an older one too, down to 1.0.4.\r\n- **A new look:** clear blue glass. The colourful one from before is still there as **Psychedelic**.\r\n- **Checks before Play,** so you know what to fix before the game starts.\r\n- **6 GB Starting Point:** a new graphics preset for cards whose 6 GB often overflow.\r\n\r\n### F9 and F10\r\n\r\n- Clear, slightly frosted glass. F9 also shows how much video memory Windows and other programs use.\r\n\r\n### Screens and keys\r\n\r\n- **HUD size** for wide screens, from 80 to 195 %.\r\n- **Two more resolutions:** 3840x1200 and 3840x1080.\r\n- **Choose the monitor** the game is on.\r\n- **Your own key** for the settings menu, beside F10.\r\n\r\n### Graphics\r\n\r\nThese are off until you turn them on, because they cost speed or are a matter of taste. You find them in the launcher under **Experimental / New** and in F10.\r\n\r\n- **Steady shadows:** the sun's shadows never drop to half size, and lamps keep sharp shadows farther away. Costs card memory.\r\n- **Reflections of distant traffic,** how far cars keep their detail, and how yellow the picture is.\r\n- **DLSS 5:** three styles, more sizes, and how strongly it changes detail, light and skin.\r\n- **HDR:** RenoDX's PsychoV-17 as a third tone mapper, and 1700 nits as a peak.\r\n- **Keep textures in PC memory,** for cards with 8 GB in a PC with 32 GB or more, up to 16 GB of it.\r\n- **One chiplet for the game,** for AMD processors with two halves.\r\n\r\n`CHANGELOG.md` in the download lists every change.\r\n\r\n## Update from 1.0.1, 1.0.2 or 1.0.3\r\n\r\nThis one is still by hand. From 1.0.4 on the launcher does it.\r\n\r\n1. Close the game and the launcher.\r\n2. Unpack `Anachronic-1.0.4.zip`, copy everything out of the new `Anachronic-1.0.4` folder into your old folder, and replace the files. Your saves, settings and mods stay.\r\n3. Open **Get Ready** and press **Start** once. Let it finish, also what the next start of the game prepares.\r\n\r\n## New install\r\n\r\n1. Unpack `Anachronic-1.0.4.zip` into a **new folder** with about 25 GB free. Not over 1.0.0 and not into the game's folder.\r\n2. Start `Anachronic.exe`. The files are not signed, so Windows may warn about an unknown app.\r\n3. Open **Get Ready**, choose your game's folder, read and accept the licences, and press **Start**. That takes about 15 minutes, once.\r\n4. Press **Play**. The first time, the game opens, you start the story, and when the world begins to load it **closes by itself**. That is meant to happen. Then a window prepares everything for your card: about 10 minutes on a fast processor, up to an hour on a slow one. After that the game opens again.\r\n\r\nYou need a new NVIDIA driver and Windows 11 24H2 or later. Turn Resizable BAR on if your PC has it: the game is faster with it.\r\n\r\n## Which file do I need?\r\n\r\n| File | For whom |\r\n|---|---|\r\n| `Anachronic-1.0.4.zip` | **Everybody.** This is the only one you need. |\r\n| `Anachronic-1.0.4-source.zip` | Developers |\r\n| `SHA256SUMS.txt` | Checksums. The launcher uses them to check updates. |\r\n\r\n## Known problems\r\n\r\n- The new options have been tried on few PCs. If something looks wrong, set it back to Default.\r\n- Frame generation needs a lot of card memory. With 8 GB it can make things slower until the next start, most of all with the best sun shadows.\r\n- FSR and XeSS have to be downloaded under **Runtimes** before you choose them. Their frame generation only works while an upscaler is on.\r\n- At the first start Windows may ask once for an administrator's yes: it gives the NVIDIA driver more room for the game's shaders. You can say no.\r\n- At some wide resolutions not every HUD size has room. The game takes the nearest.\r\n\r\n## If something is wrong\r\n\r\nClose the game and open **Send Feedback** in the launcher. Nothing is sent by itself. Post the text and the zip file on our [Fluxer server](https://fluxer.gg/FYBn33EA), or open an issue here.\r\n\r\n## Source and credits\r\n\r\nThe source is in `Anachronic-1.0.4-source.zip`.\r\n\r\nBased on Hustler by CoinTosser, which stands on VODKA by skuza and contributors and on larp. Big thanks to **MotherOfAllEvil**, who sent us ten patches and the DLSS 5 options. New in this version are also parts after Darner, Tequila by recompdev, Beer, Fidelity, PengVIn, Macko and Praisser (reflections in glass), and the tone mapper of RenoDX. `CREDITS.md` in the download names everybody. License: GPL-3.0-or-later. Not made or supported by the teams named here, the makers of the game, Microsoft, NVIDIA, AMD or Intel.\r\n",
+          "assets": [
+            "Anachronic-1.0.4-source.zip",
+            "Anachronic-1.0.4.zip",
+            "SHA256SUMS.txt"
+          ],
+          "files": [
+            {
+              "name": "Anachronic-1.0.4-source.zip",
+              "size": 44532612,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.4/Anachronic-1.0.4-source.zip",
+              "id": 27270,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Anachronic-1.0.4.zip",
+              "size": 17996430,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.4/Anachronic-1.0.4.zip",
+              "id": 27268,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 181,
+              "url": "https://git.gtahub.st/LITH/anachronic/releases/download/v1.0.4/SHA256SUMS.txt",
+              "id": 27258,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-30T00:54:44Z"
+        },
         {
           "tag": "v1.0.3",
           "notes": "# Anachronic 1.0.3\r\n\r\nNew since 1.0.2: controller settings, more graphics options, a sorted F10 menu, and a fix for the crash when you change shadow quality.\r\n\r\nIt is for PCs with a GeForce RTX card. You need your own, legally obtained copy of the game: the Xbox Series version, build 1.0.2.1. Nothing of the game comes with this.\r\n\r\n**On this page:** [New](#new) \u00b7 [Fixed](#fixed) \u00b7 [Under the hood](#under-the-hood) \u00b7 [Speed](#speed) \u00b7 [Update](#update-from-1-0-1-or-1-0-2) \u00b7 [New install](#new-install) \u00b7 [Which file do I need?](#which-file-do-i-need) \u00b7 [Known problems](#known-problems)\r\n\r\n## New\r\n\r\n### Controllers\r\n\r\n- **Change every button**, separately for on foot, driving, flying and boats.\r\n- **Sticks:** sensitivity and response curve.\r\n- **DualSense:** strength of vibration, haptics and triggers, the light bar, and what swipes on the touchpad press. The back buttons of a DualSense Edge can be set too.\r\n\r\n### Graphics\r\n\r\nAll of these are off until you turn them on.\r\n\r\n- **Path traced light.** Rays from every pixel light the scene, in place of the game's light probes. Shadows and reflections stay the game's own ray tracing. It needs Ray Reconstruction and costs a lot of speed.\r\n- **DLSS 5.** NVIDIA's neural rendering goes over the finished picture. It is for RTX 50 cards with driver 610.88 or newer. RTX 20, 30 and 40 can use a version made by the community, which is slow on these cards. Download it under **Runtimes** first.\r\n- **Sharpening** after DLSS or Ray Reconstruction, with RCAS or CAS.\r\n- **Full-detail reflections:** a ray for every pixel, without Ray Reconstruction too.\r\n- **Weather fix:** the weather changes by itself and fits the season.\r\n\r\n### Smoothness\r\n\r\n- **Reflex 2 Frame Warp** turns each picture to where you aim right before it is shown. It rests while frame generation is on. Download it under **Runtimes** first.\r\n- **Your own frame-rate cap,** from 20 to 360.\r\n- **Even frame starts,** for smoother pacing when your graphics card is the slower part.\r\n- **Ready files** keeps unpacked game files on your disk. At night in a busy street we saw about half as many long frames. By day there was no difference.\r\n\r\n### Camera and controls\r\n\r\n- **Wider views** on foot and in vehicles.\r\n- **The mouse wheel zooms** through scopes and binoculars.\r\n- **First person** can be on another key than F7.\r\n- **Exit Game** is in the pause menu, on its Game page.\r\n- **TrueKeys by FiveNine:** if you have it installed, the game uses it for keyboard and mouse.\r\n\r\n### F9 and F10\r\n\r\n- **F10 is sorted into seven pages** with headings: Graphics, Display, Controls, Key bindings, Controller, DualSense and Advanced.\r\n- **Both open and react at once.**\r\n\r\n### Launcher\r\n\r\n- **The renderer of 1.0.0 is back as a choice,** with the new F9 and F10. It uses the same saves and has its own settings. You find it under **Experimental / New**.\r\n- **Themes,** one of them black and white. All animations can be turned off.\r\n- **Stop game:** Play turns into it while the game runs.\r\n- **8 GB Smooth,** a new preset with half as many people and cars and no Ray Reconstruction.\r\n- **Cleaner picture from the start:** every graphics preset now turns off motion blur, depth of field, vignettes, dark screen edges and heat haze, and new installations start without them. You can turn each one on again in F10.\r\n- **Experimental / New** has every new setting in one place.\r\n\r\n### Texture packs (optional)\r\n\r\nThe launcher can make a second copy of the game's textures that your graphics card unpacks by itself. The packs take about 60 GB, and 75 GB have to be free while they are made. **You do not need them:** on our PC the frame rate stayed about the same.\r\n\r\n## Fixed\r\n\r\n- **The game crashed at random after changing the shadow quality in F10.** 1.0.2 has this fault too.\r\n- **The game could freeze in the first minutes** on PCs where Windows Developer Mode is on. We closed the likely cause. 1.0.1 and 1.0.2 have this too: turn off **Stop the driver's background work** in the launcher's Settings there.\r\n- **A frame-rate cap raised from 30** counts at once, without a restart.\r\n- **Hair no longer glows** when the sun is behind it.\r\n- **Pictures that mods show in phone apps** no longer stay on the first one.\r\n- **\"No low addresses are to be had\" at the start:** we changed what probably causes it. If you still see it, please send a report.\r\n\r\n## Under the hood\r\n\r\n- **Less card memory for buffers,** and a setting for how much old textures may hold (**Texture cache**).\r\n- **F9 costs less** while it is open.\r\n\r\n`CHANGELOG.md` in the download lists every change.\r\n\r\n## Speed\r\n\r\nDo not expect more frames per second from this update alone. The new graphics options cost speed when you turn them on, so try one at a time.\r\n\r\n## Update from 1.0.1 or 1.0.2\r\n\r\n1. Close the game and the launcher.\r\n2. Unpack `Anachronic-1.0.3.zip`, copy everything out of the new `Anachronic-1.0.3` folder into your old folder, and replace the files. Your saves, settings and mods stay.\r\n3. Open **Get Ready** and press **Start** once. The next start of the game prepares some more for your card.\r\n\r\n## New install\r\n\r\n1. Unpack `Anachronic-1.0.3.zip` into a **new folder** with about 25 GB free. Not over 1.0.0 and not into the game's folder.\r\n2. Start `Anachronic.exe`. The files are not signed, so Windows may warn about an unknown app.\r\n3. Open **Get Ready**, choose your game's folder, read and accept the licences, and press **Start**. That takes about 15 minutes, once.\r\n4. Press **Play**. The first time, the game opens, you start the story, and when the world begins to load it **closes by itself**. That is meant to happen. Then a window prepares everything for your card: about 10 minutes on a fast processor, up to an hour on a slow one. After that the game opens again.\r\n\r\nYou need a new NVIDIA driver and Windows 11 24H2 or later. Turn Resizable BAR on if your PC has it: the game is faster with it.\r\n\r\n## Which file do I need?\r\n\r\n| File | For whom |\r\n|---|---|\r\n| `Anachronic-1.0.3.zip` | **Everybody.** This is the only one you need. |\r\n| `Anachronic-1.0.3-renderer-1.0.0.zip` | Nobody by hand. The launcher downloads it if you choose the renderer of 1.0.0. |\r\n| The two files ending in `-source.zip` | Developers |\r\n| `SHA256SUMS.txt` | Checksums, if you want to check your download |\r\n\r\n## Known problems\r\n\r\n- Path traced light, DLSS 5, Frame Warp, TrueKeys and the controller settings are new and have been tried on few PCs. If something looks or feels wrong, set it back to Default.\r\n- Frame generation needs a lot of card memory. With 8 GB it can make things slower until the next start, most of all with the best sun shadows.\r\n- FSR and XeSS have to be downloaded under **Runtimes** before you choose them. Their frame generation only works while an upscaler is on.\r\n- Ultrawide pictures (21:9) can look stretched.\r\n- After several changes of settings while you play, the game can get slower. A restart helps.\r\n\r\n## If something is wrong\r\n\r\nClose the game and open **Send Feedback** in the launcher. Nothing is sent by itself. Post the text and the zip file on our [Fluxer server](https://fluxer.gg/FYBn33EA), or open an issue here.\r\n\r\n## Source and credits\r\n\r\nYou can read the source right here, without downloading anything: [browse the source of 1.0.3](https://git.gtahub.st/LITH/anachronic/src/tag/v1.0.3). The same files are in `Anachronic-1.0.3-source.zip`, and those of the 1.0.0 renderer in `Anachronic-1.0.3-renderer-1.0.0-source.zip`.\r\n\r\nBased on Hustler by CoinTosser, which stands on VODKA by skuza and contributors and on larp. New in this version: sharpening, Frame Warp and the controller options from VODKA, with tomk134's camera prediction; DLSS 5 after larp's; hair shadows after Tequila by recompdev; the weather fix by sov87; texture packs after LMB and NightHammer1000. Feel_Fried found the fault with the phone's pictures. `CREDITS.md` in the download names everybody. License: GPL-3.0-or-later. Not made or supported by the teams named here, the makers of the game, Microsoft, NVIDIA, AMD or Intel.\r\n",
@@ -5160,6 +5250,16 @@
     }
   },
   "events": [
+    {
+      "port": "Mandy",
+      "text": "New release v2.2.5",
+      "time": "2026-12-30T00:56:21.308542+00:00"
+    },
+    {
+      "port": "Anachronic",
+      "text": "New release v1.0.4",
+      "time": "2026-12-30T00:56:21.308542+00:00"
+    },
     {
       "port": "Suspect",
       "text": "New release v3.2.0",
