@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T18:57:52.209328+00:00",
+  "checked": "2026-12-30T19:50:56.855140+00:00",
   "ranking": {
     "rows": [
       {
@@ -47,7 +47,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 204,
+        "testers": 205,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -61,12 +61,12 @@
       {
         "name": "victory-bogdy",
         "score": 96.5,
-        "testers": 120,
+        "testers": 119,
         "fps": 31,
         "rt": "on",
         "render": 0.9,
         "vramGb": 12,
-        "ramGb": 11,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -136,8 +136,8 @@
       "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T18:52:31.254Z",
-    "checked": "2026-12-30T18:57:52.209328+00:00",
+    "updated": "2026-12-30T19:37:13.061Z",
+    "checked": "2026-12-30T19:50:56.855140+00:00",
     "status": "ok"
   },
   "ports": {
@@ -3906,6 +3906,123 @@
       ],
       "releases": [
         {
+          "tag": "v3.2.2",
+          "notes": "## v3.2.2 \u00b7 A fix for Suspect Native closing at the start on Radeon\n\nOne fix, for Suspect Native. The launcher goes to 3.2.2 with it. Suspect Classic does not change: it stays at 3.2.1.\n\n### What changes\n\n- **Radeon, on Windows** \u2014 Suspect Native 3.2.1 could close as it started, with AMD's driver timeout warning. The change that we think causes it is undone: in that part, Radeon cards go as in 3.2.0 again.\n\nOn NVIDIA and Intel cards, Suspect Native goes as in 3.2.1. If it works for you there, there is no hurry to update.\n\n### How to update\n\n1. Update the launcher first. It offers the update by itself, as before.\n2. In **Library \u2192 Versions**, update Suspect Native to 3.2.2. You do not have to download Suspect Classic again.\n3. If you come from 3.2.1, the shaders are not made again. If you come from 3.2.0 or earlier, see [How to update](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1) in the notes of 3.2.1.\n\n### Tested\n\nOn a PC with Windows 11, a Ryzen 5 5600X and an RTX 3070 with 8 GB: our automatic tests, installing it from nothing, updating from 3.2.1 and going back to it. We have not repeated the tests in the game: the code that changes is for Radeon cards only.\n\n### Not confirmed\n\n- That Suspect Native starts again on the Radeon cards where 3.2.1 closed. We have no Radeon here. If you have one, tell us how it goes, and [send us a session report](https://github.com/DKSus17/Suspect/blob/main/docs/FAQ.md#how-do-i-send-a-session-report) if it still closes.\n- What was already not confirmed in [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1).\n\nWe promise no performance gain.\n\n### Known problems\n\nThose of [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1), but for the one that this version fixes.\n\n### Credits\n\nSuspect Native 3.2.2 is still a modified version of [Darner](https://git.gtahub.st/TrustNo1/Darner) Native v2026.12.28.01 (GPL-3.0-or-later), by TrustNo1 and its contributors. How other projects do it on Radeon helped us find the cause: Victory Bogdy, by ByBogdy, Hustler-AMD, and Xiaohu Launcher, by larpxiaohu. The complete list is the `NOTICE.md` that comes with Suspect Native.\n\n### Files\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `e112465d9a5d6a06371360249ed0e2a414f1350f5d95db572a50976ea9437af5` |\n| `Suspect-Classic-3.2.1.zip` | `4c086e18b1c79493988a29424cbe18f4b1da693ece7e1f534b6a1fe1f88f74d5` |\n| `Suspect-Native-3.2.2.exe` | `75f47a304e5ec7cf0302123789b9bef865f8e744dd6d8ba663135f59a4b5f056` |\n\nThe others are in `SHA256SUMS.txt`. Everything else is as in the notes of [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1), with its credits.\n\n---\n\n## v3.2.2 \u00b7 Un arreglo para el cierre de Suspect Native al arrancar en Radeon\n\nUn solo arreglo, para Suspect Native. El launcher pasa con \u00e9l a la 3.2.2. Suspect Classic no cambia: sigue en la 3.2.1.\n\n### Qu\u00e9 cambia\n\n- **Radeon, en Windows** \u2014 Suspect Native 3.2.1 pod\u00eda cerrarse al arrancar, con el aviso de AMD de que el controlador no responde. Se ha deshecho el cambio que creemos que lo causa: en esa parte, las Radeon vuelven a ir como en la 3.2.0.\n\nEn las NVIDIA y las Intel, Suspect Native va como en la 3.2.1. Si ah\u00ed te funciona, no hay prisa por actualizar.\n\n### C\u00f3mo actualizar\n\n1. Actualiza primero el launcher. \u00c9l mismo te ofrece la actualizaci\u00f3n, como antes.\n2. En **Biblioteca \u2192 Versiones**, actualiza Suspect Native a la 3.2.2. Suspect Classic no hay que descargarlo otra vez.\n3. Si vienes de la 3.2.1, los shaders no se crean otra vez. Si vienes de la 3.2.0 o de una anterior, mira c\u00f3mo actualizar en las notas de la [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1).\n\n### Probado\n\nEn un PC con Windows 11, un Ryzen 5 5600X y una RTX 3070 de 8 GB: nuestras pruebas autom\u00e1ticas, instalarla desde cero, actualizar desde la 3.2.1 y volver a ella. No hemos repetido las pruebas en el juego: el c\u00f3digo que cambia es solo para las Radeon.\n\n### Sin confirmar\n\n- Que Suspect Native vuelve a arrancar en las Radeon donde la 3.2.1 se cerraba. Aqu\u00ed no tenemos ninguna. Si tienes una, cu\u00e9ntanos c\u00f3mo va, y m\u00e1ndanos un informe de sesi\u00f3n si se sigue cerrando.\n- Lo que ya estaba sin confirmar en la [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1).\n\nNo prometemos ninguna mejora de rendimiento.\n\n### Fallos conocidos\n\nLos de la [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1), menos el que arregla esta versi\u00f3n.\n\n### Cr\u00e9ditos\n\nSuspect Native 3.2.2 sigue siendo una versi\u00f3n modificada de [Darner](https://git.gtahub.st/TrustNo1/Darner) Native v2026.12.28.01 (GPL-3.0-or-later), de TrustNo1 y sus colaboradores. Ver c\u00f3mo lo hacen otros proyectos en Radeon nos ayud\u00f3 a encontrar la causa: Victory Bogdy, de ByBogdy, Hustler-AMD y Xiaohu Launcher, de larpxiaohu. La lista completa es el `NOTICE.md` que viene con Suspect Native.\n\n### Archivos\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `e112465d9a5d6a06371360249ed0e2a414f1350f5d95db572a50976ea9437af5` |\n| `Suspect-Classic-3.2.1.zip` | `4c086e18b1c79493988a29424cbe18f4b1da693ece7e1f534b6a1fe1f88f74d5` |\n| `Suspect-Native-3.2.2.exe` | `75f47a304e5ec7cf0302123789b9bef865f8e744dd6d8ba663135f59a4b5f056` |\n\nLos dem\u00e1s est\u00e1n en `SHA256SUMS.txt`. Todo lo dem\u00e1s es como en las notas de la [3.2.1](https://github.com/DKSus17/Suspect/releases/tag/v3.2.1), con sus cr\u00e9ditos.\n",
+          "assets": [
+            "LEEME.txt",
+            "README.txt",
+            "SHA256SUMS.txt",
+            "stable.json",
+            "stable.json.sig",
+            "Suspect-Classic-3.2.1.zip",
+            "Suspect-Launcher.exe",
+            "Suspect-Native-3.2.2-source.zip",
+            "Suspect-Native-3.2.2.exe",
+            "Suspect-v3.2.2-licenses.zip",
+            "Suspect-v3.2.2-source.zip",
+            "VIctory-Suspect-Launcher.exe"
+          ],
+          "files": [
+            {
+              "name": "LEEME.txt",
+              "size": 65417,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/LEEME.txt",
+              "id": 973704886,
+              "digest": "sha256:a3254d6be03452a79f6c58e712968589811326ca8a9ff04315ade203d4364791",
+              "updated": "2026-12-30T19:43:45Z"
+            },
+            {
+              "name": "README.txt",
+              "size": 62181,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/README.txt",
+              "id": 973704876,
+              "digest": "sha256:e398f86fe0915669c90dfbc02d734a4ca092fe3197ff50e72365bccab60f546c",
+              "updated": "2026-12-30T19:43:45Z"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 962,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/SHA256SUMS.txt",
+              "id": 973704879,
+              "digest": "sha256:3c59fbfcaa65adef80508ab9b7ca024276c8b7548be57b6d99ff2291001a08d7",
+              "updated": "2026-12-30T19:43:44Z"
+            },
+            {
+              "name": "stable.json",
+              "size": 6249,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/stable.json",
+              "id": 973704872,
+              "digest": "sha256:9446c7d121d8a27509558da302ef036d9c934dfe916d3ae613ff5fbaef321265",
+              "updated": "2026-12-30T19:43:44Z"
+            },
+            {
+              "name": "stable.json.sig",
+              "size": 129,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/stable.json.sig",
+              "id": 973704877,
+              "digest": "sha256:023c2031aac13f6642111eaee7fc564fba362ae8946429ae3648c3f098ed8e88",
+              "updated": "2026-12-30T19:43:44Z"
+            },
+            {
+              "name": "Suspect-Classic-3.2.1.zip",
+              "size": 398860020,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-Classic-3.2.1.zip",
+              "id": 973704922,
+              "digest": "sha256:4c086e18b1c79493988a29424cbe18f4b1da693ece7e1f534b6a1fe1f88f74d5",
+              "updated": "2026-12-30T19:44:26Z"
+            },
+            {
+              "name": "Suspect-Launcher.exe",
+              "size": 22384640,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-Launcher.exe",
+              "id": 973704931,
+              "digest": "sha256:e112465d9a5d6a06371360249ed0e2a414f1350f5d95db572a50976ea9437af5",
+              "updated": "2026-12-30T19:43:59Z"
+            },
+            {
+              "name": "Suspect-Native-3.2.2-source.zip",
+              "size": 24787663,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-Native-3.2.2-source.zip",
+              "id": 973704932,
+              "digest": "sha256:ef38c2e9213dbc9d686953120e47717fa37418c58ad4fe04ff012660437b9d11",
+              "updated": "2026-12-30T19:43:48Z"
+            },
+            {
+              "name": "Suspect-Native-3.2.2.exe",
+              "size": 41692672,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-Native-3.2.2.exe",
+              "id": 973704939,
+              "digest": "sha256:75f47a304e5ec7cf0302123789b9bef865f8e744dd6d8ba663135f59a4b5f056",
+              "updated": "2026-12-30T19:44:16Z"
+            },
+            {
+              "name": "Suspect-v3.2.2-licenses.zip",
+              "size": 603852,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-v3.2.2-licenses.zip",
+              "id": 973704961,
+              "digest": "sha256:8da1a568cb133bd4c09295a6179f679d9a12f1287fad4ce79b590fde63d6ab68",
+              "updated": "2026-12-30T19:43:46Z"
+            },
+            {
+              "name": "Suspect-v3.2.2-source.zip",
+              "size": 54349818,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-v3.2.2-source.zip",
+              "id": 973705274,
+              "digest": "sha256:0410d3e6e0d91ffcc01cf80cf1fe02be9cca62b82e433e34fee188d0bd55d15c",
+              "updated": "2026-12-30T19:44:07Z"
+            },
+            {
+              "name": "VIctory-Suspect-Launcher.exe",
+              "size": 22384640,
+              "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/VIctory-Suspect-Launcher.exe",
+              "id": 973705343,
+              "digest": "sha256:e112465d9a5d6a06371360249ed0e2a414f1350f5d95db572a50976ea9437af5",
+              "updated": "2026-12-30T19:43:55Z"
+            }
+          ],
+          "date": "2026-12-30T19:44:36Z"
+        },
+        {
           "tag": "v3.2.1",
           "notes": "## v3.2.1 \u00b7 The whole screen lit on Intel Arc, and fixes for Radeon and frame generation\n\nA version of fixes for the launcher, Suspect Native and Suspect Classic. In Suspect Classic only one thing changes: MVFG.\n\n### What changes in Suspect Native\n\n- **MVFG under your car** \u2014 If you drove with the camera looking back, a light strip of asphalt flickered under your car. Fixed.\n- **Frame generation with few FPS** \u2014 F1 warns you when it works from fewer than 20 real FPS, which is when the generated pictures come out broken. It is only a warning: what you chose stays.\n- **Hair as before** \u2014 **F1 > Picture > Finer hair with DLSS** is a new switch. Turn it off and hair looks as it did before 3.2.0. It is on by default.\n- **Intel Arc, on Windows: the lamps** \u2014 They light the whole screen and not only its left part. A tester with an Arc B580 has confirmed it.\n- **Intel Arc, on Windows: the game closing when the world loads** \u2014 There are several fixes for the B series. That same tester now gets in and plays.\n- **Intel Arc, on Windows: the water** \u2014 With ray tracing off, reflections came out in blocks. This version has a fix that nobody has seen on an Arc yet.\n- **Radeon RX 7000, on Windows** \u2014 The game could freeze after a few minutes. This version has a fix, not confirmed. With it, power lines far away can look thinner or have gaps.\n- **Radeon, on Windows: car lights and rain** \u2014 A fix, not confirmed, for the flashes in the lights of cars and, on RX 6000, for the coloured stripes in the rain.\n- **Radeon, on Linux** \u2014 On RX 7000 and later, glass and signs should no longer flicker in green and red.\n- **Ray Reconstruction on NVIDIA** \u2014 With a mirror in view, the card's memory kept filling up. Fixed.\n- **RAM\u2192VRAM texture cache** \u2014 Its queue grew without end while you played. Fixed.\n- **With ray tracing off** \u2014 At night there should no longer be dark flashes, frames in which the light went away.\n- **Controller mods** \u2014 A mod that changes the game's controller code could keep the game from starting. It no longer does.\n- **Shaders made again at every start** \u2014 If another program, an antivirus for example, had the file of the compiled shaders open, Suspect Native made them all again, with stutters. Now it reads it all the same; only the new ones made in that session are not saved.\n\n### What changes in Suspect Classic\n\n- **MVFG under your car** \u2014 The same fix as in Suspect Native. Nothing else changes.\n\n### What changes in the launcher\n\n- **Saved games, both ways** \u2014 In **Library \u2192 Saved games** you can bring the other engine's to the one in use, or take yours to the other. If newer ones would be replaced, it warns you, and a copy of them is kept first.\n- **MFG Unlocker on a PC with two graphics cards** \u2014 It now goes by the card the game runs on.\n- **Reset all, in Suspect Native's options** \u2014 If something fails halfway, the copies that **Undo** uses are no longer left mixed.\n- **Benchmarks** \u2014 It uses VIrage 1.0.1, with PortWatch's profiles: Series X (4K, ray-traced shadows on Ultra) and Series S (1080p, on Low). Each PortWatch test takes about 24 minutes. Keep the game in front, because VIrage takes pictures of it. Series X results made with 1.0.0 cannot be compared with the new ones. If you already had VIrage, it has to be downloaded again (3.7 MB).\n\n### How to update\n\n1. Update the launcher first. It offers the update by itself, as before.\n2. In **Library \u2192 Versions**, update the engine you use to 3.2.1. Suspect Classic is a download of about 380 MB.\n3. Leave the first start of Suspect Native open. How long it takes depends on your card:\n   - Intel, on Windows: all the shaders are prepared again, and it takes a while.\n   - Radeon: a part of them is made again. On Linux, RX 7000 and 9000 cards prepare them all once more.\n   - NVIDIA: if you come from 3.2.0, the shaders are not made again.\n4. In that start, Suspect Native writes its own program on your PC, `suspect-native.exe`. It is ours, but it is not signed: your antivirus may warn about it.\n\nWith Suspect Classic, if you come from 3.1.0, you do not wait for the shaders again.\n\n### Tested\n\nOn a PC with Windows 11, a Ryzen 5 5600X and an RTX 3070 with 8 GB:\n\n- On an installation of 3.2.0 with its shaders already made, neither engine made them again.\n- VIrage 1.0.1's quick test, on Series S and from the launcher, was completed and validated with Suspect Classic and with Suspect Native. Both looked right and closed with no errors.\n- A whole PortWatch test with Suspect Native, on Series S: completed and validated.\n- Suspect Native runs as fast as in 3.2.0: 31.7 FPS now and 31.6 before, at 1080p with DLSS Quality. One run of each, without the VIrage setting that slows it down (see Known problems).\n\nAnd on a tester's PC with an Arc B580, on Windows, with a test version of 3.2.1: the whole screen was lit, and the game ran for 14 minutes and closed with no problems.\n\n### Not confirmed\n\nThese changes are in 3.2.1, but nobody has confirmed them in the game yet. Tell us how they go:\n\n- MVFG under your car: our tests get that case right, but we have not driven looking back in the game to see it.\n- Intel Arc: the water with ray tracing off. Nobody has tried the A series.\n- Radeon, on Windows: the freeze on RX 7000, the lights of cars, and the rain on RX 6000.\n- Radeon, on Linux: the glass and the signs. The fix comes from a tester.\n- Ray Reconstruction with a mirror in view: no tester has tried it.\n- With ray tracing off, the dark flashes at night.\n- The file of the compiled shaders open in another program: it works in our tests, but we have not seen it on the PC that told us about it.\n- The RAM\u2192VRAM texture cache and the controller mods: only our automatic tests have tried them.\n- In the launcher, the MFG Unlocker with two cards and a reset that fails halfway: only our automatic tests have tried them.\n- VIrage 1.0.1: we have not done a whole PortWatch test with Suspect Classic, or on Series X.\n- What was already not confirmed in [3.2.0](https://github.com/DKSus17/Suspect/releases/tag/v3.2.0).\n\nWe promise no performance gain.\n\n### Known problems\n\n- With MVFG, in both engines, a light strip can still show under **other** cars while they move, and signs very close to you can come out broken.\n- On Intel Arc, with Suspect Native: few FPS (a B580 stays at about 25 at 1080p, in the only measurement we have), wrong light with ray tracing on, and areas that are too bright at sunset.\n- On Linux with a Radeon, Suspect Native runs at about 5 FPS. There is a fix inside, but it is off, because it can freeze the picture after some minutes.\n- On Linux with NVIDIA, Suspect Native can stop the card, and it stutters. There is no fix.\n- On an RX 9070 XT, a tester saw light flicker on the glass of some cars, and shadows under cars that sometimes disappear. We do not know whether 3.2.1 changes it.\n- On an RTX 50, a car's windshield may look odd. It comes from the effect we leave out so that the game does not close.\n- In Suspect Native, until all the shaders are made, the game may stop for some seconds the first time it shows something.\n- In Suspect Native at 3840x2160, the HUD can flicker or show double if you turn frame generation on while playing. Restart the game once.\n- In Suspect Native, FSR frame generation at 4K on a card with 8 GB lowers the frame rate a lot. At 1080p it works well.\n- In Suspect Native with a 21:9 or 32:9 picture, the dark strip behind the map's tabs does not reach the sides.\n- After a start from Steam in which the launcher opened, Steam shows the game as running until you close the launcher.\n- Suspect Classic stutters when driving very fast.\n- In Suspect Native, VIrage with its own settings can give figures well below what you see while playing. With Suspect Classic, it does not start if Suspect's data folder is inside a folder named mods, plugins or mfg.\n- Series X takes a lot of memory: with 16 GB, close other programs. It is not validated without a 4K screen.\n\n### Credits\n\nSuspect Native 3.2.1 is still a modified version of [Darner](https://git.gtahub.st/TrustNo1/Darner) Native v2026.12.28.01 (GPL-3.0-or-later), by TrustNo1 and its contributors. New in this version:\n\n- **Intel Arc** \u2014 The lamps, the water and most of what keeps the game from closing, by OreoFR for Mandy. A part of it goes back to MaxiMaster3557 (cnf-larp-arc-b580) and Zum0DePapaya. Going on with the shaders after the card stops, by underlight3d for Mandy, from an idea of Coroq's.\n- **Radeon** \u2014 What is new on Windows, from Xiaohu Launcher by larpxiaohu, which names ButterCream and Clancy, by ka1qux, among its sources. The glass on Linux, by one of Suspect's testers, who is named in `NOTICE.md`.\n- **From Darner, after the version ours is made from** \u2014 The mirror with Ray Reconstruction, by Zenka. The texture cache, the light with ray tracing off and the controller mods, by its contributors.\n- **Launcher** \u2014 The MFG Unlocker with two cards, by rohKane. The reset, by sikrohytv125.\n\nAll of these projects are GPL-3.0-licensed. The complete list is the `NOTICE.md` that comes with Suspect Native.\n\n### Files\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `e87ea2e0e9ba3707d9dcca0cd4dea7570890abc12e9df18663de0d87b8e3ae0b` |\n| `Suspect-Classic-3.2.1.zip` | `4c086e18b1c79493988a29424cbe18f4b1da693ece7e1f534b6a1fe1f88f74d5` |\n| `Suspect-Native-3.2.1.exe` | `6b4cf2c76922b0bed9bd8e60c0f54fb98de20d38a0388364f74d4e219c13a1a6` |\n\nThe others are in `SHA256SUMS.txt`.\n\nEverything else is as in the notes of [3.2.0](https://github.com/DKSus17/Suspect/releases/tag/v3.2.0), [3.1.1](https://github.com/DKSus17/Suspect/releases/tag/v3.1.1), [3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0) and [3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), with their credits.\n\n---\n\n## v3.2.1 \u00b7 Toda la pantalla iluminada en Intel Arc, y arreglos para Radeon y la generaci\u00f3n de fotogramas\n\nUna versi\u00f3n de arreglos para el launcher, Suspect Native y Suspect Classic. En Suspect Classic solo cambia una cosa: MVFG.\n\n### Qu\u00e9 cambia en Suspect Native\n\n- **MVFG debajo de tu coche** \u2014 Si conduc\u00edas con la c\u00e1mara mirando atr\u00e1s, debajo de tu coche parpadeaba una franja clara de asfalto. Arreglado.\n- **Generaci\u00f3n de fotogramas con pocos FPS** \u2014 F1 te avisa cuando parte de menos de 20 FPS reales, que es cuando las im\u00e1genes generadas salen rotas. Es solo un aviso: lo que elegiste se queda.\n- **El pelo de antes** \u2014 **F1 > Imagen > Pelo m\u00e1s fino con DLSS** es un interruptor nuevo. Si lo apagas, el pelo se ve como antes de la 3.2.0. Viene encendido.\n- **Intel Arc, en Windows: las l\u00e1mparas** \u2014 Iluminan toda la pantalla y no solo la parte izquierda. Lo ha confirmado un probador con una Arc B580.\n- **Intel Arc, en Windows: el cierre al cargar el mundo** \u2014 Hay varios arreglos para la serie B. Ese mismo probador ya entra y juega.\n- **Intel Arc, en Windows: el agua** \u2014 Con el trazado de rayos apagado, los reflejos sal\u00edan a bloques. Esta versi\u00f3n lleva un arreglo que nadie ha visto todav\u00eda en una Arc.\n- **Radeon RX 7000, en Windows** \u2014 El juego pod\u00eda quedarse congelado a los pocos minutos. Esta versi\u00f3n lleva un arreglo, sin confirmar. Con \u00e9l, los cables de la luz lejanos pueden verse m\u00e1s finos o con huecos.\n- **Radeon, en Windows: luces de los coches y lluvia** \u2014 Un arreglo, sin confirmar, para los destellos en las luces de los coches y, en RX 6000, para las rayas de colores en la lluvia.\n- **Radeon, en Linux** \u2014 En RX 7000 y posteriores, los cristales y los carteles ya no deber\u00edan parpadear en verde y rojo.\n- **Ray Reconstruction en NVIDIA** \u2014 Con un espejo a la vista, la memoria de la tarjeta se iba llenando. Arreglado.\n- **Cach\u00e9 de texturas RAM\u2192VRAM** \u2014 Su cola crec\u00eda sin parar mientras jugabas. Arreglado.\n- **Con el trazado de rayos apagado** \u2014 De noche ya no deber\u00eda haber destellos oscuros, fotogramas en los que la luz desaparec\u00eda.\n- **Mods del mando** \u2014 Un mod que cambia el c\u00f3digo del mando del juego pod\u00eda impedir que el juego arrancara. Ya no.\n- **Shaders creados otra vez en cada arranque** \u2014 Si otro programa, un antivirus por ejemplo, ten\u00eda abierto el archivo de los shaders ya compilados, Suspect Native los creaba todos de nuevo, con tirones. Ahora lo lee igualmente; solo se quedan sin guardar los nuevos de esa partida.\n\n### Qu\u00e9 cambia en Suspect Classic\n\n- **MVFG debajo de tu coche** \u2014 El mismo arreglo que en Suspect Native. No cambia nada m\u00e1s.\n\n### Qu\u00e9 cambia en el launcher\n\n- **Partidas, en los dos sentidos** \u2014 En **Biblioteca \u2192 Partidas** puedes traer las del otro motor al que usas, o llevar las tuyas al otro. Si se fueran a sustituir unas m\u00e1s nuevas, te avisa, y antes se guarda una copia de ellas.\n- **MFG Unlocker en un PC con dos tarjetas gr\u00e1ficas** \u2014 Ahora se decide por la tarjeta con la que corre el juego.\n- **Restablecer todo, en las opciones de Suspect Native** \u2014 Si algo falla a medias, las copias que usa **Deshacer** ya no se quedan mezcladas.\n- **Benchmarks** \u2014 Usa VIrage 1.0.1, con los perfiles de PortWatch: Series X (4K, sombras con trazado de rayos en ultra) y Series S (1080p, en bajo). Cada prueba de PortWatch dura unos 24 minutos. Deja el juego delante, porque VIrage le hace capturas. Los resultados de Series X hechos con la 1.0.0 no se pueden comparar con los nuevos. Si ya ten\u00edas VIrage, hay que descargarlo otra vez (3,7 MB).\n\n### C\u00f3mo actualizar\n\n1. Actualiza primero el launcher. \u00c9l mismo te ofrece la actualizaci\u00f3n, como antes.\n2. En **Biblioteca \u2192 Versiones**, actualiza a la 3.2.1 el motor que uses. Suspect Classic es una descarga de unos 380 MB.\n3. Deja abierto el primer arranque de Suspect Native. Lo que tarda depende de tu tarjeta:\n   - Intel, en Windows: se preparan todos los shaders otra vez, y tarda.\n   - Radeon: se rehace una parte. En Linux, las RX 7000 y 9000 los preparan todos una vez m\u00e1s.\n   - NVIDIA: si vienes de la 3.2.0, los shaders no se crean otra vez.\n4. En ese arranque, Suspect Native escribe en tu PC su propio programa, `suspect-native.exe`. Es nuestro, pero no est\u00e1 firmado: tu antivirus puede avisar.\n\nCon Suspect Classic, si vienes de la 3.1.0, no esperas otra vez por los shaders.\n\n### Probado\n\nEn un PC con Windows 11, un Ryzen 5 5600X y una RTX 3070 de 8 GB:\n\n- En una instalaci\u00f3n de la 3.2.0 con sus shaders ya creados, ninguno de los dos motores los volvi\u00f3 a crear.\n- La prueba r\u00e1pida de VIrage 1.0.1, en Series S y desde el launcher, qued\u00f3 completada y validada con Suspect Classic y con Suspect Native. Los dos se vieron bien y se cerraron sin errores.\n- Una prueba de PortWatch entera con Suspect Native, en Series S: completada y validada.\n- Suspect Native va igual de r\u00e1pido que en la 3.2.0: 31,7 FPS ahora y 31,6 antes, a 1080p con DLSS Calidad. Una pasada de cada una, sin el ajuste de VIrage que lo frena (mira Fallos conocidos).\n\nY en el PC de un probador con una Arc B580, en Windows, con una versi\u00f3n de prueba de la 3.2.1: toda la pantalla estaba iluminada, y el juego funcion\u00f3 14 minutos y se cerr\u00f3 sin problemas.\n\n### Sin confirmar\n\nEstos cambios est\u00e1n en la 3.2.1, pero nadie los ha confirmado todav\u00eda en el juego. Cu\u00e9ntanos c\u00f3mo van:\n\n- MVFG debajo de tu coche: nuestras pruebas dan bien ese caso, pero en el juego no hemos conducido mirando atr\u00e1s para verlo.\n- Intel Arc: el agua con el trazado de rayos apagado. La serie A no la ha probado nadie.\n- Radeon, en Windows: el congelado en RX 7000, las luces de los coches y la lluvia en RX 6000.\n- Radeon, en Linux: los cristales y los carteles. El arreglo viene de un probador.\n- Ray Reconstruction con un espejo a la vista: no lo ha probado ning\u00fan probador.\n- Con el trazado de rayos apagado, los destellos oscuros de noche.\n- El archivo de los shaders ya compilados abierto en otro programa: funciona en nuestras pruebas, pero no lo hemos visto en el PC que nos lo avis\u00f3.\n- La cach\u00e9 de texturas RAM\u2192VRAM y los mods del mando: solo han pasado nuestras pruebas autom\u00e1ticas.\n- En el launcher, el MFG Unlocker con dos tarjetas y un restablecer que falla a medias: solo han pasado nuestras pruebas autom\u00e1ticas.\n- VIrage 1.0.1: no hemos hecho una prueba de PortWatch entera con Suspect Classic ni en Series X.\n- Lo que ya estaba sin confirmar en la [3.2.0](https://github.com/DKSus17/Suspect/releases/tag/v3.2.0).\n\nNo prometemos ninguna mejora de rendimiento.\n\n### Fallos conocidos\n\n- Con MVFG, en los dos motores, todav\u00eda puede verse una franja clara debajo de **otros** coches mientras se mueven, y las se\u00f1ales muy cercanas pueden salir rotas.\n- En Intel Arc, con Suspect Native: pocos FPS (una B580 se queda en unos 25 a 1080p, en la \u00fanica medida que tenemos), luz mal con el trazado de rayos encendido y zonas demasiado claras al atardecer.\n- En Linux con una Radeon, Suspect Native va a unos 5 FPS. Lleva un arreglo dentro, pero apagado, porque puede congelar la imagen a los minutos.\n- En Linux con NVIDIA, Suspect Native puede parar la tarjeta y da tirones. No hay arreglo.\n- En una RX 9070 XT, un probador vio parpadeos de luz en los cristales de algunos coches y sombras debajo de los coches que a veces desaparecen. No sabemos si la 3.2.1 lo cambia.\n- En una RTX 50, el parabrisas de un coche puede verse raro. Viene del efecto que dejamos fuera para que el juego no se cierre.\n- En Suspect Native, hasta que est\u00e9n creados todos los shaders, el juego puede pararse unos segundos la primera vez que muestra algo.\n- En Suspect Native a 3840x2160, el HUD puede parpadear o verse doble si activas la generaci\u00f3n de fotogramas mientras juegas. Reinicia el juego una vez.\n- En Suspect Native, la generaci\u00f3n de fotogramas con FSR a 4K en una tarjeta de 8 GB baja mucho los FPS. A 1080p va bien.\n- En Suspect Native con una imagen de 21:9 o 32:9, la franja oscura detr\u00e1s de las pesta\u00f1as del mapa no llega a los lados.\n- Tras un arranque desde Steam en el que se abri\u00f3 el launcher, Steam muestra el juego en marcha hasta que cierras el launcher.\n- En Suspect Classic hay tirones al conducir muy r\u00e1pido.\n- En Suspect Native, VIrage con sus ajustes de serie puede dar cifras bastante m\u00e1s bajas de lo que ves al jugar. Con Suspect Classic no arranca si la carpeta de datos de Suspect est\u00e1 dentro de una carpeta llamada mods, plugins o mfg.\n- Series X gasta mucha memoria: con 16 GB, cierra otros programas. No queda validada sin una pantalla 4K.\n\n### Cr\u00e9ditos\n\nSuspect Native 3.2.1 sigue siendo una versi\u00f3n modificada de [Darner](https://git.gtahub.st/TrustNo1/Darner) Native v2026.12.28.01 (GPL-3.0-or-later), de TrustNo1 y sus colaboradores. Lo nuevo de esta versi\u00f3n:\n\n- **Intel Arc** \u2014 Las l\u00e1mparas, el agua y casi todo lo que evita que el juego se cierre, de OreoFR para Mandy. Una parte viene de MaxiMaster3557 (cnf-larp-arc-b580) y de Zum0DePapaya. Seguir con los shaders despu\u00e9s de que la tarjeta se pare, de underlight3d para Mandy, a partir de una idea de Coroq.\n- **Radeon** \u2014 Lo nuevo en Windows, de Xiaohu Launcher, de larpxiaohu, que cita entre sus fuentes a ButterCream y a Clancy, de ka1qux. Los cristales en Linux, de uno de los probadores de Suspect, que est\u00e1 nombrado en `NOTICE.md`.\n- **De Darner, posterior a la versi\u00f3n de la que sale la nuestra** \u2014 El espejo con Ray Reconstruction, de Zenka. La cach\u00e9 de texturas, la luz con el trazado de rayos apagado y los mods del mando, de sus colaboradores.\n- **Launcher** \u2014 El MFG Unlocker con dos tarjetas, de rohKane. El restablecer, de sikrohytv125.\n\nTodos estos proyectos llevan licencia GPL-3.0. La lista completa es el `NOTICE.md` que acompa\u00f1a a Suspect Native.\n\n### Archivos\n\n| | SHA-256 |\n| --- | --- |\n| `Suspect-Launcher.exe` | `e87ea2e0e9ba3707d9dcca0cd4dea7570890abc12e9df18663de0d87b8e3ae0b` |\n| `Suspect-Classic-3.2.1.zip` | `4c086e18b1c79493988a29424cbe18f4b1da693ece7e1f534b6a1fe1f88f74d5` |\n| `Suspect-Native-3.2.1.exe` | `6b4cf2c76922b0bed9bd8e60c0f54fb98de20d38a0388364f74d4e219c13a1a6` |\n\nLos dem\u00e1s est\u00e1n en `SHA256SUMS.txt`.\n\nTodo lo dem\u00e1s es como en las notas de la [3.2.0](https://github.com/DKSus17/Suspect/releases/tag/v3.2.0), la [3.1.1](https://github.com/DKSus17/Suspect/releases/tag/v3.1.1), la [3.1.0](https://github.com/DKSus17/Suspect/releases/tag/v3.1.0) y la [3.0.0](https://github.com/DKSus17/Suspect/releases/tag/v3.0.0), con sus cr\u00e9ditos.\n",
           "assets": [
@@ -5485,6 +5602,11 @@
     }
   },
   "events": [
+    {
+      "port": "Suspect",
+      "text": "New release v3.2.2",
+      "time": "2026-12-30T19:50:56.855140+00:00"
+    },
     {
       "port": "Vodka Continued",
       "text": "New release vodka-continued-1.1.6-beta.1",
