@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T03:46:42.999945+00:00",
+  "checked": "2026-12-30T04:42:03.030115+00:00",
   "ranking": {
     "rows": [
       {
@@ -37,7 +37,7 @@
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 10.5,
+        "vramGb": 11.6,
         "ramGb": 13,
         "playable": true,
         "milestones": {
@@ -51,7 +51,7 @@
         "fps": 30.7,
         "rt": "on",
         "render": 0.9,
-        "vramGb": 10.1,
+        "vramGb": 10,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -61,7 +61,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 202,
+        "testers": 203,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -74,11 +74,11 @@
       },
       {
         "name": "victory-bogdy",
-        "score": 95.8,
-        "testers": 143,
+        "score": 96.2,
+        "testers": 142,
         "fps": 31,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 12,
         "ramGb": 10,
         "playable": true,
@@ -88,11 +88,11 @@
       },
       {
         "name": "mandy",
-        "score": 95,
+        "score": 94.6,
         "testers": 33,
         "fps": 28.7,
         "rt": "on",
-        "render": 0.9,
+        "render": 0.89,
         "vramGb": 10.5,
         "ramGb": 11,
         "playable": true,
@@ -108,7 +108,7 @@
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
-        "ramGb": 11,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -116,9 +116,9 @@
       },
       {
         "name": "clancy-larp",
-        "score": 91,
-        "testers": 62,
-        "fps": 26.5,
+        "score": 91.6,
+        "testers": 61,
+        "fps": 27,
         "rt": "on",
         "render": 0.86,
         "vramGb": 10.8,
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T03:37:14.919Z",
-    "checked": "2026-12-30T03:46:42.999945+00:00",
+    "updated": "2026-12-30T04:37:10.809Z",
+    "checked": "2026-12-30T04:42:03.030115+00:00",
     "status": "ok"
   },
   "ports": {
@@ -147,6 +147,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v1.0.0",
+          "notes": "## Tequila v1.0.0 (2026-12-30)\n\nWe jumped straight to **v1.0.0** \u2014 our biggest milestone release yet, bundling everything since `v0.8.2` (all RC1, RC2, and v1.0.0 changes in one unified build).\n\n- **Build ID:** `e5ae11a553eb-20261230034931`\n- **Shader compatibility:** In **Native**, `render.pack` rebuilds automatically once on first launch (takes a few minutes; no reinstall needed). **Classic** keeps your existing shader cache and updates only changed programs.\n- **Unified release:** All stabilized changes ship in a single build (no separate `.exp` variant).\n\n### LOD, Anti-Pop-In, Shaders & Native Engine Optimizations\n- **3D trees, smooth LOD & pop-in overhaul (`#157`\u2013`#161`):** pairs near 3D tree draw distance and far imposter thresholds (`LARP_TREE_REACH`, `LARP_TREE_DISTANCE`), delays tree imposter handoff for 12 frames while restoring per-instance prop fades and large-tree overlap (`LARP_TREE_CHANGE`), replaces the 5-step 2\u00d72 dither mask with a 16-step rotating mask, 400 ms timed LOD crossfades with 3% hysteresis and 15-frame streamed geometry fade-in (`LARP_LOD_GRADIENT`, `LARP_FADE_IN`), scales nearby texture LOD with `draw_scale` and upscalers while retaining detail at speed (`LARP_TEXTURE_DISTANCE`, `LARP_TEXTURES_AT_SPEED`), and scales model/pedestrian detail by output height (`LARP_MODEL_DETAIL`, `LARP_PEOPLE_DETAIL`).\n- **250 ms texture mip fade & stability guards (`#162`, `#163`, `#165`):** fades streamed texture mip transitions over 250 ms via `ResourceMinLODClamp` (`LARP_PC_TEXTURE_FADE`), guards the 47,500-entry visible list against overflow (`LARP_PC_VISIBLE_GUARD`), retries early startup frame heaps (`LARP_PC_EARLY_HEAPS`), indexes shared render-target pages (`LARP_SHARED_PAGES`), and enforces a unified per-frame upload/mip budget on camera turns (`LARP_PC_TURN_SMOOTH`).\n- **WDDM D3DKMT VRAM governor & DLSS reset retirement (`#164`, `#166`):** tracks real WDDM local-resident vs demoted shared memory (`LARP_MEMORY_GOVERNOR`) to trim caches before PCIe spills, and retires completed DLSS/NGX feature handles before rebuilding the upscaler to avoid mode-switch memory spikes.\n- **CPU, GPU, RT & 15 optimized shaders (`#167`\u2013`#178`):** batches adjacent stream-pool commits/decommits (`LARP_PC_STREAM_SMOOTH`), hands off batches of 8+ finished graphics command lists before waits (`LARP_PC_HAND_OVER`), defers unused UAV entries and trims copy barriers (`LARP_PC_BARRIER_V2`), cuts queue lock scans in split recording (`LARP_PC_ORDER_V2`), trims per-draw/dispatch recorder overhead (`LARP_PC_RECORDER_V2`), packs 4 buffer SRVs per cache line (`LARP_PC_VIEWS_V2`), skips empty shadow-table address regions (`LARP_PC_BUFFERS_V2`), caches ordered RT prebuild sizes (`LARP_PC_RT_V2`), groups ready file uploads (`LARP_PC_DMA_FILES_V2`), and optimizes 15 heavy Native compute, pixel, and volumetric/fog shaders with zero visual loss.\n\n### HDR, Ray Tracing, Path Tracing & Visuals\n- **RenoDX.4 HDR & Native LUT bindings (`#191`):** ports RenoDX.4 across Classic and Native with 21 live F10 calibration/grading controls (`hdr_ui_nits`, `hdr_tonemap`, `reno4_peak_nits`, `hdr_game_nits`, `hdr_gamut_target`, exposure, contrast, saturation, highlights, shadows, bloom, flare, vignette, etc.) and fixed `b13 space50` LUT buffer bindings (including offline Classic pipeline checks).\n- **Opt-in Windows Dolby Vision compatibility:** preserves Dolby Vision metadata isolation alongside RenoDX HDR10 metadata (off by default).\n- **Ray-traced sun & local shadows above Low:** `rt_local_shadows` and `rt_directional_shadows` above Low work again with foliage/fence alpha shadows and paired sun shadow tile writers (`LARP_PAIRED_SHADOWS=0` reverts).\n- **Ray Reconstruction jitter & auto exposure (Darner `#1229`):** at least 32 jitter positions and no auto exposure in Classic and Native without recreating the feature every frame.\n- **Max RT boiling-reflections fix:** makes raw-roughness and alike-pixel cutoffs opt-in, stopping shimmering/boiling reflections on glossy surfaces under Max Ray Tracing.\n- **Full Path Tracing weather & foliage shadows:** fixes overcast/rain sun-cloud shadow projection and CBV split, restores shrub/fern and wind-swaying tree-leaf shadows with live `plant_shadows` / `LARP_PT_PLANT_SHADOWS`, and softens harsh sun shadows under cloud cover.\n- **Steady Indirect Light, foliage & power cables (`Darner #1273`, `#359`, `Ememas07#26`):** removes far balcony/ceiling lamp flicker dots, adds opt-in `LARP_STEADY_LEAVES=1`, fixes Classic dusk far trees/water flicker, keeps power cables clean lines with upscalers, lets `tree_quality`/`imposter_quality` above stock take effect, and supports `LARP_TREE_FADE` crossfades up to 100 m.\n- **Refined PC keyboard prompt glyphs:** updated vector geometry for `Caps`, `Tab`, `Ctrl`, and `Alt` across Classic and Native.\n\n### Full Ultrawide & Custom Resolutions\n- **Full 16:9 Ultrawide UI, cutscenes & mini-games (`#314`):** keeps HUD, menus, films, credits, title cards, scopes/binoculars/camera overlays, and mini-games at 16:9 shape (`larp-wide`), removes cutscene side bars, and adds `hud_placement` (`Centered` / `Screen edges`).\n- **`3840x1200` (32:10) & arbitrary even custom `WxH`:** adds the official `3840x1200` preset and accepts any even custom resolution (`640..=7680 \u00d7 360..=4320`) across Launcher, Classic, and Native (including single-field editing and `LARP_RESOLUTION` env parsing).\n\n### AMD Radeon, NVIDIA, Upscaling, Frame Gen & Stability\n- **AMD Radeon optimizations:** keeps render targets and depth in graphics-queue layout (`LARP_PC_RENDER_NEAR`), lowers light-probe placement to an 8-cell loop (`Darner #1346`), integrates Native **AMD Anti-Lag 2**, and adds a Launcher AMD Radeon callout for the optional water sparkle workaround.\n- **NVIDIA Dev Mode stall & RTX 50 shadow fixes (`#389`, `Ememas07#46`, `Ememas07#47`):** disables NVIDIA's implicit driver cache before the shader probe wakes the driver (fixing Windows Developer Mode stalls), skips two additional tiled sun shadow shaders on RTX 50 drivers 616\u2013620, holds ticks in 3\u00d7/4\u00d7 FG on RTX 40 like 2\u00d7, and falls back to driver pacing in DLSS 2\u00d7 when held ticks halve 30 FPS.\n- **OptiScaler + `dlssg-to-xefg` + Intel XeSS 3.0.2 (2\u00d7\u20136\u00d7 MFG):** opt-in Multi-Frame Generation mode on RTX 20/30 series GPUs with SHA-256-verified downloads, reversible `dxgi.dll` proxy staging, mutual exclusion with MFG Unlocker, and standalone XeMFG fixes.\n- **DLSS 5 Neural Rendering Style & Preset + camera-cut FG:** adds `nr_style` (`Standard`, `Natural`, `Cinematic`, `Style 3`) and `nr_preset` (`0\u20133`), and keeps Streamline DLSS-G alive across camera cuts (`LARP_PC_SL_KEEP_ON_CUT=0` reverts).\n- **Native RT, barriers, CPU scheduling & BC7 (`Darner #1364`, `#1350`, `#392`):** caches dynamic BLAS update scratch and unpacked index buffers, gathers non-RT light only for passes that read it, warms LIFO worker wakes, uses in-place D3D12 barriers and batched stale view sweeps, scales `mimalloc` purge delay above 20 GiB RAM, enables `ABOVE_NORMAL` priority on 14+ logical CPUs (`LARP_PC_PROCESS_PRIORITY`), retains compute pipelines under low RAM (`Ememas07#42`), retires idle depth twins sooner, holds one spare empty file-texture heap for 5 s (`Darner 738fa445`), adds opt-in `LARP_PC_FILE_FINER_MIB` / `LARP_PC_FILE_AT_ONCE_MIB`, decodes BC7 with `fast-bcpack 0.2.1`, logs Native CPU & busiest threads, and drops DualSense Bluetooth haptics wait CPU from ~7% to ~1%.\n- **Shader stutter & streaming smoothness:** bounds per-frame graphics pipeline waits with `LARP_PIPELINE_WAIT_MS` (default `8 ms`), paces look-behind texture creation with `LARP_PC_FILE_NEW_MS` (default `4 ms`), restores 8 Auto Classic subrender workers on 16\u201323T CPUs when Async Compute is off, and improves 8 GB / non-ReBAR VRAM handling.\n\n### F10 Overhaul, Mods, Input & Launcher\n- **11-category F10 + opt-in GTA 6 Game-style F10 + 13 Native locales:** reorganized Native F10 into 11 categories (3-column layout with inspector/advisor), added `f10_style = game`, added 620 Spanish F1 translations, full Vietnamese/Simplified & Traditional Chinese coverage, and live `<exe>/locales/<lang>.json` overrides.\n- **Full Launcher parity, Liquid Glass polish & 15 locales:** 11-tab single-row Settings layout with 49 newly exposed Native settings, metallic gold **PS5 Pro RT** preset pill, harmonized Liquid Glass **Mod Manager** strip on Play and Mods sheets, cleaned-up Resolution/Rollback/Discord controls, **Playtime** visibility toggles (Launcher UI + opt-in Discord Rich Presence), **Multi-monitor** selector (`LARP_DISPLAY`), hardened **Switch / Rollback Version** (strict URL/SHA-256/symlink/zip-slip verification), side-effect-free **Copy Launch Command / Env** preview, native COM Direct **`--play`** Desktop Shortcut, in-launcher **Patch Notes** viewer, F9 panel side tooltip, refreshed `debug-variables.json` (1,708 entries), and complete translations across all 15 shipped launcher languages.\n- **Mods, Marketplace & compatibility:** fast large-library Mod Manager V2 scanning with compact Undo history, safe orphan GC, deleted-file recovery, and disabled manual mod removal; pinned **VISE v1.2.1**; one-click **Marketplace** default sources; Native-aware **FasterMP/SixM** hosts and guard skips; in-place **GameInput** mod shim; **TrueKeys** pressure bar lock preservation; post-hook `title_watch` for runtime translation mods (`LARP_MODS_TITLE_WATCH=0` disables); and VISE plugin conflict naming on Native startup errors.\n- **Map, controls & overlay fixes:** `Space` places/removes pause map stars under the cursor, map markers follow the cursor, vehicle radio lists display right-stick keys, aircraft prompts show real flight keys, F9 CPU reports plain non-turbo busy time, F10 \u2192 Controls exposes vibration and trigger strength, customizable controller hotkey for F10, top-level Pause **Exit Game** with confirmation, smoother 1P/3P transitions, and Steam Input virtual pad support in Native.\n\n### Verification (SHA-256)\n```text\nfa83e5d848ab4515a8db3a1ff28c05edd40586eb131fa777269af8dbef4d3111  tequila-win64.zip\n```\n\n### Special Thanks & Credits\nHuge thank you to **Marc Mas** and **Nero (`thefrizzynero`)** for the incredible work, fixes, reviews, and dedication that made `v1.0.0` possible!\n\nThank you as well to:\n- **albiiced** (`Ememas07/tequila` `#13`\u2013`#17`, `#25`, `#41`, `#56`\u2013`#58`)\n- **Kole** (`Ememas07/tequila` `#43`, `#45`\u2013`#47`, `#50`\u2013`#55`, prompt glyphs)\n- **sikrohytv125** (`#314` full 16:9 Ultrawide)\n- **jorjanion** (`Ememas07/tequila` `#18`, `#22`, `#23`)\n- **MochaMishu** (LarpSandwich Native)\n- **TrustNo1** (Darner)\n- **clshortfuse** (RenoDX)\n- **MagdalenaBaie** (`#392`)\n- **zadyma** (AMD Anti-Lag 2, Radeon RT shadows & FSR FG motion fix)\n- **nbidal18** (`Ememas07/tequila` `#20`, `#26`)\n- **onydhserf** (`Ememas07/tequila` `#42`)\n- **xalow** (Windows Developer Mode NVIDIA shader-cache probe investigation)\n- **dd-drs** (`#359` power cables)\n- **ardu01** (`Ememas07/tequila` `#19`, `#21`)\n- **schema-naps** (`Ememas07/tequila` `#24`)\n- **808squigg** (Fidelity)\n- **r3d** (larp-more-better)\n- **VK** (**skuzadev**)\n- **linx** (**WaterFB**)\n- **VISE** (**letilav0**)\n- And every Fluxer community tester across 6\u201316 GB+ NVIDIA, AMD, and Intel GPUs.\n\n---\nOnly download Tequila from the official GitHub repository: `https://github.com/recompdev/tequila`.\n",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v1.0.0/SHA256SUMS.txt",
+              "id": 969282363,
+              "digest": "sha256:017363a08f8e165619e3df7b0672d63196adb565e2a016397a857f2f6b011c38",
+              "updated": "2026-12-30T04:03:22Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 75747711,
+              "url": "https://github.com/recompdev/tequila/releases/download/v1.0.0/tequila-win64.zip",
+              "id": 969281940,
+              "digest": "sha256:fa83e5d848ab4515a8db3a1ff28c05edd40586eb131fa777269af8dbef4d3111",
+              "updated": "2026-12-30T04:03:21Z"
+            }
+          ],
+          "date": "2026-12-30T04:03:15Z"
+        },
         {
           "tag": "v0.8.2",
           "notes": "Update from the launcher (**\u27f3 Update & Restart**) or download `tequila-win64.zip` below.\n\n## v0.8.2 (2026-12-29) \u2014 Mod Manager V2, XeSS/XeMFG, Debug Tab, Faster Startup, Controller Prompts & Stability\n\n- **Shader compatibility:** `render.pack` from v0.8.0 / v0.8.1 stays compatible. Updated shader programs and `often.bin` pipelines compile automatically on first start.\n\n### Launcher, Mods & UI\n- **Mod Manager V2:** install, update, toggle, and remove mods as packages (including multi-ZIP installs), organize sets with Collections, undo updates/removals, and roll back interrupted changes (by albiiced). Paginated mod sources now crawl all pages and eagerly resolve card thumbnails (#102).\n- **One-click VISE 1.2.0 switch (#147):** the pinned VISE 1.2.0 runner (by letilav0) appears as an off-by-default switch under **Mods \u2192 Installed**; turning it on downloads and installs the SHA-256-verified archive into the right Classic and Native folders (with private payload, stream/texture deployment, DGTX texture streaming, Story save forwarding, and fixed toggle handling). Nothing is downloaded, installed, or loaded while off.\n- **Liquid Glass UI alignment:** harmonized the v0.8.2 Mod Manager and Debug tab with Tequila's Liquid Glass aesthetic across dark and `paper` light themes.\n- **Debug tab (#143):** set `LARP_*` / `TEQUILA_*` variables right in Launcher Settings without a command window, with a searchable list of ~1,689 variables.\n- **XeSS / XeMFG & fixes (#152):** opt-in XeSS frame generation (XeMFG with MFG-Unlocker 1.8 and XeSS engine for DLSS INT8), fixing Enhanced Barriers state mismatches on sanitized XeSS inputs, sanitized motion vectors for Frame Generation under XeSS/FSR, `tickhold` 1\u00d7 V-Sync refresh leak under Intel XeFG, live multiplier pause/reset, `xefgSwapChainGetLastPresentStatus` checks, and launcher `own_int8` INI scoping/save ordering.\n- **VIrage v1.0.0 (headless) benchmark runtime:** optional download on the Runtimes page (by Marc Mas); benchmarks settle at noon and record 1% and 0.1% lows. Benchmark Results opens VIrage's actual results folder.\n- **New launcher toggles & tools:** **Clear Shader Cache** beside Prepare Shaders (#85), **Ray Tracing** toggle in Settings \u203a Graphics (#144), **Total FPS Cap** (#142, requested by raduagc), configurable **performance overlay hotkey** and persisted Off/Simple/Full mode (#72), **Steady Indirect Light warning** across all languages (#141), **F10 camera switch notice toggle** (#133), **Allow dev updates** (on by default; official `recompdev/tequila` releases always come first), NVIDIA **Developer Mode tip**, **Export Settings** while playing, multi-profile launch prompt & `VodkaPlayers.asi` warning (#92), **VODKA settings & Series S import fixes** (#55, #168), Native/DLAA persistence & F10 save (#101), MFG-Unlocker mismatch logs & crash advice gated on actual load (#214), and Cancel grace period during Prepare Shaders.\n- **Translations:** complete **Simplified Chinese** (#213, by Coalmeow) and **Vietnamese** (#119, by ALei2310) translations across the launcher, trophies, and Native.\n\n### Lights, Reflections, Upscaling & Visuals\n- **RTX 50 dark sky/cloud/fog blocks fixed:** bounds-checks the cloud shadow sample in `gather_classified` (Ememas07/tequila #9, by jorjanion), alongside early-depth sky/cloud block fixes.\n- **AMD RDNA 2 RT shadow fixes:** preserves negative bent-cone tilt on RDNA 2 with RT (`LARP_RDNA2_BENT_CONES=0` reverts) and softens dark shadows during exposure changes (`LARP_RDNA2_NIGHT_SHADOWS=0` reverts), with an **AMD RDNA2 shadow fix** toggle in Launcher Settings \u2192 Advanced (by zadyma and Marc Mas).\n- **Path Tracing fixes & stratification (#30, #70, #86, #153):** fixes `PtSlots::snapshot` `raw_bias` stride for `R32_UINT` typed uint descriptors (fixing plain index buffers, cutout sun shadows, and 4\u00d7 oversized bounds), preserves reservoir `age` in `pt_reuse_spatial.hlsl`, adds Full PT stratification to cut shadow/penumbra boiling, stabilizes headlights/contact shadows/rain, settles indirect GI sooner, and logs clear activation blockers.\n- **DLSS 5 (`neural_rendering`) Force On (#151) & HDR black-level fix (#89):** adds `Off / On / Force on` across Native, Classic, F1/F10, and Launcher (matching Ray Reconstruction), bypassing pressure/relapse/lockout auto-disables while keeping DLL/hardware/format checks intact, and fixes HDR near-black lifting/clipping.\n- **Full-detail reflections & upscale fix (#139):** new option in Settings \u2192 Graphics and F10 (off by default, Native & Classic); full-detail reflections below Ultra are no longer enlarged as if half size.\n- **Ray Reconstruction, reflections & shadows:** water RR guides and motion (#61), **16\u00d7 anisotropic filtering** on static samplers (#93), **street-lamp RT structures** and cleared borrowed view flags (#90), **car-bumper shadow trail fix** restricting GI history searches to foliage (#150, from Fidelity `hustler-10`), **Steady Indirect Light probe grain fix** (#104), **parked cars & people steady RT reflections** (`LARP_RT_STEADY_OBJECTS=0` reverts), **broken `2ee026ab4e20bbd5` mesh override disabled by default**, RT-off truly disabling Max RT and RR, consecutive-failure gating for Max RT with RR, reflection recovery after GI leaves Ultra (#57), satin wrap reflection distances & Max RR glimmer fix (#100), finite reflection samples (#66), lamp shadow tile ordering (#60), **full-resolution sun shadows & Sharp Shadows** (#45), **Blackwell 616\u2013620 sun-shadow fallback** (#48, #107), and **concrete road normal gradients** (#53).\n- **Image, sky, weather & display:** **milder night lens-flare resolution floor** (#149, #201; 270 px ceiling, `div = 3` cap), **smoother tree LOD crossfade** (#154; 10 m default), **HDR gray shadow lift** (#252), **0.4 s VRR flicker fix** (#241), **HDR `+Inf`/NaN clamp** on plain RR-miss fallback (#94), **ultrawide Safe Zone**, **16:10 & ultrawide phone photos** (#109), **smooth weather fade** & `varied` weather fix (#32, #56), and **draw distance applied from the first world frame** (#68).\n\n### Stability, Performance, CPU & VRAM\n- **Faster Startup (#136):** integrates Faster Startup for the first world load in Native with a launcher toggle (by Zlizz3R, MIT).\n- **Hybrid Intel CPU fixes (#49, #148, #209):** automatically detects shared-E-core hybrid CPUs, caps automatic `pc-reads` workers to 2, avoids automatic Full `ReaderShield` hitches (reported by leighstappen), keeps driver compile threads on E-cores (`LARP_DRIVER_THREADS=0/1`), and replaces Toolhelp thread snapshots with `NtGetNextThread` to eliminate 140\u2013340 ms stalls.\n- **Shader preload, warmup & cache resilience:** combined preload for driving-stall, `met.bin`, compute, and updated `often.bin` pipelines behind a bounded \"Play now\" wait window, unified RAM/commit caps, **stale driver-cache self-healing** (#98), and **driver shader cache preserved when `D3DSCache` is truncated**.\n- **VRAM & memory stability:** **file-texture heap compaction allowed under severe fragmentation during streaming** plus paced compaction (#114), **idle 4K interface target release made opt-in** (`LARP_PC_RENDER_IDLE_TARGETS=1` to enable), lazy depth twins & idle eviction, deferred D3D12 releases with low-VRAM/retry handling (#73), 6\u20138 GB VRAM residency & RR headroom (#97, #105, #106, #110, #112, #117), idle DLSS memory release (#54), 2 GiB frame-data arena boundary fix (#224), coalescing short-address allocator (#200), granule `MEM_DECOMMIT` fallback (#177), failed texture upload & abandoned present list guards (#193, #194), and linear-clamp unused sampler fallback (#50).\n- **Broad Native GPU, RT, PT, RR, CPU & streaming optimizations (#44, #46, #59, #63, #71, #74\u2013#81, #87, #91, #99, #113, #116, #118\u2013#122, #124\u2013#131, #135, #189, #207):** batched DLSS/RR/RT/PT barriers and in-place PT lit output, precomputed reflected hit displacement, shared BLAS/RT build inputs, 64-entry L1 program cache & 8-shard PSO lookup, combined copy lists & queue coalescing, transient descriptor caching, packed texture transitions & deferred UAV restores, trimmed sparse SIMD uploads, reduced tile-copy lock contention, intact streaming submissions & 64-job upload split, third swap-chain back buffer on Streamline windows when FG is off, 5 auto workers with async compute below 24 threads, command-page lending & Zen 2 placement, retirement-order-independent GPU queue timing, fast non-raw record pre-filter, low-latency audio/film stutter fixes, fewer idle wakeups, and dynamic UI texture recheck stall fixes.\n- **Frame rate, FG, crashes & tooling:** **map & pause menu follow player FPS cap** (#65, #137), **Reflex pacing under DLSS 2x FG cap** (#69), **3x/4x FG follow-game & pacing on RTX 20/30** with MFG Unlocker & DLSS INT8 coexistence (#67, #103), single long-frame DLSS-G resilience (#115), **cutscene-pause crash fix** (#145), **Pause menu Exit Game** (#95), **F10 timestamps & Streamline backbuffer hazard fix** (#111), **F9 1% lows fix** (#132), **hitch diagnostics** (#138) & **15 s stall thread stacks** (#62), **PE checksum & per-install stamp** on generated `native/tequila.exe` (#123), **PGO training build parity** (#216), and **Linux `VKD3D_CONFIG` `no_descriptor_heap`** (#251) & consistent `tequila` naming (#215).\n\n### Prompts, Controllers & Mod Compatibility\n- **New PlayStation & keyboard/mouse prompts (#140, #146):** redrawn button, stick, D-pad, key, mouse, and wheel icons across Native and Classic (drawn by Kole, triangle & supplemental keys by AeroWeak).\n- **DualSense & Xbox controllers:** opt-in USB haptics chain, Haptics/Trigger Boost, touchpad map pan/zoom, and background pads (from GIN TONIC AMERICA); **Xbox impulse triggers** toggle with restored v0.7.1 strength (`LARP_IMPULSE_COMFORT=1` for softer).\n- **Mod compatibility:** **ViceHook V2** startup order, **FasterMP 198 V7** adapter, **TrueKeys V2** mods-folder adapter, **Fluid Smoke Dynamics v4.1.7**, **Opus audio bridge**, **Enhanced Gore** overlay support, **`DynamicWeatherSeasons.asi`** weather hook yield (Ememas07/tequila #2), and harmless mods keeping Native CPU job hooks enabled.\n- **Input & settings:** map POI snap & hidden Windows cursor, scripted minigame mouse-to-right-stick (#84), aircraft keyboard roll/throttle bindings & `GasRiseMs`/`GasFallMs`, **Alt+Enter persistence** & benchmark resettle (#52), atomic **`bindings.ini` save retry** (#51), and clean `settings.ini` handling for foreign keys.\n\n### Classic version\n- Smooth weather fades & `varied` weather fix (#56), heap corruption crash logging (#62), Full-detail reflections & upscale fix (#139), DLSS 5 Force On (#151), milder night lens-flare floor (#149), Pause menu Exit Game (#95), and new PlayStation / keyboard / mouse prompts (#140, #146).\n\n### Special Thanks & Credits\n- **Huge special thanks to Marc Mas and Nero (`thefrizzynero`)** for the massive amount of engineering, fixes, optimizations, and testing that made Tequila v0.8.2 possible.\n- **v0.8.2 contributors & upstream:** **albiiced**, **Zlizz3R**, **Kole**, **AeroWeak**, **jorjanion**, **zadyma**, **mayathaim-hue**, **WaterFB (linx)**, **Sebastiannnnnnnnnnnnnnnn**, **GIN TONIC AMERICA** (and **Chris346logo**), **letilav0** (VISE), **dashdogy**, **sdli1995**, **Coalmeow**, **ALei2310**, **SixEyedVixen**, **otormund**, **dotab**, **timorjay**, **Elinchi**, **nickolasdeluca**, **SPIN0ZAi**, **Nept3k**, **Taylor Beeston**, **raduagc**, **VK** (`skuzadev` & contributors), **larp-more-better (LMB)**, **Fidelity** (`808squigg`), **Darner** (`TrustNo1`), **PengVIn**, **COROQ**, **Beer**, and our community testers on Fluxer.\n- Full per-feature and license attribution: [ATTRIBUTION.md](https://github.com/recompdev/tequila/blob/main/ATTRIBUTION.md).",
@@ -5250,6 +5277,11 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v1.0.0",
+      "time": "2026-12-30T04:42:03.030115+00:00"
+    },
     {
       "port": "Mandy",
       "text": "New release v2.2.5",
