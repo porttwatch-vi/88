@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T19:50:56.855140+00:00",
+  "checked": "2026-12-30T20:34:06.593353+00:00",
   "ranking": {
     "rows": [
       {
@@ -32,11 +32,11 @@
       },
       {
         "name": "Darner",
-        "score": 96.9,
+        "score": 97.2,
         "testers": 71,
         "fps": 30,
         "rt": "on",
-        "render": 0.91,
+        "render": 0.92,
         "vramGb": 11.6,
         "ramGb": 13,
         "playable": true,
@@ -61,12 +61,12 @@
       {
         "name": "victory-bogdy",
         "score": 96.5,
-        "testers": 119,
+        "testers": 118,
         "fps": 31,
         "rt": "on",
         "render": 0.9,
         "vramGb": 12,
-        "ramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -88,13 +88,13 @@
       },
       {
         "name": "mandy",
-        "score": 94.9,
-        "testers": 32,
-        "fps": 28.9,
+        "score": 95.3,
+        "testers": 33,
+        "fps": 29,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.9,
         "vramGb": 10.5,
-        "ramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -116,9 +116,9 @@
       },
       {
         "name": "clancy-larp",
-        "score": 90.4,
-        "testers": 60,
-        "fps": 26,
+        "score": 91,
+        "testers": 59,
+        "fps": 26.5,
         "rt": "on",
         "render": 0.86,
         "vramGb": 10.8,
@@ -136,8 +136,8 @@
       "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T19:37:13.061Z",
-    "checked": "2026-12-30T19:50:56.855140+00:00",
+    "updated": "2026-12-30T20:22:15.816Z",
+    "checked": "2026-12-30T20:34:06.593353+00:00",
     "status": "ok"
   },
   "ports": {
