@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T17:22:08.158860+00:00",
+  "checked": "2026-12-30T18:05:53.576856+00:00",
   "ranking": {
     "rows": [
       {
@@ -9,7 +9,7 @@
         "fps": 39.3,
         "rt": "on",
         "render": 0.96,
-        "vramGb": 13.4,
+        "vramGb": 13.2,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -66,7 +66,7 @@
         "rt": "on",
         "render": 0.9,
         "vramGb": 12,
-        "ramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -117,7 +117,7 @@
       {
         "name": "clancy-larp",
         "score": 90.4,
-        "testers": 61,
+        "testers": 60,
         "fps": 26,
         "rt": "on",
         "render": 0.86,
@@ -136,8 +136,8 @@
       "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T17:07:13.526Z",
-    "checked": "2026-12-30T17:22:08.158860+00:00",
+    "updated": "2026-12-30T17:52:31.834Z",
+    "checked": "2026-12-30T18:05:53.576856+00:00",
     "status": "ok"
   },
   "ports": {
