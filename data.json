@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T14:52:14.930768+00:00",
+  "checked": "2026-12-30T15:41:08.997478+00:00",
   "ranking": {
     "rows": [
       {
@@ -9,7 +9,7 @@
         "fps": 39.2,
         "rt": "on",
         "render": 0.95,
-        "vramGb": 13.1,
+        "vramGb": 13,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -33,26 +33,12 @@
       {
         "name": "Darner",
         "score": 96.9,
-        "testers": 70,
+        "testers": 71,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 11.6,
+        "vramGb": 11.1,
         "ramGb": 13,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "larp-more-better",
-        "score": 96.5,
-        "testers": 242,
-        "fps": 30.5,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 10.1,
-        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -73,9 +59,23 @@
         }
       },
       {
+        "name": "larp-more-better",
+        "score": 96.2,
+        "testers": 242,
+        "fps": 30.5,
+        "rt": "on",
+        "render": 0.89,
+        "vramGb": 10.1,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 123,
+        "testers": 121,
         "fps": 31,
         "rt": "on",
         "render": 0.89,
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "larpmorebetter": 1,
+      "suspect": 1,
       "darner": 2,
-      "vodkacontinued": 3,
-      "suspect": 4,
+      "larpmorebetter": 3,
+      "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T14:37:20.761Z",
-    "checked": "2026-12-30T14:52:14.930768+00:00",
+    "updated": "2026-12-30T15:37:31.841Z",
+    "checked": "2026-12-30T15:41:08.997478+00:00",
     "status": "ok"
   },
   "ports": {
