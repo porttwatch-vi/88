@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T01:58:38.479463+00:00",
+  "checked": "2026-12-30T02:52:54.064812+00:00",
   "ranking": {
     "rows": [
       {
@@ -75,8 +75,8 @@
       {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 147,
-        "fps": 31,
+        "testers": 144,
+        "fps": 30.8,
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
@@ -101,13 +101,13 @@
         }
       },
       {
-        "name": "clancy-larp",
-        "score": 91,
-        "testers": 62,
-        "fps": 26.5,
+        "name": "mandy",
+        "score": 93.5,
+        "testers": 33,
+        "fps": 28,
         "rt": "on",
-        "render": 0.86,
-        "vramGb": 10.2,
+        "render": 0.88,
+        "vramGb": 10.5,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -115,14 +115,14 @@
         }
       },
       {
-        "name": "mandy",
+        "name": "clancy-larp",
         "score": 91,
-        "testers": 32,
+        "testers": 62,
         "fps": 26.5,
         "rt": "on",
         "render": 0.86,
-        "vramGb": 10.5,
-        "ramGb": 12,
+        "vramGb": 10.8,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T01:52:31.962Z",
-    "checked": "2026-12-30T01:58:38.479463+00:00",
+    "updated": "2026-12-30T02:52:31.912Z",
+    "checked": "2026-12-30T02:52:54.064812+00:00",
     "status": "ok"
   },
   "ports": {
