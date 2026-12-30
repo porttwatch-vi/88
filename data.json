@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T11:59:25.087853+00:00",
+  "checked": "2026-12-30T12:55:31.919074+00:00",
   "ranking": {
     "rows": [
       {
@@ -87,6 +87,20 @@
         }
       },
       {
+        "name": "mandy",
+        "score": 94.9,
+        "testers": 32,
+        "fps": 28.9,
+        "rt": "on",
+        "render": 0.89,
+        "vramGb": 10.5,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "coroq",
         "score": 94.6,
         "testers": 86,
@@ -101,24 +115,10 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 94.6,
-        "testers": 33,
-        "fps": 28.7,
-        "rt": "on",
-        "render": 0.89,
-        "vramGb": 10.5,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "clancy-larp",
-        "score": 91.6,
+        "score": 91,
         "testers": 61,
-        "fps": 27,
+        "fps": 26.5,
         "rt": "on",
         "render": 0.86,
         "vramGb": 11,
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T11:52:24.387Z",
-    "checked": "2026-12-30T11:59:25.087853+00:00",
+    "updated": "2026-12-30T12:52:32.144Z",
+    "checked": "2026-12-30T12:55:31.919074+00:00",
     "status": "ok"
   },
   "ports": {
