@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T13:57:02.870620+00:00",
+  "checked": "2026-12-30T14:52:14.930768+00:00",
   "ranking": {
     "rows": [
       {
@@ -9,7 +9,7 @@
         "fps": 39.2,
         "rt": "on",
         "render": 0.95,
-        "vramGb": 13.2,
+        "vramGb": 13.1,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -47,11 +47,11 @@
       {
         "name": "larp-more-better",
         "score": 96.5,
-        "testers": 241,
-        "fps": 30.7,
+        "testers": 242,
+        "fps": 30.5,
         "rt": "on",
         "render": 0.9,
-        "vramGb": 10,
+        "vramGb": 10.1,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -75,7 +75,7 @@
       {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 124,
+        "testers": 123,
         "fps": 31,
         "rt": "on",
         "render": 0.89,
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T13:52:05.313Z",
-    "checked": "2026-12-30T13:57:02.870620+00:00",
+    "updated": "2026-12-30T14:37:20.761Z",
+    "checked": "2026-12-30T14:52:14.930768+00:00",
     "status": "ok"
   },
   "ports": {
