@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-30T20:34:06.593353+00:00",
+  "checked": "2026-12-30T21:19:38.509769+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 284,
-        "fps": 39.3,
+        "testers": 285,
+        "fps": 39.5,
         "rt": "on",
         "render": 0.96,
         "vramGb": 13.2,
@@ -46,11 +46,11 @@
       },
       {
         "name": "vodka-continued",
-        "score": 96.5,
+        "score": 96.9,
         "testers": 205,
         "fps": 30,
         "rt": "on",
-        "render": 0.9,
+        "render": 0.91,
         "vramGb": 11,
         "ramGb": 12,
         "playable": true,
@@ -136,8 +136,8 @@
       "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T20:22:15.816Z",
-    "checked": "2026-12-30T20:34:06.593353+00:00",
+    "updated": "2026-12-30T21:07:31.609Z",
+    "checked": "2026-12-30T21:19:38.509769+00:00",
     "status": "ok"
   },
   "ports": {
