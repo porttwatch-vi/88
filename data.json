@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T04:42:03.030115+00:00",
+  "checked": "2026-12-30T05:38:46.700310+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,9 +18,9 @@
       },
       {
         "name": "Suspect",
-        "score": 97.3,
-        "testers": 121,
-        "fps": 29.8,
+        "score": 97.6,
+        "testers": 122,
+        "fps": 30,
         "rt": "on",
         "render": 0.93,
         "vramGb": 9.7,
@@ -61,7 +61,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 203,
+        "testers": 204,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -75,10 +75,24 @@
       {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 142,
+        "testers": 141,
         "fps": 31,
         "rt": "on",
         "render": 0.89,
+        "vramGb": 12,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "coroq",
+        "score": 94.6,
+        "testers": 86,
+        "fps": 29,
+        "rt": "on",
+        "render": 0.88,
         "vramGb": 12,
         "ramGb": 10,
         "playable": true,
@@ -95,20 +109,6 @@
         "render": 0.89,
         "vramGb": 10.5,
         "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "coroq",
-        "score": 94.3,
-        "testers": 85,
-        "fps": 28.7,
-        "rt": "on",
-        "render": 0.88,
-        "vramGb": 12,
-        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T04:37:10.809Z",
-    "checked": "2026-12-30T04:42:03.030115+00:00",
+    "updated": "2026-12-30T05:37:04.644Z",
+    "checked": "2026-12-30T05:38:46.700310+00:00",
     "status": "ok"
   },
   "ports": {
