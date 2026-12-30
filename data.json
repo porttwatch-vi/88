@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T21:19:38.509769+00:00",
+  "checked": "2026-12-30T22:05:54.590954+00:00",
   "ranking": {
     "rows": [
       {
@@ -47,7 +47,7 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 205,
+        "testers": 206,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
@@ -87,26 +87,12 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 95.3,
-        "testers": 33,
-        "fps": 29,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 10.5,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "coroq",
-        "score": 94.6,
+        "score": 95,
         "testers": 87,
         "fps": 29,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 12,
         "ramGb": 11,
         "playable": true,
@@ -115,13 +101,27 @@
         }
       },
       {
-        "name": "clancy-larp",
-        "score": 91,
-        "testers": 59,
-        "fps": 26.5,
+        "name": "mandy",
+        "score": 94.6,
+        "testers": 33,
+        "fps": 29,
         "rt": "on",
-        "render": 0.86,
-        "vramGb": 10.8,
+        "render": 0.88,
+        "vramGb": 10.2,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "clancy-larp",
+        "score": 92.3,
+        "testers": 60,
+        "fps": 27,
+        "rt": "on",
+        "render": 0.88,
+        "vramGb": 11.1,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -136,8 +136,8 @@
       "vodkacontinued": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T21:07:31.609Z",
-    "checked": "2026-12-30T21:19:38.509769+00:00",
+    "updated": "2026-12-30T21:52:29.875Z",
+    "checked": "2026-12-30T22:05:54.590954+00:00",
     "status": "ok"
   },
   "ports": {
