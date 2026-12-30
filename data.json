@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T02:52:54.064812+00:00",
+  "checked": "2026-12-30T03:46:42.999945+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,12 +18,12 @@
       },
       {
         "name": "Suspect",
-        "score": 97.1,
-        "testers": 120,
-        "fps": 29.6,
+        "score": 97.3,
+        "testers": 121,
+        "fps": 29.8,
         "rt": "on",
         "render": 0.93,
-        "vramGb": 9.6,
+        "vramGb": 9.7,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -61,7 +61,7 @@
       {
         "name": "vodka-continued",
         "score": 96.5,
-        "testers": 199,
+        "testers": 202,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -75,12 +75,26 @@
       {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 144,
-        "fps": 30.8,
+        "testers": 143,
+        "fps": 31,
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
         "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "mandy",
+        "score": 95,
+        "testers": 33,
+        "fps": 28.7,
+        "rt": "on",
+        "render": 0.9,
+        "vramGb": 10.5,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -94,20 +108,6 @@
         "rt": "on",
         "render": 0.88,
         "vramGb": 12,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "mandy",
-        "score": 93.5,
-        "testers": 33,
-        "fps": 28,
-        "rt": "on",
-        "render": 0.88,
-        "vramGb": 10.5,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -136,8 +136,8 @@
       "suspect": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T02:52:31.912Z",
-    "checked": "2026-12-30T02:52:54.064812+00:00",
+    "updated": "2026-12-30T03:37:14.919Z",
+    "checked": "2026-12-30T03:46:42.999945+00:00",
     "status": "ok"
   },
   "ports": {
