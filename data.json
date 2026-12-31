@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T00:02:05.018474+00:00",
+  "checked": "2026-12-31T00:58:56.276506+00:00",
   "ranking": {
     "rows": [
       {
@@ -18,11 +18,11 @@
       },
       {
         "name": "Suspect",
-        "score": 97.6,
+        "score": 97.2,
         "testers": 119,
         "fps": 30,
         "rt": "on",
-        "render": 0.93,
+        "render": 0.92,
         "vramGb": 9.9,
         "ramGb": 11,
         "playable": true,
@@ -33,7 +33,7 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 203,
+        "testers": 204,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
@@ -65,22 +65,8 @@
         "fps": 30.3,
         "rt": "on",
         "render": 0.9,
-        "vramGb": 10.1,
-        "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "victory-bogdy",
-        "score": 96.5,
-        "testers": 114,
-        "fps": 31,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 12,
-        "ramGb": 10,
+        "vramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -89,12 +75,26 @@
       {
         "name": "Darner",
         "score": 96.5,
-        "testers": 72,
+        "testers": 71,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
         "vramGb": 11.1,
         "ramGb": 13,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "victory-bogdy",
+        "score": 95.8,
+        "testers": 115,
+        "fps": 31.5,
+        "rt": "on",
+        "render": 0.88,
+        "vramGb": 11.6,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -117,7 +117,7 @@
       {
         "name": "clancy-larp",
         "score": 92.3,
-        "testers": 59,
+        "testers": 58,
         "fps": 27,
         "rt": "on",
         "render": 0.88,
@@ -136,8 +136,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2026-12-30T23:52:04.430Z",
-    "checked": "2026-12-31T00:02:05.018474+00:00",
+    "updated": "2026-12-31T00:52:31.493Z",
+    "checked": "2026-12-31T00:58:56.276506+00:00",
     "status": "ok"
   },
   "ports": {
