@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-31T18:26:12.885486+00:00",
+  "checked": "2026-12-31T19:20:28.736266+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
         "testers": 286,
-        "fps": 39.3,
+        "fps": 39.6,
         "rt": "on",
         "render": 0.96,
         "vramGb": 13.2,
@@ -17,26 +17,12 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 97.2,
-        "testers": 36,
-        "fps": 32,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 9.8,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "WingVIn",
-        "score": 97.2,
+        "score": 97.6,
         "testers": 25,
         "fps": 35,
         "rt": "on",
-        "render": 0.92,
+        "render": 0.93,
         "vramGb": 13.8,
         "ramGb": 17,
         "playable": true,
@@ -101,10 +87,24 @@
         }
       },
       {
+        "name": "mandy",
+        "score": 96.5,
+        "testers": 37,
+        "fps": 33.5,
+        "rt": "on",
+        "render": 0.9,
+        "vramGb": 9.8,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 105,
-        "fps": 32,
+        "testers": 103,
+        "fps": 31,
         "rt": "on",
         "render": 0.89,
         "vramGb": 11.6,
@@ -144,14 +144,14 @@
       }
     ],
     "previousRanks": {
-      "vodkacontinued": 1,
-      "suspect": 2,
-      "mandy": 3,
+      "mandy": 1,
+      "vodkacontinued": 2,
+      "suspect": 3,
       "larpmorebetter": 4,
       "darner": 5
     },
-    "updated": "2026-12-31T18:22:31.390Z",
-    "checked": "2026-12-31T18:26:12.885486+00:00",
+    "updated": "2026-12-31T19:07:30.728Z",
+    "checked": "2026-12-31T19:20:28.736266+00:00",
     "status": "ok"
   },
   "ports": {
