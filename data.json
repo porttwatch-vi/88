@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T03:44:20.478745+00:00",
+  "checked": "2026-12-31T04:40:11.054267+00:00",
   "ranking": {
     "rows": [
       {
@@ -74,13 +74,13 @@
       },
       {
         "name": "mandy",
-        "score": 96.4,
-        "testers": 33,
-        "fps": 29,
+        "score": 96.3,
+        "testers": 34,
+        "fps": 29.5,
         "rt": "on",
-        "render": 0.93,
-        "vramGb": 10.2,
-        "ramGb": 12,
+        "render": 0.91,
+        "vramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -89,8 +89,8 @@
       {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 114,
-        "fps": 32,
+        "testers": 113,
+        "fps": 31.5,
         "rt": "on",
         "render": 0.88,
         "vramGb": 11.6,
@@ -136,8 +136,8 @@
       "larpmorebetter": 4,
       "darner": 5
     },
-    "updated": "2026-12-31T03:37:29.948Z",
-    "checked": "2026-12-31T03:44:20.478745+00:00",
+    "updated": "2026-12-31T04:37:31.513Z",
+    "checked": "2026-12-31T04:40:11.054267+00:00",
     "status": "ok"
   },
   "ports": {
