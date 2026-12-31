@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T17:44:32.034425+00:00",
+  "checked": "2026-12-31T18:26:12.885486+00:00",
   "ranking": {
     "rows": [
       {
@@ -31,6 +31,20 @@
         }
       },
       {
+        "name": "WingVIn",
+        "score": 97.2,
+        "testers": 25,
+        "fps": 35,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 13.8,
+        "ramGb": 17,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "vodka-continued",
         "score": 96.9,
         "testers": 209,
@@ -51,7 +65,7 @@
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 9.9,
+        "vramGb": 10,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -61,7 +75,7 @@
       {
         "name": "larp-more-better",
         "score": 96.5,
-        "testers": 236,
+        "testers": 237,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -80,7 +94,7 @@
         "rt": "on",
         "render": 0.9,
         "vramGb": 11,
-        "ramGb": 13,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
@@ -136,8 +150,8 @@
       "larpmorebetter": 4,
       "darner": 5
     },
-    "updated": "2026-12-31T17:37:28.227Z",
-    "checked": "2026-12-31T17:44:32.034425+00:00",
+    "updated": "2026-12-31T18:22:31.390Z",
+    "checked": "2026-12-31T18:26:12.885486+00:00",
     "status": "ok"
   },
   "ports": {
