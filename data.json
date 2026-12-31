@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T11:26:16.659336+00:00",
+  "checked": "2026-12-31T12:14:12.659095+00:00",
   "ranking": {
     "rows": [
       {
@@ -11,34 +11,6 @@
         "render": 0.96,
         "vramGb": 13.2,
         "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "vodka-continued",
-        "score": 97.2,
-        "testers": 207,
-        "fps": 30,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 11,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "Suspect",
-        "score": 97.2,
-        "testers": 121,
-        "fps": 30,
-        "rt": "on",
-        "render": 0.92,
-        "vramGb": 9.9,
-        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -59,6 +31,48 @@
         }
       },
       {
+        "name": "vodka-continued",
+        "score": 96.9,
+        "testers": 207,
+        "fps": 30,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 11,
+        "ramGb": 12,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "Suspect",
+        "score": 96.9,
+        "testers": 122,
+        "fps": 30,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 9.9,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "Darner",
+        "score": 96.9,
+        "testers": 72,
+        "fps": 30,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 11,
+        "ramGb": 13,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "larp-more-better",
         "score": 96.5,
         "testers": 241,
@@ -73,23 +87,9 @@
         }
       },
       {
-        "name": "Darner",
-        "score": 96.5,
-        "testers": 71,
-        "fps": 30,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 11.1,
-        "ramGb": 13,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 111,
+        "testers": 109,
         "fps": 31,
         "rt": "on",
         "render": 0.89,
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "suspect": 1,
-      "vodkacontinued": 2,
-      "larpmorebetter": 3,
-      "darner": 4,
-      "mandy": 5
+      "vodkacontinued": 1,
+      "suspect": 2,
+      "mandy": 3,
+      "larpmorebetter": 4,
+      "darner": 5
     },
-    "updated": "2026-12-31T11:22:27.664Z",
-    "checked": "2026-12-31T11:26:16.659336+00:00",
+    "updated": "2026-12-31T12:07:32.580Z",
+    "checked": "2026-12-31T12:14:12.659095+00:00",
     "status": "ok"
   },
   "ports": {
