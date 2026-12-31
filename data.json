@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T08:49:30.517051+00:00",
+  "checked": "2026-12-31T09:41:04.856526+00:00",
   "ranking": {
     "rows": [
       {
@@ -88,11 +88,11 @@
       },
       {
         "name": "victory-bogdy",
-        "score": 95.8,
-        "testers": 112,
-        "fps": 31.5,
+        "score": 96.2,
+        "testers": 111,
+        "fps": 31,
         "rt": "on",
-        "render": 0.88,
+        "render": 0.89,
         "vramGb": 11.6,
         "ramGb": 11,
         "playable": true,
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-31T08:37:28.980Z",
-    "checked": "2026-12-31T08:49:30.517051+00:00",
+    "updated": "2026-12-31T09:37:31.707Z",
+    "checked": "2026-12-31T09:41:04.856526+00:00",
     "status": "ok"
   },
   "ports": {
