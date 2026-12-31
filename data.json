@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T12:14:12.659095+00:00",
+  "checked": "2026-12-31T13:21:35.725536+00:00",
   "ranking": {
     "rows": [
       {
@@ -33,7 +33,7 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 207,
+        "testers": 209,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
@@ -116,9 +116,9 @@
       },
       {
         "name": "clancy-larp",
-        "score": 91.7,
-        "testers": 57,
-        "fps": 26.5,
+        "score": 92.3,
+        "testers": 56,
+        "fps": 27,
         "rt": "on",
         "render": 0.88,
         "vramGb": 11,
@@ -136,8 +136,8 @@
       "larpmorebetter": 4,
       "darner": 5
     },
-    "updated": "2026-12-31T12:07:32.580Z",
-    "checked": "2026-12-31T12:14:12.659095+00:00",
+    "updated": "2026-12-31T13:07:31.409Z",
+    "checked": "2026-12-31T13:21:35.725536+00:00",
     "status": "ok"
   },
   "ports": {
