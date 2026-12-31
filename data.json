@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T06:37:43.680747+00:00",
+  "checked": "2026-12-31T07:54:10.793810+00:00",
   "ranking": {
     "rows": [
       {
@@ -19,7 +19,7 @@
       {
         "name": "vodka-continued",
         "score": 97.2,
-        "testers": 205,
+        "testers": 206,
         "fps": 30,
         "rt": "on",
         "render": 0.92,
@@ -33,7 +33,7 @@
       {
         "name": "Suspect",
         "score": 97.2,
-        "testers": 120,
+        "testers": 121,
         "fps": 30,
         "rt": "on",
         "render": 0.92,
@@ -89,7 +89,7 @@
       {
         "name": "victory-bogdy",
         "score": 95.8,
-        "testers": 113,
+        "testers": 112,
         "fps": 31.5,
         "rt": "on",
         "render": 0.88,
@@ -102,9 +102,9 @@
       },
       {
         "name": "coroq",
-        "score": 95,
-        "testers": 86,
-        "fps": 29,
+        "score": 95.6,
+        "testers": 87,
+        "fps": 29.5,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -116,12 +116,12 @@
       },
       {
         "name": "clancy-larp",
-        "score": 92.3,
-        "testers": 56,
-        "fps": 27,
+        "score": 91.7,
+        "testers": 57,
+        "fps": 26.5,
         "rt": "on",
         "render": 0.88,
-        "vramGb": 11.1,
+        "vramGb": 11,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -136,8 +136,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-31T06:37:18.251Z",
-    "checked": "2026-12-31T06:37:43.680747+00:00",
+    "updated": "2026-12-31T07:52:10.326Z",
+    "checked": "2026-12-31T07:54:10.793810+00:00",
     "status": "ok"
   },
   "ports": {
