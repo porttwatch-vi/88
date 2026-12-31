@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-31T22:49:42.306187+00:00",
+  "checked": "2026-12-31T23:25:10.011903+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 281,
-        "fps": 39.5,
+        "testers": 280,
+        "fps": 39.6,
         "rt": "on",
         "render": 0.95,
         "vramGb": 13.2,
@@ -19,7 +19,7 @@
       {
         "name": "Suspect",
         "score": 97.2,
-        "testers": 123,
+        "testers": 124,
         "fps": 30,
         "rt": "on",
         "render": 0.92,
@@ -33,8 +33,8 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 212,
-        "fps": 30,
+        "testers": 213,
+        "fps": 30.1,
         "rt": "on",
         "render": 0.91,
         "vramGb": 11,
@@ -59,28 +59,28 @@
         }
       },
       {
-        "name": "WingVIn",
-        "score": 96.9,
-        "testers": 27,
-        "fps": 37.8,
+        "name": "victory-bogdy",
+        "score": 96.5,
+        "testers": 102,
+        "fps": 31.5,
         "rt": "on",
-        "render": 0.91,
-        "vramGb": 13.6,
-        "ramGb": 13,
+        "render": 0.9,
+        "vramGb": 11.6,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "victory-bogdy",
+        "name": "WingVIn",
         "score": 96.5,
-        "testers": 103,
-        "fps": 31,
+        "testers": 27,
+        "fps": 37.8,
         "rt": "on",
         "render": 0.9,
-        "vramGb": 11.6,
-        "ramGb": 11,
+        "vramGb": 13.6,
+        "ramGb": 13,
         "playable": true,
         "milestones": {
           "playable": true
@@ -150,8 +150,8 @@
       "darner": 4,
       "mandy": 5
     },
-    "updated": "2026-12-31T22:37:25.638Z",
-    "checked": "2026-12-31T22:49:42.306187+00:00",
+    "updated": "2026-12-31T23:22:08.960Z",
+    "checked": "2026-12-31T23:25:10.011903+00:00",
     "status": "ok"
   },
   "ports": {
