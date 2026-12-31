@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T16:06:26.870179+00:00",
+  "checked": "2026-12-31T16:56:42.904445+00:00",
   "ranking": {
     "rows": [
       {
@@ -19,7 +19,7 @@
       {
         "name": "vodka-continued",
         "score": 96.9,
-        "testers": 211,
+        "testers": 209,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
@@ -61,8 +61,8 @@
       {
         "name": "larp-more-better",
         "score": 96.5,
-        "testers": 241,
-        "fps": 30.2,
+        "testers": 236,
+        "fps": 30,
         "rt": "on",
         "render": 0.9,
         "vramGb": 10,
@@ -75,7 +75,7 @@
       {
         "name": "Darner",
         "score": 96.5,
-        "testers": 72,
+        "testers": 71,
         "fps": 30,
         "rt": "on",
         "render": 0.9,
@@ -89,8 +89,8 @@
       {
         "name": "victory-bogdy",
         "score": 96.2,
-        "testers": 107,
-        "fps": 31,
+        "testers": 105,
+        "fps": 32,
         "rt": "on",
         "render": 0.89,
         "vramGb": 11.6,
@@ -102,9 +102,9 @@
       },
       {
         "name": "coroq",
-        "score": 95.6,
-        "testers": 87,
-        "fps": 29.5,
+        "score": 95,
+        "testers": 86,
+        "fps": 29,
         "rt": "on",
         "render": 0.89,
         "vramGb": 12,
@@ -136,8 +136,8 @@
       "mandy": 4,
       "larpmorebetter": 5
     },
-    "updated": "2026-12-31T15:52:25.926Z",
-    "checked": "2026-12-31T16:06:26.870179+00:00",
+    "updated": "2026-12-31T16:52:23.746Z",
+    "checked": "2026-12-31T16:56:42.904445+00:00",
     "status": "ok"
   },
   "ports": {
