@@ -1,12 +1,12 @@
 {
-  "checked": "2027-01-01T00:01:45.517899+00:00",
+  "checked": "2027-01-01T01:07:29.941740+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 280,
-        "fps": 39.6,
+        "testers": 279,
+        "fps": 39.5,
         "rt": "on",
         "render": 0.95,
         "vramGb": 13.2,
@@ -17,28 +17,28 @@
         }
       },
       {
-        "name": "victory-bogdy",
+        "name": "vodka-continued",
         "score": 97.2,
-        "testers": 103,
-        "fps": 31,
+        "testers": 213,
+        "fps": 30.1,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 11.6,
-        "ramGb": 10,
+        "vramGb": 11,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "vodka-continued",
-        "score": 96.9,
-        "testers": 213,
-        "fps": 30.1,
+        "name": "victory-bogdy",
+        "score": 97.2,
+        "testers": 102,
+        "fps": 31.5,
         "rt": "on",
-        "render": 0.91,
-        "vramGb": 11,
-        "ramGb": 12,
+        "render": 0.92,
+        "vramGb": 11.6,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -65,7 +65,7 @@
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 11,
+        "vramGb": 11.1,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -87,28 +87,28 @@
         }
       },
       {
-        "name": "larp-more-better",
-        "score": 96.2,
-        "testers": 232,
-        "fps": 30.2,
+        "name": "mandy",
+        "score": 96.5,
+        "testers": 39,
+        "fps": 35.2,
         "rt": "on",
-        "render": 0.89,
-        "vramGb": 10,
-        "ramGb": 10,
+        "render": 0.9,
+        "vramGb": 9.8,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "mandy",
+        "name": "larp-more-better",
         "score": 96.2,
-        "testers": 39,
-        "fps": 33.5,
+        "testers": 230,
+        "fps": 30.5,
         "rt": "on",
         "render": 0.89,
-        "vramGb": 9.7,
-        "ramGb": 12,
+        "vramGb": 10,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -131,7 +131,7 @@
       {
         "name": "clancy-larp",
         "score": 92.7,
-        "testers": 55,
+        "testers": 54,
         "fps": 27,
         "rt": "on",
         "render": 0.89,
@@ -144,14 +144,14 @@
       }
     ],
     "previousRanks": {
-      "suspect": 1,
-      "vodkacontinued": 2,
+      "vodkacontinued": 1,
+      "suspect": 2,
       "darner": 3,
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2026-12-31T23:52:09.235Z",
-    "checked": "2027-01-01T00:01:45.517899+00:00",
+    "updated": "2027-01-01T01:07:16.953Z",
+    "checked": "2027-01-01T01:07:29.941740+00:00",
     "status": "ok"
   },
   "ports": {
