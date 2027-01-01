@@ -1,12 +1,12 @@
 {
-  "checked": "2027-01-01T20:58:10.752659+00:00",
+  "checked": "2027-01-01T21:36:48.074266+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 248,
-        "fps": 39.2,
+        "testers": 247,
+        "fps": 39.3,
         "rt": "on",
         "render": 0.96,
         "vramGb": 13,
@@ -75,7 +75,7 @@
       {
         "name": "victory-bogdy",
         "score": 96.5,
-        "testers": 93,
+        "testers": 92,
         "fps": 33,
         "rt": "on",
         "render": 0.9,
@@ -89,8 +89,8 @@
       {
         "name": "larp-more-better",
         "score": 96.2,
-        "testers": 213,
-        "fps": 30.2,
+        "testers": 212,
+        "fps": 30.3,
         "rt": "on",
         "render": 0.89,
         "vramGb": 10,
@@ -136,8 +136,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-01T20:52:31.272Z",
-    "checked": "2027-01-01T20:58:10.752659+00:00",
+    "updated": "2027-01-01T21:22:19.116Z",
+    "checked": "2027-01-01T21:36:48.074266+00:00",
     "status": "ok"
   },
   "ports": {
