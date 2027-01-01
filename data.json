@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T07:40:15.195409+00:00",
+  "checked": "2027-01-01T08:35:40.682017+00:00",
   "ranking": {
     "rows": [
       {
@@ -45,6 +45,20 @@
         }
       },
       {
+        "name": "victory-bogdy",
+        "score": 96.9,
+        "testers": 100,
+        "fps": 32.2,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 11.2,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "Darner",
         "score": 96.9,
         "testers": 73,
@@ -73,28 +87,28 @@
         }
       },
       {
-        "name": "victory-bogdy",
+        "name": "larp-more-better",
         "score": 96.5,
-        "testers": 100,
-        "fps": 32.2,
+        "testers": 224,
+        "fps": 30.5,
         "rt": "on",
         "render": 0.9,
-        "vramGb": 11.2,
-        "ramGb": 10,
+        "vramGb": 10,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "larp-more-better",
-        "score": 96.2,
-        "testers": 224,
-        "fps": 30.5,
+        "name": "coroq",
+        "score": 95.9,
+        "testers": 87,
+        "fps": 29.5,
         "rt": "on",
-        "render": 0.89,
-        "vramGb": 10,
-        "ramGb": 11,
+        "render": 0.9,
+        "vramGb": 12,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -109,20 +123,6 @@
         "render": 0.88,
         "vramGb": 9.5,
         "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "coroq",
-        "score": 95.7,
-        "testers": 86,
-        "fps": 29,
-        "rt": "on",
-        "render": 0.91,
-        "vramGb": 12,
-        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -150,8 +150,8 @@
       "mandy": 4,
       "larpmorebetter": 5
     },
-    "updated": "2027-01-01T07:37:16.264Z",
-    "checked": "2027-01-01T07:40:15.195409+00:00",
+    "updated": "2027-01-01T08:22:23.535Z",
+    "checked": "2027-01-01T08:35:40.682017+00:00",
     "status": "ok"
   },
   "ports": {
