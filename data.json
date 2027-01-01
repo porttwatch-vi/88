@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T23:25:10.011903+00:00",
+  "checked": "2027-01-01T00:01:45.517899+00:00",
   "ranking": {
     "rows": [
       {
@@ -17,14 +17,14 @@
         }
       },
       {
-        "name": "Suspect",
+        "name": "victory-bogdy",
         "score": 97.2,
-        "testers": 124,
-        "fps": 30,
+        "testers": 103,
+        "fps": 31,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 10,
-        "ramGb": 11,
+        "vramGb": 11.6,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -45,6 +45,20 @@
         }
       },
       {
+        "name": "Suspect",
+        "score": 96.9,
+        "testers": 125,
+        "fps": 30,
+        "rt": "on",
+        "render": 0.91,
+        "vramGb": 10,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "Darner",
         "score": 96.9,
         "testers": 72,
@@ -59,26 +73,12 @@
         }
       },
       {
-        "name": "victory-bogdy",
-        "score": 96.5,
-        "testers": 102,
-        "fps": 31.5,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 11.6,
-        "ramGb": 11,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "WingVIn",
-        "score": 96.5,
+        "score": 96.9,
         "testers": 27,
         "fps": 37.8,
         "rt": "on",
-        "render": 0.9,
+        "render": 0.91,
         "vramGb": 13.6,
         "ramGb": 13,
         "playable": true,
@@ -89,8 +89,8 @@
       {
         "name": "larp-more-better",
         "score": 96.2,
-        "testers": 233,
-        "fps": 30,
+        "testers": 232,
+        "fps": 30.2,
         "rt": "on",
         "render": 0.89,
         "vramGb": 10,
@@ -107,7 +107,7 @@
         "fps": 33.5,
         "rt": "on",
         "render": 0.89,
-        "vramGb": 9.8,
+        "vramGb": 9.7,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -144,14 +144,14 @@
       }
     ],
     "previousRanks": {
-      "vodkacontinued": 1,
-      "suspect": 2,
-      "larpmorebetter": 3,
-      "darner": 4,
+      "suspect": 1,
+      "vodkacontinued": 2,
+      "darner": 3,
+      "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2026-12-31T23:22:08.960Z",
-    "checked": "2026-12-31T23:25:10.011903+00:00",
+    "updated": "2026-12-31T23:52:09.235Z",
+    "checked": "2027-01-01T00:01:45.517899+00:00",
     "status": "ok"
   },
   "ports": {
