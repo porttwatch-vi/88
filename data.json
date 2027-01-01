@@ -1,29 +1,15 @@
 {
-  "checked": "2027-01-01T22:55:56.809788+00:00",
+  "checked": "2027-01-01T23:33:04.667955+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 240,
-        "fps": 39.5,
+        "testers": 237,
+        "fps": 39.6,
         "rt": "on",
         "render": 0.96,
         "vramGb": 13,
-        "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "Suspect",
-        "score": 97.6,
-        "testers": 130,
-        "fps": 30,
-        "rt": "on",
-        "render": 0.93,
-        "vramGb": 9.4,
         "ramGb": 10,
         "playable": true,
         "milestones": {
@@ -59,6 +45,20 @@
         }
       },
       {
+        "name": "Suspect",
+        "score": 97.2,
+        "testers": 130,
+        "fps": 30,
+        "rt": "on",
+        "render": 0.92,
+        "vramGb": 9.4,
+        "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "Darner",
         "score": 96.9,
         "testers": 73,
@@ -75,7 +75,7 @@
       {
         "name": "victory-bogdy",
         "score": 96.5,
-        "testers": 92,
+        "testers": 91,
         "fps": 33,
         "rt": "on",
         "render": 0.9,
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "vodkacontinued": 1,
-      "suspect": 2,
+      "suspect": 1,
+      "vodkacontinued": 2,
       "darner": 3,
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-01T22:52:31.568Z",
-    "checked": "2027-01-01T22:55:56.809788+00:00",
+    "updated": "2027-01-01T23:22:31.410Z",
+    "checked": "2027-01-01T23:33:04.667955+00:00",
     "status": "ok"
   },
   "ports": {
@@ -1282,9 +1282,46 @@
           ],
           "date": "2026-12-10T17:37:47Z",
           "archived_at": "2026-12-30T13:57:02.870620+00:00"
+        },
+        {
+          "tag": "v2026.12.10.05",
+          "notes": "# Darner v2026.12.10.05\n\n**Fixed:** F1 not showing the correct menu for some people. F1 now always opens Darner's menu.\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: 35da4fd34f69c887f06f90761b33bb1f1f202c4b035e585341f2506259beb26e\n",
+          "assets": [
+            "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 40531968,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.05/darner.exe",
+              "id": 3875,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2026-12-10T17:55:37Z",
+          "archived_at": "2027-01-01T23:33:04.667955+00:00"
         }
       ],
       "releases": [
+        {
+          "tag": "v2027.01.01.01",
+          "notes": "## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**The first start takes longer once.** Shaders are prepared again, on every card.\n\n**There is one Darner.** If you come from a version with \"Classic\" or \"Native\" in F1: Classic was the old way to run the game and is gone since v2026.12.25.01. Resizable BAR isn't needed, but the game is faster with it.\n\n**The launcher**\n- Darner now opens a launcher before the game: pick your settings there, with the same choices as in F1. It works with mouse, keyboard and controller. **Play** (or F5) starts the game.\n- **The launcher can be turned on and off.** If you don't want it, turn off **Show launcher on startup** at its top right, and Darner goes straight into the game. To bring it back, use the same switch in F1 > Display and info.\n- **Update Darner** downloads the latest release, checks it and puts it in place. Your old exe stays as `darner.exe.old`. Darner never looks for updates by itself: the check at the start is gone, and it only connects when you press the button.\n- Buttons download the DLSS, FSR and XeSS files and show which ones you already have.\n\n**Should be fixed (tell us how it goes)**\n- **A crash with \"Clear wanted level\"** in the trainer\n- **A crash after changing ray-traced local shadows while playing:** the setting now waits for the next start, as F1 says.\n- **A crash around boats** when somebody reacts to one\n- **Ray-traced shadows and reflections that vanished** for some objects\n- **Bridge beams** throw ray-traced sun shadows.\n- **Textures that left a full card** no longer jump straight back onto it.\n- **Shaders prepared again and again during play** on PCs with little free memory\n- **Lost graphics card:** more causes are gone around frame generation, DLSS 5 and ray tracing.\n- **Blue dots filter on RX 9000:** leaves in front of a bright sky stay dark.\n- **FSR frame generation:** no more light trail beside the car and no bright frame at the screen's sides. Waypoints and signs move in every generated picture, with DLSS too.\n- **Pause menu and map** run at their own speed with frame generation and a low frame limit.\n- **Mouse in the game's menus**, and on the achievements page\n- **Esc** goes back in the game's menus.\n- **The DualSense mod** gets the controller to itself again.\n- **Raw reflections** use the right shaders again.\n- The trainer's money waits until the game takes it.\n- The benchmark needs a save and starts only once.\n\n**Faster**\n- NVIDIA cards with more than 8 GB compute beside the drawing when ray tracing is on (\"Asynchronous compute\" in F1).\n- Ray tracing needs less memory while the world loads.\n- Large cards keep a little more memory free, so frames wait less.\n\n**New in F1**\n- **Path tracing** (experimental, off): needs Ray Reconstruction and a strong card. It costs a lot of fps and video memory.\n- **Compare a change:** turns an option on and off while you play and tells you what it costs. It can also run all tests in a row.\n- **Keyboard/Mouse** has its own tab: a picture of the keyboard shows what each key does, and you can change it there.\n- **Play a shared save** in a profile of its own\n- **Sun shadow distance**, up to 160 metres\n- **Shade behind leaves** (off)\n- **Weather tint:** makes the yellow of sunny days weaker, or takes it off\n- **Centred car sound** (off)\n- **Best cores for the game** (off): for Ryzen processors with two chiplets, and now for Intel processors with performance and efficiency cores. Nobody has measured the Intel part yet, so please try both.\n- **Split lighting work** (off), **AMD Anti-Lag 2** for AMD, a frame rate cap of 25, and a background limit down to 10\n- **Skip camera flight** after loading (off)\n- **Menu size**, and free places for the FPS line and the stats panel\n- **Restart without mods**, for one start\n- Your own Steam game on the game's televisions\n- The Turkish menu is reworked, and the F9 panel is translated.\n\n**Controls**\n- TrueKeys 0.6.3\n- **Quit game** in the pause menu closes the game with a second press.\n- Vehicle auto-center can also be turned off for controllers.\n- The mouse wheel changes the station in the radio menu.\n\n**Darner tells you more**\n- On screen: when your graphics card isn't supported and another one is used, when the PC slows its processor down, when the drive is too slow, when the PC runs out of memory, and when the card's connection is stuck at its slowest speed\n- F1 and F9 show the FSR versions in use.\n- Messages come at the top of the screen, where they cover no subtitles.\n- Logs say much more about late frames, stalls, memory and lost cards.\n\n**Known problems**\n- Some players may still lose the graphics card. Your card isn't broken. Please send the log.\n- Ground with small stones can shimmer with DLSS models M and L. Choose model K in F1.\n- Ray-traced local or sun shadows above the default can crash the game or cause a lost card, and can make some shadows disappear. Put both on Default and restart if it happens to you.\n- Uneven motion at 3x frame generation on some RTX 40 cards. 2x runs evenly.\n- Shadows of moving cars can look wrong in generated frames.\n- Light and grain that flicker indoors with ray tracing on\n- Some players find HDR much brighter than before.\n- Objects mirrored in glass can change color for a moment.\n- Ribbed lamp glass can shimmer in wavy stripes.\n- Some Linux players see a white scene after some starts.\n- Wrong colors in the binoculars at full render size on AMD cards\n- Windows Security sometimes takes `native\\darner.exe` for a virus, and can close the game without a message.\n- DLSS frame generation works on the main display only.\n- ReShade beside darner.exe isn't loaded. It goes into the `native` folder.\n\n**Credits**\n- **Path tracing:** VIPT by noasden, brought to Darner by noasden and tikD1337\n- **Pull requests:** Avngr001 (FSR frame generation, signs, ray tracing memory, AMD cards), dude-VIctory-lmao (texture memory), ALK (memory, wanted level), czxlier (Anti-Lag 2, FSR versions, camera), FolkeTM (keyboard tab, shared saves), davetheshrew (DLSS frame generation, televisions), Zenka (shade behind leaves), klm92 (shaders), bonedmuch (ray tracing memory), Zlizz3R (camera flight, from their Faster Startup), bugycugy (Turkish, F9 panel), Zet (a switch for tests), \"Me\" (logs, windows, files).\n- **Patches, ideas and causes:** Baphomet's agent (vanishing shadows, bridge shadows, weather tint, memory), StayPRO (split lighting work, ray tracing checks), oQualy (centred car sound), amarq26 (ray tracing memory). Wil reported the boat crash.\n- **From other projects:** TrueKeys by FiveNine, Vodka (split lighting work), Tequila by recompdev (faster sun shadows through coloured things), LarpCity (car and screen edges in FSR's frames).\n\nThe full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 7598246cda8f9c2db6fc800a67c50e9c21f66ded2740566fe0ef1bf9929a6c4b\n",
+          "assets": [
+            "darner.exe"
+          ],
+          "files": [
+            {
+              "name": "darner.exe",
+              "size": 45706752,
+              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2027.01.01.01/darner.exe",
+              "id": 30453,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2027-01-01T23:02:05Z"
+        },
         {
           "tag": "v2026.12.30.01",
           "notes": "\n## **DLSS 5 is not inside darner.exe.** Get `nvngx_dlssnr.dll` from https://fluxer.com/channels/1577511606235955200/1582938135329775619 and put it next to darner.exe in the game folder.\n\n**The first start takes longer once.** Shaders are prepared again, on every card.\n\n**There is one Darner.** If you come from a version with \"Classic\" or \"Native\" in F1: Classic was the old way to run the game and is gone since v2026.12.25.01. Resizable BAR isn't needed, but the game is faster with it. Darner now also deletes the shader files Classic left behind.\n\n**Should be fixed (tell us how it goes)**\n- **Lost graphics card (\"device removed\") with Ray Reconstruction on:** one cause is gone. Darner could still use a picture the game had already given up. There are other causes, so please keep sending logs.\n- **Green flashes on Linux:** textures and memory are now waited for in the right order.\n- **Low fps with a mirror in view** and Ray Reconstruction on\n- **Small marks on skin beside clothes** with some DLSS sizes\n- **Dots in glass** with Ray Reconstruction on\n- **Radar and texts at 3840x2160** no longer smear with frame generation.\n- **Coloured squares** on grassy ground and in tattoos on some RX 7000 cards\n- **Blue dots in the sky and over far trees** on RX 9000 cards: the filter is wider and also works while the camera turns.\n- **Darkness without ray tracing** that came and went, mostly at night\n- **Dark trails behind cars** with Steady indirect light on\n- **HDR too dark at the start** until you moved a slider\n- **Thin bright lines around clouds** from sharpening\n- **A crash when the game had too much work at once**\n\n**Faster, and less memory**\n- Ray tracing needs much less of the card's memory on AMD cards, and usually about 130 MB less on every card.\n- AMD cards stay fast when their memory is full (measured on one RX 6600).\n- Series S: large objects are no longer rebuilt for ray tracing all the time.\n- Without ray tracing, light is only worked out where it's needed.\n- Grass is cheaper on NVIDIA cards.\n- **Frame pacing** on Auto fits screens with a variable refresh rate.\n- The pause menu isn't slow any more with a low frame rate cap and frame generation.\n\n**New in F1**\n- **XeSS as an upscaler**, on every card\n- **TrueKeys' keys** can be seen and changed, and so can the keys for Darner's own menus.\n- **Hair:** fine, softer, or as the game has it\n- **Frame limit in the background**\n- **Typed folders and screenshot names** (Tools)\n- **Brown beer bottles** (off by default)\n- **Panel font** for F3, and more places for the FPS line\n- **Pause menu entries:** Achievements only\n- \"Asynchronous compute\" off now really turns it off.\n- Frame generation also pauses in cutscenes when the cinematic camera is on, if you use that option.\n- Rows say more: what Streamline does on RTX 40, what the raised shadow rows can break, and when a mod has taken the keyboard and mouse.\n- The menu is complete in Turkish.\n\n**Controls and sound**\n- Aim feedback on Xbox triggers is off until you turn it on. Its strength can be set in finer steps.\n- Gyro aiming rests while you brake in a car.\n- The controller speaker's volume works over USB and Bluetooth.\n- Controller motors stop when they should. (This was already in v2026.12.28.01 and missing from its notes.)\n- TrueKeys: the map follows the arrow keys, and I J K L move the right stick.\n- A key that turns an aircraft no longer rolls it too.\n- The DualSense mod gets the controller's effects for itself.\n\n**Everything else**\n- Achievements are kept in your Darner folder, wherever you put it. Your progress comes along.\n- **Import save** also finds folders you copied into `Saves`.\n- Broken save slots can be used again.\n- Mods that change the game first no longer stop it from starting.\n- The start says in plain words when an antivirus program has stopped a part of Darner, or when Windows doesn't let it write beside the game.\n- `DARNER_` lines in `menu_style.ini` work again.\n- Logs say much more about lost cards, long frames and a world that stops loading.\n\n**Known problems**\n- Some players may still lose the graphics card. Your card isn't broken. Please send the log.\n- Ray-traced local or sun shadows above the default can cause that, and can make some shadows disappear. Put both on Default if it happens to you.\n- Uneven motion at 3x frame generation on some RTX 40 cards. 2x runs evenly.\n- Shadows of moving cars can look wrong in generated frames.\n- Light and grain that flicker indoors with ray tracing on\n- With ray tracing off, sunlight on far walls and plants can switch off and on while you move.\n- Objects mirrored in glass can change color for a moment.\n- One kind of round far tree looks blurry beside sharp ones.\n- Ribbed lamp glass can shimmer in wavy stripes.\n- Dots in lit water on some AMD cards with 5 recording threads. Leave \"Recording threads\" on Default.\n- Some Linux players see a white scene after some starts.\n- Wrong colors in the binoculars at full render size on AMD cards\n- Windows Security sometimes takes `native\\darner.exe` for a virus, and can close the game without a message.\n- DLSS frame generation works on the main display only.\n- ReShade beside darner.exe isn't loaded. It goes into the `native` folder.\n\n**Credits**\n- **Pull requests:** Avngr001 (ray tracing memory, light, AMD cards), Zenka (mirrors, beer bottles), sher1y (keys in F1), dude-VIctory-lmao (frame pacing, recording), TheBen420 (idle camera), ywyw2811 (trigger feedback), bugycugy (Turkish), \"Me\" (grass, saves, streamed memory, logs).\n- **Patches:** Baphomet's agent (texture memory, logs), Jesper and Scully (the trainer's camera), Badjo (map, I J K L).\n- **Causes found by:** StayPRO (green flashes on Linux) and thelunt (coloured squares). Walker reported the lines around clouds.\n- **From other projects:** Vodka (skin sizes, XeSS values, HDR at the start, the road after rison1337) and larp by cool_fox (AMD cards with full memory, by ambrosia-works, brought over by ggwp).\n\nThe full list, with licences, is in NOTICE.md.\n\nsha256 of darner.exe: 10e2be88d255610645ba0de22007c2ef467d7689828574c399b92e1bae2d0713\n",
@@ -1795,24 +1832,6 @@
             }
           ],
           "date": "2026-12-11T18:18:17Z"
-        },
-        {
-          "tag": "v2026.12.10.05",
-          "notes": "# Darner v2026.12.10.05\n\n**Fixed:** F1 not showing the correct menu for some people. F1 now always opens Darner's menu.\n\nPut `darner.exe` where the old one was and start it. Settings carry over.\n\n**Feedback and known issues: https://git.gtahub.st/TrustNo1/Darner/issues/976**\n\nsha256 of darner.exe: 35da4fd34f69c887f06f90761b33bb1f1f202c4b035e585341f2506259beb26e\n",
-          "assets": [
-            "darner.exe"
-          ],
-          "files": [
-            {
-              "name": "darner.exe",
-              "size": 40531968,
-              "url": "https://git.gtahub.st/TrustNo1/Darner/releases/download/v2026.12.10.05/darner.exe",
-              "id": 3875,
-              "digest": null,
-              "updated": null
-            }
-          ],
-          "date": "2026-12-10T17:55:37Z"
         }
       ],
       "baseline": true
@@ -6016,6 +6035,16 @@
     }
   },
   "events": [
+    {
+      "port": "Darner",
+      "text": "New release v2027.01.01.01",
+      "time": "2027-01-01T23:33:04.667955+00:00"
+    },
+    {
+      "port": "Darner",
+      "text": "Release no longer listed: v2026.12.10.05",
+      "time": "2027-01-01T23:33:04.667955+00:00"
+    },
     {
       "port": "Suspect",
       "text": "New release v3.3.1",
