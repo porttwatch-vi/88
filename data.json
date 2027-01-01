@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T04:11:48.282855+00:00",
+  "checked": "2027-01-01T05:16:43.900814+00:00",
   "ranking": {
     "rows": [
       {
@@ -87,20 +87,6 @@
         }
       },
       {
-        "name": "mandy",
-        "score": 96.5,
-        "testers": 39,
-        "fps": 35.2,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 9.8,
-        "ramGb": 12,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "larp-more-better",
         "score": 96.2,
         "testers": 227,
@@ -109,6 +95,20 @@
         "render": 0.89,
         "vramGb": 10,
         "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "mandy",
+        "score": 96.2,
+        "testers": 40,
+        "fps": 35.4,
+        "rt": "on",
+        "render": 0.89,
+        "vramGb": 9.7,
+        "ramGb": 12,
         "playable": true,
         "milestones": {
           "playable": true
@@ -147,11 +147,11 @@
       "vodkacontinued": 1,
       "suspect": 2,
       "darner": 3,
-      "larpmorebetter": 4,
-      "mandy": 5
+      "mandy": 4,
+      "larpmorebetter": 5
     },
-    "updated": "2027-01-01T04:07:19.460Z",
-    "checked": "2027-01-01T04:11:48.282855+00:00",
+    "updated": "2027-01-01T05:07:20.734Z",
+    "checked": "2027-01-01T05:16:43.900814+00:00",
     "status": "ok"
   },
   "ports": {
