@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T01:07:29.941740+00:00",
+  "checked": "2027-01-01T02:15:43.844798+00:00",
   "ranking": {
     "rows": [
       {
@@ -33,7 +33,7 @@
       {
         "name": "victory-bogdy",
         "score": 97.2,
-        "testers": 102,
+        "testers": 100,
         "fps": 31.5,
         "rt": "on",
         "render": 0.92,
@@ -75,12 +75,12 @@
       {
         "name": "WingVIn",
         "score": 96.9,
-        "testers": 27,
-        "fps": 37.8,
+        "testers": 28,
+        "fps": 39.4,
         "rt": "on",
         "render": 0.91,
         "vramGb": 13.6,
-        "ramGb": 13,
+        "ramGb": 15,
         "playable": true,
         "milestones": {
           "playable": true
@@ -103,7 +103,7 @@
       {
         "name": "larp-more-better",
         "score": 96.2,
-        "testers": 230,
+        "testers": 228,
         "fps": 30.5,
         "rt": "on",
         "render": 0.89,
@@ -130,9 +130,9 @@
       },
       {
         "name": "clancy-larp",
-        "score": 92.7,
-        "testers": 54,
-        "fps": 27,
+        "score": 93.2,
+        "testers": 53,
+        "fps": 27.5,
         "rt": "on",
         "render": 0.89,
         "vramGb": 11.1,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-01T01:07:16.953Z",
-    "checked": "2027-01-01T01:07:29.941740+00:00",
+    "updated": "2027-01-01T02:07:16.915Z",
+    "checked": "2027-01-01T02:15:43.844798+00:00",
     "status": "ok"
   },
   "ports": {
@@ -710,6 +710,69 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.2.7",
+          "notes": "**The first start after the update makes Native's shader pack anew, once.** It took 3 to 22 minutes in our tests. Let it finish before you play.\n\n**Speed**\n- Native, RTX: the volumetric fog takes about a third less of the card's time, except in thick mist. This is the fog alone, not the whole picture\n- Native, RTX: the light of lamps on the picture takes 41 to 45 % less of the card's time. In town we saw no gain in FPS from it\n- Native: fewer long frames. Giving memory back to Windows no longer holds a frame up, and a frame that waits for several shaders gets help for each of them\n- Both engines: less waiting while a save loads on a PC with 16 GB. The page file is made larger ahead of the game. No Windows setting is changed. Not measured on such a PC\n- Native: when the card's memory limit falls, the card is not filled up again at once\n- Native, 16 GB of RAM: more prepared shaders stay ready, so fewer are made again while you play\n\n**Crashes**\n- Both engines: more room for people and vehicles of a crowded street. Eight reports of 2.2.6 end where that list was full\n- Both engines: twice the room for the lists of what stands in the world and in its rooms\n- Both engines: two more checks in games with several players, at places where the game stopped\n- Both engines: a vehicle without one of its parts, a piece of the world or a road junction that is gone, and a vehicle's wheels let go of twice no longer end the game\n- Both engines: some stops of the game's own scripts at a function that is gone no longer happen\n- Native: a number that points past the card's list of views is held within it, on every card. Eight of the twelve lost RTX cards we know stopped in two shaders that read through such a number. We cannot promise that it is the cause\n- Native: ray structures are written in the right order\n- Native: a PC short of memory no longer gives up a shader for good\n- RTX 50 in Stable: the shader at which these cards were lost is drawn another way, with the same picture. That it helps is not shown yet\n- Native: when the driver refuses a shader for a moment, it is asked again a little later. Up to 2.2.6 what it draws stayed black until the next start\n- Native: if the preparation of the shaders breaks off, it goes on from where it was, up to two times\n- When a card is lost, the report says which shaders it was at. After a crash of Native, the report has the details we need to find it, and no longer blames DLSS by mistake\n\n**Picture**\n- 16:10 sizes, such as 2560 \u00d7 1600 and 1920 \u00d7 1200, are in the list, in the launcher and in F1. They fill the screen in Native. Stable keeps 16:9 with bars\n- PS5 Pro: reflections are now Ultra, sun shadows High, and people's textures Ultra. The reflections cost about 1.3 ms a frame in rain on our RTX 4070 laptop. Set them to High to go back\n- Both engines: street lamps light the road from afar at night. About 0.1 ms on our RTX 4070 laptop\n- Native, DLSS model J and K: rain leaves fewer small crosses on whatever is behind the drops. It costs 0.1 to 0.2 ms, only while it rains\n- Native, Ray Reconstruction: lit signs show in puddles again\n- Native, RTX: textures read behind a branch have the right sharpness\n- Both engines: the light around a shop's shelves no longer flickers\n- Both engines: empty streets are not cleared while the player is taken somewhere\n\n**8 GB cards**\n- Native asks Windows to hold the card's memory for the game. A browser or a recorder gives way first. We saw no change in FPS from it on our card\n- Native: more room for ray structures\n\n**AMD, Intel and other cards**\n- Radeon RX 9000 in Native: the shaders have about 8 % fewer instructions. We have no Radeon and measured no time, so please tell us how it goes\n- Arc A series in Native: 302 shaders the card refused no longer ask for what it does not have. Hair was missing on these cards. Nobody has seen it on one yet, so please tell us\n- Arc in Native: textures are copied in a simpler way. This is a precaution: Arc B cards are still lost, and we still look for the cause\n- Arc: F1 and F3 say so when nobody can tell what holds the frame rate\n- Linux: on an ASRock BC-250, the launcher offers the graphics driver the game needs, and can remove it again. Experimental: nobody has tried it on the board, and the whole PC can freeze\n- Mac: preparing the shaders should no longer stop by itself\n\n**Launcher**\n- VIrage 1.1.2, with the short PortWatch track\n- Native on Windows can unpack the game's textures ahead of play: about 17 GB for the large ones, about 152 GB for all. Off until you start it, and it can be paused. We measured no gain in FPS with the large ones, and have not measured all of them\n- How many textures are kept ready is a choice of its own\n- Wide sizes say *Ultrawide*, in F1 and in the launcher\n- Texture sharpness has *Auto*\n- A damaged file of the game is named, so you know which one to copy again\n- MFG Unlocker is shown only where it is on\n- Handheld consoles that lend memory to their graphics chip are no longer told they have too little\n\n**Mods**\n- A mod's script that begins with an invisible mark now loads\n\n**Known issues**\n- The mod VImenu 1.2.2 makes the game stand still for a moment every two seconds in Native. Turn it off in the launcher, under Mods\n- 8 GB cards can still run full, most of all with frame generation and high shadows. The game then drops to a few FPS. Turn frame generation off and start it again\n- Arc B570 and B580: cards are still lost. If Native stops as the world appears, turn ray tracing off\n- Cards without mesh shaders, such as the RX 5000 and older, cannot run Native. Use Stable\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. **On a Mac:** download `Mandy.pkg` below and open it. macOS blocks it the first time: open System Settings, Privacy & Security, then click \"Open Anyway\". To play online, everyone needs 2.2.7.\n",
+          "assets": [
+            "Mandy.exe",
+            "Mandy.pkg",
+            "SHA256SUMS.txt",
+            "bc250-directmesh-1.4.tar.gz",
+            "mandy-linux64.tar.gz",
+            "mandy-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "Mandy.exe",
+              "size": 26320896,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/Mandy.exe",
+              "id": 57,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "Mandy.pkg",
+              "size": 90219050,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/Mandy.pkg",
+              "id": 62,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 339,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/SHA256SUMS.txt",
+              "id": 61,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "bc250-directmesh-1.4.tar.gz",
+              "size": 5501838,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/bc250-directmesh-1.4.tar.gz",
+              "id": 60,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-linux64.tar.gz",
+              "size": 72750380,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/mandy-linux64.tar.gz",
+              "id": 59,
+              "digest": null,
+              "updated": null
+            },
+            {
+              "name": "mandy-win64.zip",
+              "size": 113352255,
+              "url": "https://git.getmandy.ch/Mandy/Mandy/releases/download/v2.2.7/mandy-win64.zip",
+              "id": 58,
+              "digest": null,
+              "updated": null
+            }
+          ],
+          "date": "2027-01-01T01:47:32Z"
+        },
         {
           "tag": "v2.2.6",
           "notes": "**The first start after the update prepares some shaders again, once.** In Native it also makes its shader pack anew, which takes a few minutes. Let it finish before you play. Native takes about 5 GB on the drive, and up to 2 GB more for textures while you play.\n\n**Crashes and starts**\n- Native: while shaders are prepared, one that the driver never finishes, or one that loses the card, no longer keeps the game from starting. It is found and left out, and the rest is prepared\n- Native: a PC short of memory gets past the shaders it has no memory for\n- RTX 50 in Native: the broken glass we suspect of losing the card is left out, so that glass may look different or be missing. Please tell us how it goes\n- RTX 50 in Stable: not fixed. The reports that show where the card stopped point to the same program, which draws some of the animated models. In the five reports that say when, it was the first time it was used since the game started. We do not know why yet\n- Arc on Windows, in both engines: the card gets no ray without a place or a direction. On Arc graphics newer than the A series, long runs of the same drawing are also handed over in shorter pieces than in 2.2.5. We have no Arc card to try it on, so please tell us how it goes\n- Arc B570 and B580: cards are still lost, in both engines. We have not found the cause. If Native stops as the world appears, turn ray tracing off and start the game again: three players got into the game that way (one card was also lost with ray tracing off). **If we had you write `LEONIDA_LIST_CUT` in the launcher, take it out: this version cuts the lists by itself, and the option would only slow the game**\n- About ten places where the game could stop are guarded, in both engines: a part of a body that is not there, an object taken apart too early, a list that went past its end\n- 68 more places no longer read a bone that is gone\n- Closing the window right after a save no longer loses that save, in both engines\n- A damaged game file of some kinds no longer stops the game, in both engines\n- A crash seen while driving a hovercraft on the water: a first guard is in, in both engines, but it may not be enough. If it still happens, please send us the report\n- When a card is lost, the report says much more: the time in the game, the upscaler, generated pictures, and what the card was doing. Please send it\n- Both engines: a structure of ray tracing the card gives no size for, or whose counts do not agree with its buffers, is no longer handed to it\n- Native: a driver's compiler that gives up counts as one that crashed, so the shader is found and left out\n- RX 7000 in Native and Stable: two kinds of drawing that were reported to stop the card, thrown up plants and the shadows of cables, wait for each other. We have no such card to try it on\n\n**The game's own scripts**\n- 71 repairs of the game's scripts and 42 durations that depended on the frame rate, in both engines. Repairs that would change how the game plays are off\n\n**Picture**\n- Sharper by itself. On RTX 40 and 50, DLSS works with model M from Quality to Performance, in both engines: roads and signs keep their fine detail, and the small crosses around drops of rain are gone. Older cards keep model K. In Native, sharpening is at 0.2 and textures are read in full where you chose nothing. With model K textures stay as soft as in 2.2.5, because in full they gave a road under headlights more grain; F1 says *Auto* there, and you can choose *Full*. In the launcher, choose *Soft* first, then *Full*. It costs some speed: 2 to 6 % on our RTX 4070 laptop. To go back: F1, *DLSS model* K, *Texture sharpness* Soft, *Sharpening* off\n- Native, DLSS model K: fewer dark specks in a bright sky, around rain and along overhead cables. The brightness of a day was told to DLSS as too high for that model. In rain on our RTX 4070, about 170 dark points in a picture where there were 550 to 590. In deep shade by day there is a little more fine grain, faint. Seen on an RTX 3090 in one scene too, no trails found: if people leave trails behind them in the shade by day, tell us, and add `LEONIDA_NATIVE_DLSS_EXPOSURE_BY_DAY=0` in the launcher\n- To have the picture of 2.2.5 back, in F1: Texture sharpness on Soft, Upscaler sharpening on Off, DLSS model on K. If you had chosen one of these before, choose it once more: a choice that was the default then was not kept\n- Native: the fix for reflections that jump in double glass now really runs. We took it back in our 2.2.5 notes because it had never taken effect. We have not seen the defect ourselves in Native, so please tell us if a reflection still jumps\n- Stable: double glass, as in the doors of some flats, no longer shows its reflection twice. Checked at one such door, on an RTX 5070 Ti. Not tried on a Radeon or an Arc\n- Native: repairs of the light: lamp shadows, distant lights, and indirect light on Low, which flickered as grain\n- Both engines: the shadows of overhead cables on the road are whole lines again, no longer dashes. Seen on an RTX 5090\n- Native: water at night no longer shows light that nothing gave, at the shore and at the piles of bridges\n- RX 9000 in Native: most of the blue dots in rain are gone. Some stay at the edges of buildings, before the sky. Not fixed yet\n- Native: broken points no longer reach the upscaler. They stayed as black or grey squares\n- Native, FSR: the car you drive stays clear of the road's movement\n- Radeon: head and tail lamps no longer sparkle\n- Native: with VSync chosen, generated frames no longer tear\n- **Ultrawide:** up to 21:9 the HUD goes to the edges by itself, in both engines. Your own choice in F1 stays\n- Native, experimental: path tracing, in F1, Quality. Off until you turn it on. It needs an RTX card, ray tracing and Ray Reconstruction. On our RTX 4070 laptop, at 1440p, Ray Reconstruction takes about a sixth of the FPS, and path tracing about 5 % more\n- Radeon in Native: photos taken with the phone came out nearly black. We found a cause and repaired it, but have no such card to try it on, so please tell us\n- Both engines: reflections no longer take the colour of a ray that was not traced\n- Native: DLSS 5 on RTX 20, 30 and 40 cards too\n- Native: generated frames are told that the camera jumped after a cut\n\n**Speed and memory**\n- Native: new textures are spread over frames, and automatic frame pacing holds frames only where that costs little\n- Radeon in Native: memory of ray tracing that lies idle goes back when the card runs short\n- Native: on some starts the game ran about 3 % slower the whole session, because the frames' data had not found its place on the card. It now finds it at every start we tried, on an RTX 5090. Nothing changes for starts that were already right\n- FPS, measured with VIrage on our RTX 4070 laptop at 1440p, DLSS Quality, ray tracing on: with the picture settings of 2.2.5, Native is about as fast as it was. With the sharper picture it is 2 to 6 % slower (33.6 and 32.0 against 34.2 FPS, two runs)\n- Native: a newer version of the memory allocator, and less work for the processor in several places of a frame\n- Intel in Native: a shader that reads far outside of what it was given now reads zeros there, as another port has it. Not tried on an Arc in the game\n- Intel in Native: the rays of the indirect light are counted together, which was reported to save time on an Arc B580. Not measured by us\n- Native: compiled shaders are used even when a virus scanner or a backup holds their files\n\n**Frame generation**\n- Where DLSS frame generation was chosen and cannot run, FSR makes the frames, and F1 says so\n- Turning DLSS frame generation off no longer frees memory the card may still use, in both engines\n\n**Online**\n- Room for 300 people and vehicles of the host, the most the game can take\n- A guest is told when the host does not share the streets\n\n**Keys and pads**\n- Native: aircraft fly on the same keys as in Stable, also with the phone up, and the pictures on the screen show those keys\n- The key pictures follow when you change a key, in both engines, without a new start. A picture already on the screen stays until that screen opens again\n- Native: on foot, the mouse wheel no longer also changes weapons in a direction you bound to something else\n- Native: pressing R or a side button of the mouse while driving no longer lets go of the gas\n- Native: the mouse speed set with `[` and `]` and the vehicle camera set with F8 are kept at the next start\n- Native: a pad no longer goes on rumbling after the game ends\n- Native: with some pads the key pictures no longer jump to the keyboard while you play\n- Native: A or D set to turn an aircraft no longer make it roll too, where another key rolls it\n- Native: pressing a pad in a menu cancels what the mouse had begun there\n- Both engines: a pad that takes the place of another starts from its own rest position\n\n**Mods**\n- Native: mods made for programs that load the game themselves now start\n- The \"Quit game\" row leaves the pause menu to mods that put rows of their own there, in both engines\n- The last row of the pause menu is called \"Save & quit\", in all eleven languages and in both engines\n- Both engines: the F4 trainer no longer hides from a mod with cheats of its own the place that mod looks for\n\n**F1, F3 and the log**\n- F3 says when Ray Reconstruction runs\n- With \"Keep screen on\" off, Windows' own power plan counts\n- The log says at the start what the card can do, and names the longest frames\n\n**Launcher**\n- VISE 1.2.2 in the list of mods\n- The benchmark is VIrage 1.1.1, with PortWatch's Series X and Series S tracks\n- The mod x3GPS is version 0.5.0 in the launcher's list. The one before did nothing in Native\n- In a low window, the Quick settings panel scrolls to its last row\n- Choosing another profile than the advised one, such as Series X on an 8 GB card, is no longer shown as something to fix\n- The launcher installs AMD's file for FSR Ray Regeneration by itself on a Radeon RX 9000. The option was there, but its file was not\n- On Windows, PLAY starts Native by itself on an RTX, or on a Radeon RX 6000 or newer, with 8 GB or more. Every other card starts with Stable. Native is no longer called experimental, and a choice you made stays\n- The benchmark asks whether the engine you chose is prepared, and \"Compile only\" is there for Native too\n\n**Known issues**\n- The mod VImenu 1.2.2 makes the game stand still for a moment every two seconds in Native. Turn it off in the launcher, under Mods, until it is repaired\n- RTX 20 and 30 cards: in heavy rain, DLSS can still leave small crosses where a drop falls. They come from the movement of the drops, and we look at it for the next version\n- Mac: the brighter-day repair of model K, the softer textures with it, and *Auto* for the texture sharpness in F1 are not in the Mac version yet\n- Arc A series, such as the A750: Stable does not run on these cards, which lack something it needs. Choose Native above PLAY. It is slow there, hair is missing, and it can stop as the world appears\n\n**Update:** open the launcher and click Update. **New install:** download `Mandy.exe` below. **On a Mac:** download `Mandy.pkg` below and open it. macOS blocks it the first time: open System Settings, Privacy & Security, then click \"Open Anyway\". To play online, everyone needs 2.2.6.\n",
@@ -5814,6 +5877,11 @@
     }
   },
   "events": [
+    {
+      "port": "Mandy",
+      "text": "New release v2.2.7",
+      "time": "2027-01-01T02:15:43.844798+00:00"
+    },
     {
       "port": "Suspect",
       "text": "New release v3.3.0",
