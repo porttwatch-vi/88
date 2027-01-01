@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-01T13:53:31.441114+00:00",
+  "checked": "2027-01-01T14:44:27.222609+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 276,
+        "testers": 274,
         "fps": 39.5,
         "rt": "on",
         "render": 0.96,
@@ -89,8 +89,8 @@
       {
         "name": "larp-more-better",
         "score": 96.2,
-        "testers": 222,
-        "fps": 30.2,
+        "testers": 220,
+        "fps": 30.3,
         "rt": "on",
         "render": 0.89,
         "vramGb": 10,
@@ -117,7 +117,7 @@
       {
         "name": "mandy",
         "score": 95.8,
-        "testers": 42,
+        "testers": 44,
         "fps": 35.6,
         "rt": "on",
         "render": 0.88,
@@ -130,11 +130,11 @@
       },
       {
         "name": "clancy-larp",
-        "score": 92.7,
+        "score": 93,
         "testers": 50,
         "fps": 27,
         "rt": "on",
-        "render": 0.89,
+        "render": 0.9,
         "vramGb": 11.1,
         "ramGb": 11,
         "playable": true,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-01T13:52:31.317Z",
-    "checked": "2027-01-01T13:53:31.441114+00:00",
+    "updated": "2027-01-01T14:37:31.560Z",
+    "checked": "2027-01-01T14:44:27.222609+00:00",
     "status": "ok"
   },
   "ports": {
