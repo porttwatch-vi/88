@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-02T19:57:52.358207+00:00",
+  "checked": "2027-01-02T20:34:20.682667+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 192,
+        "testers": 190,
         "fps": 40,
         "rt": "on",
         "render": 0.96,
@@ -59,20 +59,6 @@
         }
       },
       {
-        "name": "larp-more-better",
-        "score": 96.5,
-        "testers": 198,
-        "fps": 30.7,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 10,
-        "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
         "name": "victory-bogdy",
         "score": 96.5,
         "testers": 84,
@@ -81,20 +67,6 @@
         "render": 0.9,
         "vramGb": 11.2,
         "ramGb": 10,
-        "playable": true,
-        "milestones": {
-          "playable": true
-        }
-      },
-      {
-        "name": "mandy",
-        "score": 96.5,
-        "testers": 47,
-        "fps": 35.5,
-        "rt": "on",
-        "render": 0.9,
-        "vramGb": 13.2,
-        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -115,6 +87,20 @@
         }
       },
       {
+        "name": "mandy",
+        "score": 96.2,
+        "testers": 47,
+        "fps": 35.5,
+        "rt": "on",
+        "render": 0.89,
+        "vramGb": 13.2,
+        "ramGb": 11,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
         "name": "coroq",
         "score": 95.9,
         "testers": 87,
@@ -123,6 +109,20 @@
         "render": 0.9,
         "vramGb": 12,
         "ramGb": 10,
+        "playable": true,
+        "milestones": {
+          "playable": true
+        }
+      },
+      {
+        "name": "larp-more-better",
+        "score": 94.4,
+        "testers": 199,
+        "fps": 30.9,
+        "rt": "on",
+        "render": 0.84,
+        "vramGb": 9.5,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
@@ -147,11 +147,11 @@
       "vodkacontinued": 1,
       "suspect": 2,
       "larpmorebetter": 3,
-      "darner": 4,
-      "mandy": 5
+      "mandy": 4,
+      "darner": 5
     },
-    "updated": "2027-01-02T19:52:17.981Z",
-    "checked": "2027-01-02T19:57:52.358207+00:00",
+    "updated": "2027-01-02T20:22:09.933Z",
+    "checked": "2027-01-02T20:34:20.682667+00:00",
     "status": "ok"
   },
   "ports": {
