@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-02T16:07:47.041887+00:00",
+  "checked": "2027-01-02T16:46:43.747185+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 99,
-        "testers": 198,
+        "testers": 197,
         "fps": 40,
         "rt": "on",
         "render": 0.97,
@@ -19,8 +19,8 @@
       {
         "name": "WingVIn",
         "score": 98.3,
-        "testers": 32,
-        "fps": 41.2,
+        "testers": 31,
+        "fps": 41,
         "rt": "on",
         "render": 0.95,
         "vramGb": 13.9,
@@ -33,8 +33,8 @@
       {
         "name": "vodka-continued",
         "score": 97.2,
-        "testers": 223,
-        "fps": 31,
+        "testers": 222,
+        "fps": 30.9,
         "rt": "on",
         "render": 0.92,
         "vramGb": 11,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-02T16:07:14.539Z",
-    "checked": "2027-01-02T16:07:47.041887+00:00",
+    "updated": "2027-01-02T16:37:28.391Z",
+    "checked": "2027-01-02T16:46:43.747185+00:00",
     "status": "ok"
   },
   "ports": {
@@ -161,6 +161,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.0.1",
+          "notes": "# Tequila v2.0.1\n\nDay-1 hotfix update for **Tequila v2.0.0** (Native PC). Your saves, settings, mods, `render.pack`, and Fast-Stream Cache stay intact \u2014 no full cache or shader-pack rebuild needed.\n\n## What's New\n\n### VIPT 0.4.3 & Visual Fixes\n- **VIPT 0.4.3 (noasden \u2014 6 visual fixes, all ON):**\n  - `FIX_SHOWN`: mirrors now show dirt, paint, stickers, and signs; wet lawns and shoreline reflections match the scene.\n  - `FIX_FAR`: real distant trees appear in mirrors and the lit far shore returns across the bay at night.\n  - `FIX_CUT`: stops flickering pale patches at night.\n  - `FIX_RARE`: stops blinking ceiling tubes and lamp-edge stains.\n  - `FIX_STENCIL`: fixes shading on awnings, cloth, and lampshades.\n  - `FIX_LACKS`: fixes lamp shadows on small goods/pallets and blocks sunlight leaking through car park walls.\n- **Night lamps (`Ememas07#177`):** removes dark contact-shadow dots under street lamps at night with Ray Reconstruction.\n- **4K+ UI & packed meshes (`recompdev#708`, `recompdev#707`):** preserves the 4K HUD/pause-map layout above 3840\u00d72160 (5K/6K/8K) and guards `LARP_MESH_PACK=1` output registers so motorcycles stay intact.\n\n### Frame Generation, VRAM & Diagnostics\n- **RTX 20/30 4x MFG (`Ememas07#206`):** enables 4x Multi Frame Generation via **DLSS INT8** (`LARP_DLSS_INT8_FG=1`).\n- **VIPT & overlay polish (`Ememas07#206`):** toggling VIPT keeps the active PS5 Pro / PS5 Pro RT preset highlighted, the VRAM advisor includes VIPT's ~979 MiB buffer, and the small FPS overlay notes `FG 1x held by MFG Unlocker` when throttled.\n- **GPU preflight crash diagnostics (`recompdev#724`):** preflight crashes now report the faulting module name and offset.\n\n### Mods, Controls, Launcher & Linux\n- **Mods & Mod Tool (`recompdev#730`, `Ememas07#203`):** restores the full installed Mods list with version and state, and drops the false-positive **OptiScaler + MFG Unlocker** clash warning.\n- **Controllers & mouse (`recompdev#734`, `recompdev#725`, `Ememas07#198`, `Ememas07#206`):** opt-in **Softer Xbox triggers** toggle in F10 Controls, active PlayStation controller selection over stale virtual pads, Windows `SM_SWAPBUTTON` left-handed mouse support, and a localized **HidHide** driver info notice in PC Setup.\n- **Linux & Launcher (`recompdev#733`):** `linux/common.sh` starts the 2.0 ZIP cleanly without a `shader-replace/` folder, and **Instant Gaming** sponsored links are available across Liquid Glass and Classic (all 15 languages) with a **Show sponsored links** toggle in Settings to hide them anytime.\n\nSee [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.1/CHANGELOG.md) for full details and contributor credits.\n\n### SHA-256\n```\nd8a0981fa5b89487b0eff2c1d8d916830447dfda267967a2b5c3430fc309480d  tequila-win64.zip\n```\n",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.1/SHA256SUMS.txt",
+              "id": 990746216,
+              "digest": "sha256:587cca743ef01c4f2d091a1346383a068a38794d2cdf21279d5bc2860be6f5ce",
+              "updated": "2027-01-02T16:38:28Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 102102780,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.1/tequila-win64.zip",
+              "id": 990741059,
+              "digest": "sha256:d8a0981fa5b89487b0eff2c1d8d916830447dfda267967a2b5c3430fc309480d",
+              "updated": "2027-01-02T16:38:27Z"
+            }
+          ],
+          "date": "2027-01-02T16:37:25Z"
+        },
         {
           "tag": "v2.0.0",
           "notes": "# Tequila v2.0.0\n\n**This release runs Native only.** Your existing saves, settings, and mods stay intact.\n\n> **Updating from v1.1.0 or older inside the launcher?** To use the Fast-Stream Cache, Tequila Mod Tool, and Benchmark right away, also download `tequila-win64.zip` once and extract it over your Tequila folder while the launcher is closed. Your saves, settings, and mods stay.\n\n## Highlights\n\n### New Liquid Glass Launcher & QoL\n- **Liquid Glass** default layout with Sunset pink-to-blue gradients, Home screen, settings tree, starred Quick Settings, settings profiles, and 75\u2013150% UI scaling \u2014 plus a 1-click toggle icon in the top-right header to switch between Liquid Glass and Classic anytime.\n- **Benchmark** button beside Play (bundled **VIrage** headless runner + 7 routes), custom FPS cap (10\u20131000), golden **Donate** buttons in both layouts, clean live telemetry typography, built-in **Release Notes** with 1-click version rollback back to v0.7.0, clearer Resizable BAR steps, highlighted Console errors, and automatic download of files skipped by older updaters.\n\n### VIPT Path Tracing & Visual Upgrades\n- **VIPT 0.4.2 (noasden)** replaces legacy Native Path Tracing (`Light / Normal / High / Max`, native 4K on 16 GB+ GPUs, `End` toggle, `Shift + End` split compare) with faster passes and 18 lighting fixes.\n- Full-resolution sun shadows everywhere, calmer water lamp reflections (`Max RT` + Water RR), fixed mirror shake & tree LOD gaps, thin power cables, open-gate RT shadow flicker fix, Steady Indirect Light fast-vehicle trail fix, DLSS exposure fix for thin leaves/ropes, **Free-camera Photo Mode** in F10, pause map at output resolution, and SSA shader savings & fog tuning on by default.\n\n### Fast-Stream Cache (LZ4 + Pre-build), VRAM & Engine\n- **Fast-Stream Cache (LZ4 + Pre-build):** opt-in 8 / 16 / 32 GB or Full (~90 GB vs ~190 GB), **Pre-build Cache** button beside Play, full compatibility when `vise-textures.asi` is idle without `.dgtex` mods, and fixed file-close GPU hangs.\n- Lower VRAM usage by default on \u226412 GB NVIDIA cards, up to 265 MiB RT VRAM saved, dynamic hair memory, **Free VRAM now** & **Tune my PC** auto-tuner in F10, 1 ms streamed-texture budget, 5th-frame GPU hang fix, stale Windows shader-cache self-repair, high-FPS timers (water speed Low/Med/Ultra, rain, ropes, fades, 32+ scripts), Linux `vkd3d-proton` & shader-cache fixes, and Session Journal.\n\n### Upscaling, Frame Generation, Mods & DualSense\n- **DLSS Frame Generation 5x / 6x** on RTX 50, **OptiScaler FG Input/Output** routing, experimental **OptiScaler-F5** (DLSS 5) & **ANR** (up to 6x on any GPU), and 4 Hz `Max RT` / `PT` / `AL2` live F9 readout.\n- **Tequila Mod Tool & Mod Host:** unified mod packs, `.ttpf`/`.costume`/`.character`/`.shape`/`.dtx`, full Native mod delivery, and install-folder auto-detection (`Ememas07#182`, `#183`).\n- **DualSense overhaul:** Enhanced Trigger Style, Road Feel, Hits & Doors, Better Car Feeling, lower Bluetooth latency, full-press trigger calibration (20\u201390%), DS4Windows/Steam Input coexistence, speaker active at 0 vibration, and vibration up to 200%.\n\n### First-Launch Notes\n- `render.pack` prepares once on first launch, and existing Fast-Stream Caches rebuild once for the new LZ4 layout.\n- See [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.0/CHANGELOG.md) for the complete list of changes and contributor credits.\n\n### SHA-256\n```\n76a857c0177b141c00ba264ee079a013b180017a6e5d3025614e9a40da42ce6c  tequila-win64.zip\n```\n",
@@ -6150,6 +6177,11 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v2.0.1",
+      "time": "2027-01-02T16:46:43.747185+00:00"
+    },
     {
       "port": "Vodka Continued",
       "text": "File replaced or changed native-renderer-test-3: SHA256SUMS.txt",
