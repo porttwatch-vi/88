@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-02T17:53:38.314777+00:00",
+  "checked": "2027-01-02T18:35:31.291957+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 195,
+        "testers": 194,
         "fps": 40,
         "rt": "on",
         "render": 0.96,
@@ -18,11 +18,11 @@
       },
       {
         "name": "WingVIn",
-        "score": 98.3,
+        "score": 98.6,
         "testers": 33,
         "fps": 41.4,
         "rt": "on",
-        "render": 0.95,
+        "render": 0.96,
         "vramGb": 13.9,
         "ramGb": 12,
         "playable": true,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-02T17:52:07.865Z",
-    "checked": "2027-01-02T17:53:38.314777+00:00",
+    "updated": "2027-01-02T18:22:31.208Z",
+    "checked": "2027-01-02T18:35:31.291957+00:00",
     "status": "ok"
   },
   "ports": {
@@ -161,6 +161,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.0.3",
+          "notes": "# Tequila v2.0.3\n\nClean launcher update on top of **Tequila v2.0.2** (Native PC). Your saves, settings, mods, `render.pack`, and Fast-Stream Cache stay intact \u2014 no shader or cache rebuild needed.\n\n## What's Changed\n- **Ad-free launcher:** completely removed the sponsored partner banners, assets, and links from both Liquid Glass and Classic layouts. The launcher stays 100% ad-free and open-source.\n- Includes all fixes from **v2.0.1** and **v2.0.2** (VIPT 0.4.3 visual fixes, official-only `recompdev/tequila` updater & version menu, `ShellExecuteW` web links, Mods list & Mod Tool fixes, RTX 20/30 DLSS INT8 4x MFG, night lamp RR fix, 4K+ UI layout, controller fixes, and Linux 2.0 ZIP support).\n\nSee [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.3/CHANGELOG.md) for the complete changelog.\n\n### SHA-256\n```\n2cf2df0e36c945f051e0934bd9ff5a7d38db7af59302477bc70d6584b6db6ea4  tequila-win64.zip\n```\n",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.3/SHA256SUMS.txt",
+              "id": 991237822,
+              "digest": "sha256:411b36b4fad785439012c6a75aa8ef0deb30999c74ba8534dd12dbe8c45653a9",
+              "updated": "2027-01-02T18:18:15Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 102033493,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.3/tequila-win64.zip",
+              "id": 991237217,
+              "digest": "sha256:2cf2df0e36c945f051e0934bd9ff5a7d38db7af59302477bc70d6584b6db6ea4",
+              "updated": "2027-01-02T18:18:14Z"
+            }
+          ],
+          "date": "2027-01-02T18:18:08Z"
+        },
         {
           "tag": "v2.0.2",
           "notes": "# Tequila v2.0.2\n\nSecurity and updater maintenance release on top of **Tequila v2.0.1** (Native PC). Your saves, settings, mods, `render.pack`, and Fast-Stream Cache stay intact \u2014 no shader or cache rebuild needed.\n\n## What's Changed\n- **Official-only updater & version menu:** Auto-updates, pre-releases, Release Notes, and the Version Menu now query and accept signed packages strictly from `recompdev/tequila` and reject third-party repositories.\n- Includes all fixes from **v2.0.1** (VIPT 0.4.3 visual fixes, `ShellExecuteW` web-link handling, **Show sponsored links** opt-out toggle in Settings, Mods list & Mod Tool fixes, RTX 20/30 DLSS INT8 4x MFG, night lamp RR fix, 4K+ UI layout, controller fixes, and Linux 2.0 ZIP support).\n\nSee [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.2/CHANGELOG.md) for the complete changelog.\n\n### SHA-256\n```\nf59b4aaf8b56cd8bc02a3f4523c8579ba9a7f51c6f0661e8057d44a212134d8f  tequila-win64.zip\n```\n",
@@ -6204,6 +6231,11 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v2.0.3",
+      "time": "2027-01-02T18:35:31.291957+00:00"
+    },
     {
       "port": "Tequila",
       "text": "New release v2.0.2",
