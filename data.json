@@ -1,14 +1,14 @@
 {
-  "checked": "2027-01-02T11:16:55.717977+00:00",
+  "checked": "2027-01-02T11:53:14.351173+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
-        "score": 98.6,
-        "testers": 214,
-        "fps": 39.5,
+        "score": 98.3,
+        "testers": 210,
+        "fps": 39.8,
         "rt": "on",
-        "render": 0.96,
+        "render": 0.95,
         "vramGb": 13,
         "ramGb": 10,
         "playable": true,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-02T11:07:08.350Z",
-    "checked": "2027-01-02T11:16:55.717977+00:00",
+    "updated": "2027-01-02T11:52:27.601Z",
+    "checked": "2027-01-02T11:53:14.351173+00:00",
     "status": "ok"
   },
   "ports": {
