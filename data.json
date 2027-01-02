@@ -1,12 +1,12 @@
 {
-  "checked": "2027-01-01T23:33:04.667955+00:00",
+  "checked": "2027-01-02T00:10:05.601742+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.6,
-        "testers": 237,
-        "fps": 39.6,
+        "testers": 236,
+        "fps": 39.5,
         "rt": "on",
         "render": 0.96,
         "vramGb": 13,
@@ -45,28 +45,28 @@
         }
       },
       {
-        "name": "Suspect",
+        "name": "Darner",
         "score": 97.2,
-        "testers": 130,
+        "testers": 73,
         "fps": 30,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 9.4,
-        "ramGb": 10,
+        "vramGb": 11,
+        "ramGb": 11,
         "playable": true,
         "milestones": {
           "playable": true
         }
       },
       {
-        "name": "Darner",
+        "name": "Suspect",
         "score": 96.9,
-        "testers": 73,
+        "testers": 131,
         "fps": 30,
         "rt": "on",
         "render": 0.91,
-        "vramGb": 11,
-        "ramGb": 11,
+        "vramGb": 9.4,
+        "ramGb": 10,
         "playable": true,
         "milestones": {
           "playable": true
@@ -121,7 +121,7 @@
         "fps": 35.5,
         "rt": "on",
         "render": 0.87,
-        "vramGb": 9.7,
+        "vramGb": 9.5,
         "ramGb": 12,
         "playable": true,
         "milestones": {
@@ -130,14 +130,14 @@
       }
     ],
     "previousRanks": {
-      "suspect": 1,
-      "vodkacontinued": 2,
+      "vodkacontinued": 1,
+      "suspect": 2,
       "darner": 3,
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-01T23:22:31.410Z",
-    "checked": "2027-01-01T23:33:04.667955+00:00",
+    "updated": "2027-01-02T00:07:08.035Z",
+    "checked": "2027-01-02T00:10:05.601742+00:00",
     "status": "ok"
   },
   "ports": {
