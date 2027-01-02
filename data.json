@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-02T16:46:43.747185+00:00",
+  "checked": "2027-01-02T17:18:35.151631+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 99,
-        "testers": 197,
+        "testers": 195,
         "fps": 40,
         "rt": "on",
         "render": 0.97,
@@ -150,8 +150,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-02T16:37:28.391Z",
-    "checked": "2027-01-02T16:46:43.747185+00:00",
+    "updated": "2027-01-02T17:07:32.375Z",
+    "checked": "2027-01-02T17:18:35.151631+00:00",
     "status": "ok"
   },
   "ports": {
@@ -161,6 +161,33 @@
       "misses": 0,
       "archive": [],
       "releases": [
+        {
+          "tag": "v2.0.2",
+          "notes": "# Tequila v2.0.2\n\nSecurity and updater maintenance release on top of **Tequila v2.0.1** (Native PC). Your saves, settings, mods, `render.pack`, and Fast-Stream Cache stay intact \u2014 no shader or cache rebuild needed.\n\n## What's Changed\n- **Official-only updater & version menu:** Auto-updates, pre-releases, Release Notes, and the Version Menu now query and accept signed packages strictly from `recompdev/tequila` and reject third-party repositories.\n- Includes all fixes from **v2.0.1** (VIPT 0.4.3 visual fixes, `ShellExecuteW` web-link handling, **Show sponsored links** opt-out toggle in Settings, Mods list & Mod Tool fixes, RTX 20/30 DLSS INT8 4x MFG, night lamp RR fix, 4K+ UI layout, controller fixes, and Linux 2.0 ZIP support).\n\nSee [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.2/CHANGELOG.md) for the complete changelog.\n\n### SHA-256\n```\nf59b4aaf8b56cd8bc02a3f4523c8579ba9a7f51c6f0661e8057d44a212134d8f  tequila-win64.zip\n```\n",
+          "assets": [
+            "SHA256SUMS.txt",
+            "tequila-win64.zip"
+          ],
+          "files": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 85,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.2/SHA256SUMS.txt",
+              "id": 990940248,
+              "digest": "sha256:f5f0477a0b69fe3a54f799e5e0ae4bd84a8366500a630fd8fd70783e3a2afd90",
+              "updated": "2027-01-02T17:16:35Z"
+            },
+            {
+              "name": "tequila-win64.zip",
+              "size": 102016532,
+              "url": "https://github.com/recompdev/tequila/releases/download/v2.0.2/tequila-win64.zip",
+              "id": 990939740,
+              "digest": "sha256:f59b4aaf8b56cd8bc02a3f4523c8579ba9a7f51c6f0661e8057d44a212134d8f",
+              "updated": "2027-01-02T17:16:34Z"
+            }
+          ],
+          "date": "2027-01-02T17:16:28Z"
+        },
         {
           "tag": "v2.0.1",
           "notes": "# Tequila v2.0.1\n\nDay-1 hotfix update for **Tequila v2.0.0** (Native PC). Your saves, settings, mods, `render.pack`, and Fast-Stream Cache stay intact \u2014 no full cache or shader-pack rebuild needed.\n\n## What's New\n\n### VIPT 0.4.3 & Visual Fixes\n- **VIPT 0.4.3 (noasden \u2014 6 visual fixes, all ON):**\n  - `FIX_SHOWN`: mirrors now show dirt, paint, stickers, and signs; wet lawns and shoreline reflections match the scene.\n  - `FIX_FAR`: real distant trees appear in mirrors and the lit far shore returns across the bay at night.\n  - `FIX_CUT`: stops flickering pale patches at night.\n  - `FIX_RARE`: stops blinking ceiling tubes and lamp-edge stains.\n  - `FIX_STENCIL`: fixes shading on awnings, cloth, and lampshades.\n  - `FIX_LACKS`: fixes lamp shadows on small goods/pallets and blocks sunlight leaking through car park walls.\n- **Night lamps (`Ememas07#177`):** removes dark contact-shadow dots under street lamps at night with Ray Reconstruction.\n- **4K+ UI & packed meshes (`recompdev#708`, `recompdev#707`):** preserves the 4K HUD/pause-map layout above 3840\u00d72160 (5K/6K/8K) and guards `LARP_MESH_PACK=1` output registers so motorcycles stay intact.\n\n### Frame Generation, VRAM & Diagnostics\n- **RTX 20/30 4x MFG (`Ememas07#206`):** enables 4x Multi Frame Generation via **DLSS INT8** (`LARP_DLSS_INT8_FG=1`).\n- **VIPT & overlay polish (`Ememas07#206`):** toggling VIPT keeps the active PS5 Pro / PS5 Pro RT preset highlighted, the VRAM advisor includes VIPT's ~979 MiB buffer, and the small FPS overlay notes `FG 1x held by MFG Unlocker` when throttled.\n- **GPU preflight crash diagnostics (`recompdev#724`):** preflight crashes now report the faulting module name and offset.\n\n### Mods, Controls, Launcher & Linux\n- **Mods & Mod Tool (`recompdev#730`, `Ememas07#203`):** restores the full installed Mods list with version and state, and drops the false-positive **OptiScaler + MFG Unlocker** clash warning.\n- **Controllers & mouse (`recompdev#734`, `recompdev#725`, `Ememas07#198`, `Ememas07#206`):** opt-in **Softer Xbox triggers** toggle in F10 Controls, active PlayStation controller selection over stale virtual pads, Windows `SM_SWAPBUTTON` left-handed mouse support, and a localized **HidHide** driver info notice in PC Setup.\n- **Linux & Launcher (`recompdev#733`):** `linux/common.sh` starts the 2.0 ZIP cleanly without a `shader-replace/` folder, and **Instant Gaming** sponsored links are available across Liquid Glass and Classic (all 15 languages) with a **Show sponsored links** toggle in Settings to hide them anytime.\n\nSee [CHANGELOG.md](https://github.com/recompdev/tequila/blob/v2.0.1/CHANGELOG.md) for full details and contributor credits.\n\n### SHA-256\n```\nd8a0981fa5b89487b0eff2c1d8d916830447dfda267967a2b5c3430fc309480d  tequila-win64.zip\n```\n",
@@ -6177,6 +6204,11 @@
     }
   },
   "events": [
+    {
+      "port": "Tequila",
+      "text": "New release v2.0.2",
+      "time": "2027-01-02T17:18:35.151631+00:00"
+    },
     {
       "port": "Tequila",
       "text": "New release v2.0.1",
