@@ -1,11 +1,11 @@
 {
-  "checked": "2027-01-02T03:00:02.151705+00:00",
+  "checked": "2027-01-02T03:48:01.863012+00:00",
   "ranking": {
     "rows": [
       {
         "name": "PengVIn",
         "score": 98.3,
-        "testers": 230,
+        "testers": 228,
         "fps": 39.5,
         "rt": "on",
         "render": 0.95,
@@ -51,7 +51,7 @@
         "fps": 30,
         "rt": "on",
         "render": 0.92,
-        "vramGb": 11,
+        "vramGb": 10.5,
         "ramGb": 11,
         "playable": true,
         "milestones": {
@@ -75,7 +75,7 @@
       {
         "name": "larp-more-better",
         "score": 96.5,
-        "testers": 207,
+        "testers": 205,
         "fps": 30.2,
         "rt": "on",
         "render": 0.9,
@@ -136,8 +136,8 @@
       "larpmorebetter": 4,
       "mandy": 5
     },
-    "updated": "2027-01-02T02:52:04.493Z",
-    "checked": "2027-01-02T03:00:02.151705+00:00",
+    "updated": "2027-01-02T03:37:17.330Z",
+    "checked": "2027-01-02T03:48:01.863012+00:00",
     "status": "ok"
   },
   "ports": {
